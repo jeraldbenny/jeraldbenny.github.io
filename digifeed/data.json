@@ -1,287 +1,77 @@
 {
-  "last_updated": "28 November 2026, 13:42 IST",
-  "total": 38,
+  "last_updated": "29 November 2026, 13:16 IST",
+  "total": 24,
   "articles": [
     {
-      "id": "24dba1f305ea94a0261ff3476ac00900",
-      "title": "Troubleshooting Extraction Agent OTA Installation",
-      "link": "https://blog.elcomsoft.com/2026/11/troubleshooting-extraction-agent-ota-installation/",
-      "source": "Elcomsoft",
-      "source_icon": "🔑",
-      "image": "https://blog.elcomsoft.com/wp-content/uploads/2026/11/tips.png",
-      "published": "2026-11-27T08:59:41Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "We have recently added the ability to sideload the low-level extraction agent over the air (see the announce here), enabling iOS Forensic Toolkit to work in cases where regular pairing over a USB port is unavailable.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "7d1dde138b52e93e68a100854bba7884",
-          "title": "pCloud confirms password manager hack after suspicious login alerts"
-        },
-        {
-          "id": "c45d6dda9f12e4181cdc781d88418363",
-          "title": "New Boston Scientific data breach exposes personal, medical info"
-        }
-      ]
-    },
-    {
-      "id": "7d1dde138b52e93e68a100854bba7884",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_5.png",
-      "published": "2026-11-27T19:26:04Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        },
-        {
-          "id": "c45d6dda9f12e4181cdc781d88418363",
-          "title": "New Boston Scientific data breach exposes personal, medical info"
-        }
-      ]
-    },
-    {
-      "id": "c45d6dda9f12e4181cdc781d88418363",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_4.png",
-      "published": "2026-11-27T18:57:42Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "eb2f06f2c81229e87e9e669ddde79d6e",
-          "title": "US Air Force cloud platform reportedly hacked in latest federal breach"
-        },
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        }
-      ]
-    },
-    {
-      "id": "d64780eb0377ba91fdb22c5301bd698a",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg",
-      "published": "2026-11-27T16:36:11Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        },
-        {
-          "id": "7d1dde138b52e93e68a100854bba7884",
-          "title": "pCloud confirms password manager hack after suspicious login alerts"
-        }
-      ]
-    },
-    {
-      "id": "eb2f06f2c81229e87e9e669ddde79d6e",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "id": "8e663ed87d617748a9cd9e6d7273ec90",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/dfir_3.png",
-      "published": "2026-11-27T15:09:40Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "c45d6dda9f12e4181cdc781d88418363",
-          "title": "New Boston Scientific data breach exposes personal, medical info"
-        },
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        }
-      ]
-    },
-    {
-      "id": "e471e04f50416755129478ce7dde711e",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_4.png",
-      "published": "2026-11-27T15:00:10Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "9c0c1b12fdb994019f4c6bab87a07372",
-          "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
-        },
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        }
-      ]
-    },
-    {
-      "id": "3a3c26de87b9cea1ee2d728c259b38f0",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png",
-      "published": "2026-11-27T11:49:34Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        },
-        {
-          "id": "7d1dde138b52e93e68a100854bba7884",
-          "title": "pCloud confirms password manager hack after suspicious login alerts"
-        }
-      ]
-    },
-    {
-      "id": "9c0c1b12fdb994019f4c6bab87a07372",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg",
-      "published": "2026-11-27T10:32:18Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Most security metrics are not built to be used. They are built to be shown.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "e471e04f50416755129478ce7dde711e",
-          "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs"
-        },
-        {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
-        }
-      ]
-    },
-    {
-      "id": "b87c285a019172fb59b6ac9b294ba9f5",
-      "title": "Forensic Review Identifies Diagnostic Challenges in Suicides Involving Helium and Argon Inhalation - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWNUQ0lnWXJmZ1R4ellaWmczNjE1VUM1dk9SU0gxbkt1LUozb3kxZXpXRnJUQ0oydkNBMDREcmVFRVZpUHpxRUhCR0l1T25TR3h4UTcyR2pxLXB2c1MxQmhIN2lkZTIxUmlVcTNXQTFFMmEzaW1JWHMwMWhlYktIeEpvRXM1b29ETlpzNGs4Qi1iZkh1Y2dvYXpYTXVob1BQcFhhVDdSZVRxV25tZTJDUjJGSDNybG5teDFYNlIwYzg?oc=5",
-      "source": "Intl Journal of Legal Medicine",
-      "source_icon": "⚖️",
-      "image": "images/forensics_2.png",
-      "published": "2026-11-28T05:16:58Z",
+      "published": "2026-11-28T17:45:59Z",
       "published_fmt": "28 Nov 2026",
-      "plain_summary": "Forensic Review Identifies Diagnostic Challenges in Suicides Involving Helium and Argon Inhalation Bioengineer.org",
+      "plain_summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.",
       "deep_lore": "",
-      "category_tag": "Forensics",
+      "category_tag": "DFIR Articles",
       "tags": [
-        "#forensics",
-        "#science"
+        "#dfir",
+        "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 20,
-      "collected_date": "28 Nov 2026",
+      "forensic_score": 0,
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "d0f45a2a92d165c0a6e771012cecc3ef",
-          "title": "An exceptional case of sudden death due to... : Journal of Forensic Sciences - Ovid"
+          "id": "2642cf4872460bb7aa254f491166656a",
+          "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
         },
         {
-          "id": "7a172020e337c49b7f76ce42fc4d0766",
-          "title": "Santa Barbara Police Department and County of Santa Barbara Health Department Investigative Findings Following the 2026 Santa Barbara Half-Marathon - The Santa Barbara Independent"
+          "id": "4af0cc0f442cb2043449942f4faf36ba",
+          "title": "DNA profiling confirms identities of 30 Giza fire victims - Egyptian Gazette"
         }
       ]
     },
     {
-      "id": "d0f45a2a92d165c0a6e771012cecc3ef",
-      "title": "An exceptional case of sudden death due to... : Journal of Forensic Sciences - Ovid",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2NkNC1Td1k0b21vWmJ3RTdKRklDZWcxYnhpYUNVcldLZ3FDdkpBbjNIMnpUVVRGTGcwQ0xPVUtWN3UtVnN2YnNfVGxIX1dhalhGU3Z5ZXJlcXhSZjJrQ1VnOGhSVkRoN3VFeGFxaV9CZktQem9fLW1GN2NNem1Ka1dWSi1HYndpLVNVN3RrTjMwZURlWkZCS3phNkxmZ2sweHZOelhTOWJFVGdjQmxLOUVxTTYxY2tTejZWTWxEbi0?oc=5",
-      "source": "Journal of Forensic Sciences",
+      "id": "2642cf4872460bb7aa254f491166656a",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+      "published": "2026-11-28T08:08:11Z",
+      "published_fmt": "28 Nov 2026",
+      "plain_summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "29 Nov 2026",
+      "related": [
+        {
+          "id": "8e663ed87d617748a9cd9e6d7273ec90",
+          "title": "College Board confirms data breach after unauthorized password changes"
+        },
+        {
+          "id": "7c1367ac42deccb111cc69349e282dd7",
+          "title": "Research Paper: Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
+        }
+      ]
+    },
+    {
+      "id": "723141c2c758d55e9dda26edf66e8366",
+      "title": "Kakopetria tragedy exposes gaps in Cyprus’s Forensic Pathology Service - Philenews",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT3kzUTMzTUlQNFpTdHUwMl9BRUVibXozSm9LWldGTnpwaVB6WFF5VE1uWGs1NEVlUTJWVGxrQzFLeGpKelkyTFVmRkNtYkVyTS1BSkVCY2ZRbVQ5dmo1V29SRVdGMXF2bUF6M1Nla2pNaGNIT2hXeW55M3RJV0d3QWVPdXplU1ROOHJqdXlRX05wbXpxUGV5ag?oc=5",
+      "source": "Google News: Forensic Pathology",
       "source_icon": "🔬",
-      "image": "images/forensics_5.png",
-      "published": "2026-11-25T21:34:24Z",
-      "published_fmt": "25 Nov 2026",
-      "plain_summary": "An exceptional case of sudden death due to... : Journal of Forensic Sciences Ovid",
+      "image": "images/forensics_1.png",
+      "published": "2026-11-29T06:43:42Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "Kakopetria tragedy exposes gaps in Cyprus’s Forensic Pathology Service Philenews",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -290,28 +80,24 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 20,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "b87c285a019172fb59b6ac9b294ba9f5",
-          "title": "Forensic Review Identifies Diagnostic Challenges in Suicides Involving Helium and Argon Inhalation - Bioengineer.org"
-        },
-        {
-          "id": "7a172020e337c49b7f76ce42fc4d0766",
-          "title": "Santa Barbara Police Department and County of Santa Barbara Health Department Investigative Findings Following the 2026 Santa Barbara Half-Marathon - The Santa Barbara Independent"
+          "id": "4af0cc0f442cb2043449942f4faf36ba",
+          "title": "DNA profiling confirms identities of 30 Giza fire victims - Egyptian Gazette"
         }
       ]
     },
     {
-      "id": "7a172020e337c49b7f76ce42fc4d0766",
-      "title": "Santa Barbara Police Department and County of Santa Barbara Health Department Investigative Findings Following the 2026 Santa Barbara Half-Marathon - The Santa Barbara Independent",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTjhSX2wzeVpGMUV3UFhDR1AwTUw2ZlVmQ21lQnZHMjFYSGhnV3R5WldLZ19xWlgxbENQd194V3MyR193M0w2R2pub0hpd2NyTDhYOVdnNFlxSlM1OUlpSE5ZVXBNaXoxdzVXMk5MT1RkVFI4cWppbERab2pXYVpqMEFib0hDdXlyQTZGelJnVUo0SWdHX0ZMOUc2TzJXeGhEWlY3OHQ5eVpLTG0tYk1ZWWtDUldkZ25wOEQ4azlSbEczdzZjVmNpNHhrdFBFTjNtejZRRFpVeG9WZEEtYnhZb0JvSmRwek5fRlQ1YUJCWHViU04yZG5RaFUxcW02bnVzVXU5OE1wVjdBSmxsWjhDaml1bnM3QQ?oc=5",
-      "source": "Google News: Forensic Toxicology",
-      "source_icon": "🧪",
+      "id": "4af0cc0f442cb2043449942f4faf36ba",
+      "title": "DNA profiling confirms identities of 30 Giza fire victims - Egyptian Gazette",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVm5QWXYzZmZzQVBidDY1NGpXdERxQUxMdEdGQ1Z4SS1lNEYtdnA3SGx6d0FRQVZwVGRGME91cWowM25zWlljazlvMzA3QkhSbG55VkVXTnF2OHd4SzNiaWVtZVNydWxGSTZweGkyVWVDejZhT1NpbzZUTzg1Ti1XQS1JU0RwVHpETkhzSElzWDNMMGVJUXZfTA?oc=5",
+      "source": "Google News: DNA Profiling",
+      "source_icon": "🧬",
       "image": "images/forensics_5.png",
-      "published": "2026-11-28T04:01:47Z",
+      "published": "2026-11-28T14:40:02Z",
       "published_fmt": "28 Nov 2026",
-      "plain_summary": "Santa Barbara Police Department and County of Santa Barbara Health Department Investigative Findings Following the 2026 Santa Barbara Half-Marathon The Santa Barbara Independent",
+      "plain_summary": "DNA profiling confirms identities of 30 Giza fire victims Egyptian Gazette",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -320,124 +106,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "b87c285a019172fb59b6ac9b294ba9f5",
-          "title": "Forensic Review Identifies Diagnostic Challenges in Suicides Involving Helium and Argon Inhalation - Bioengineer.org"
+          "id": "723141c2c758d55e9dda26edf66e8366",
+          "title": "Kakopetria tragedy exposes gaps in Cyprus’s Forensic Pathology Service - Philenews"
         },
         {
-          "id": "d0f45a2a92d165c0a6e771012cecc3ef",
-          "title": "An exceptional case of sudden death due to... : Journal of Forensic Sciences - Ovid"
+          "id": "8e663ed87d617748a9cd9e6d7273ec90",
+          "title": "College Board confirms data breach after unauthorized password changes"
         }
       ]
     },
     {
-      "id": "af0f712374e3f2d08d8b9a232ee4817a",
-      "title": "[KEV Active Exploit] CVE-2026-120705 in OSGeo GeoServer",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_5.png",
-      "published": "2026-11-27T00:00:00Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#osgeo"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "8355e215a40226f04f1afc33decd4e1e",
-          "title": "[KEV Active Exploit] CVE-2026-129243 in OSGeo GeoServer"
-        },
-        {
-          "id": "194520b747127c1f6bce76136ea36c32",
-          "title": "[KEV Active Exploit] CVE-2026-136716 in Drupal Core"
-        }
-      ]
-    },
-    {
-      "id": "8355e215a40226f04f1afc33decd4e1e",
-      "title": "[KEV Active Exploit] CVE-2026-129243 in OSGeo GeoServer",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
-      "published": "2026-11-27T00:00:00Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#osgeo"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "af0f712374e3f2d08d8b9a232ee4817a",
-          "title": "[KEV Active Exploit] CVE-2026-120705 in OSGeo GeoServer"
-        },
-        {
-          "id": "194520b747127c1f6bce76136ea36c32",
-          "title": "[KEV Active Exploit] CVE-2026-136716 in Drupal Core"
-        }
-      ]
-    },
-    {
-      "id": "194520b747127c1f6bce76136ea36c32",
-      "title": "[KEV Active Exploit] CVE-2026-136716 in Drupal Core",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_2.png",
-      "published": "2026-11-27T00:00:00Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#drupal"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "af0f712374e3f2d08d8b9a232ee4817a",
-          "title": "[KEV Active Exploit] CVE-2026-120705 in OSGeo GeoServer"
-        },
-        {
-          "id": "8355e215a40226f04f1afc33decd4e1e",
-          "title": "[KEV Active Exploit] CVE-2026-129243 in OSGeo GeoServer"
-        }
-      ]
-    },
-    {
-      "id": "55745bd3751b8f2fdacfe2b66947496f",
-      "title": "Research Paper: A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom",
-      "link": "https://arxiv.org/abs/2611.34868v1",
+      "id": "7c1367ac42deccb111cc69349e282dd7",
+      "title": "Research Paper: Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
+      "link": "https://arxiv.org/abs/2611.34770v1",
       "source": "arXiv",
       "source_icon": "🏆",
-      "image": "images/research_3.png",
-      "published": "2026-11-25T18:33:07Z",
+      "image": "images/research_2.png",
+      "published": "2026-11-25T17:35:27Z",
       "published_fmt": "25 Nov 2026",
-      "plain_summary": "Large Language Models (LLMs) are increasingly integrated into telecommunications for customer service, network analytics, and operational support.",
+      "plain_summary": "Large language models (LLMs) are transforming the economics of intrusion by reducing the attacker's cost to scan and adapt, while tempting defenders into unbounded compute.",
       "deep_lore": "",
       "category_tag": "Research Papers",
       "tags": [
@@ -447,184 +137,188 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 85,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "9c0c1b12fdb994019f4c6bab87a07372",
-          "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
+          "id": "8fbc39c7395c3a15ee2e36fcbf3d9765",
+          "title": "Research Paper: BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer"
+        },
+        {
+          "id": "526f2ef4d4d86df7c82b2fa1e36dd4bf",
+          "title": "Research Paper: Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines"
         }
       ]
     },
     {
-      "id": "f842641c0054e8f858dca28269c6e228",
-      "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:443",
-      "link": "https://threatfox.abuse.ch/ioc/2057222/",
+      "id": "8fbc39c7395c3a15ee2e36fcbf3d9765",
+      "title": "Research Paper: BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer",
+      "link": "https://arxiv.org/abs/2611.34684v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_2.png",
+      "published": "2026-11-25T16:45:59Z",
+      "published_fmt": "25 Nov 2026",
+      "plain_summary": "Heterogeneous systems-on-chips (SoCs) share physical memory between CPUs and integrated GPUs (iGPUs), creating a path for CPU-side memory corruption to compromise the integrity of deep learning models used for iGPU inference.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#deep-learning"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 85,
+      "collected_date": "29 Nov 2026",
+      "related": [
+        {
+          "id": "7c1367ac42deccb111cc69349e282dd7",
+          "title": "Research Paper: Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
+        },
+        {
+          "id": "526f2ef4d4d86df7c82b2fa1e36dd4bf",
+          "title": "Research Paper: Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines"
+        }
+      ]
+    },
+    {
+      "id": "9268873d09d3699c52a609c215398552",
+      "title": "[Threat IOC] Jackskid ip:port: 172.235.196.12:2052",
+      "link": "https://threatfox.abuse.ch/ioc/2059574/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
-      "published": "2026-11-28T08:05:06Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Cobalt Strike. Type: ip:port. Threat Category: botnet_cc. Reporter: anonymous.",
+      "image": "images/malware_4.png",
+      "published": "2026-11-29T07:41:11Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Jackskid. Type: ip:port. Threat Category: botnet_cc. Reporter: deepfield.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#cobaltstrike"
+        "#jackskid"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "7386239a7414150ddd9462f7afb599c2",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:80"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         },
         {
-          "id": "17d3f8173ca8932a090f17173693a6e3",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:8080"
+          "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+          "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23"
         }
       ]
     },
     {
-      "id": "7386239a7414150ddd9462f7afb599c2",
-      "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:80",
-      "link": "https://threatfox.abuse.ch/ioc/2057223/",
+      "id": "4ba8820431f2bfacfea4f32361764eef",
+      "title": "[Threat IOC] Unknown Loader domain: fujibildern.online",
+      "link": "https://threatfox.abuse.ch/ioc/2057703/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_3.png",
-      "published": "2026-11-28T08:05:06Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Cobalt Strike. Type: ip:port. Threat Category: botnet_cc. Reporter: anonymous.",
+      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+      "published": "2026-11-29T07:30:00Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#cobaltstrike"
+        "#unknownloader"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "f842641c0054e8f858dca28269c6e228",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:443"
+          "id": "9268873d09d3699c52a609c215398552",
+          "title": "[Threat IOC] Jackskid ip:port: 172.235.196.12:2052"
         },
         {
-          "id": "17d3f8173ca8932a090f17173693a6e3",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:8080"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         }
       ]
     },
     {
-      "id": "17d3f8173ca8932a090f17173693a6e3",
-      "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:8080",
-      "link": "https://threatfox.abuse.ch/ioc/2057224/",
+      "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+      "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22",
+      "link": "https://threatfox.abuse.ch/ioc/2057761/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
-      "published": "2026-11-28T08:05:06Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Cobalt Strike. Type: ip:port. Threat Category: botnet_cc. Reporter: anonymous.",
+      "image": "images/malware_2.png",
+      "published": "2026-11-29T07:30:00Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: botnet_cc. Reporter: gnpk.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#cobaltstrike"
+        "#mirai"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "f842641c0054e8f858dca28269c6e228",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:443"
+          "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+          "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23"
         },
         {
-          "id": "7386239a7414150ddd9462f7afb599c2",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:80"
+          "id": "a3b54586a1a010231533973d3aab7b09",
+          "title": "[Threat IOC] Mirai ip:port: 20.124.84.235:22"
         }
       ]
     },
     {
-      "id": "fedcf5aa320f4515e7085b3392dd5ec0",
-      "title": "[Threat IOC] VShell ip:port: 139.224.72.151:8082",
-      "link": "https://threatfox.abuse.ch/ioc/2057221/",
+      "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+      "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23",
+      "link": "https://threatfox.abuse.ch/ioc/2057762/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-11-28T08:05:05Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for VShell. Type: ip:port. Threat Category: botnet_cc. Reporter: anonymous.",
+      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
+      "published": "2026-11-29T07:29:59Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: botnet_cc. Reporter: gnpk.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#vshell"
+        "#mirai"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "f842641c0054e8f858dca28269c6e228",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:443"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         },
         {
-          "id": "7386239a7414150ddd9462f7afb599c2",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:80"
+          "id": "a3b54586a1a010231533973d3aab7b09",
+          "title": "[Threat IOC] Mirai ip:port: 20.124.84.235:22"
         }
       ]
     },
     {
-      "id": "ea97e0d2ca705ffc9d7a922c9284e5a8",
-      "title": "[Threat IOC] ClearFake domain: i8ps3pme.aafimesuji.org",
-      "link": "https://threatfox.abuse.ch/ioc/2057220/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_1.png",
-      "published": "2026-11-28T08:03:47Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#clearfake"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "f842641c0054e8f858dca28269c6e228",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:443"
-        },
-        {
-          "id": "7386239a7414150ddd9462f7afb599c2",
-          "title": "[Threat IOC] Cobalt Strike ip:port: 101.37.167.149:80"
-        }
-      ]
-    },
-    {
-      "id": "21f8f696ec7afb6b86796e2766372727",
-      "title": "[Threat IOC] Mirai sha256_hash: 227b6d7988cf1e4e21438cb4f2304ab78ea63dd7f9074faa92011c82ae37c724",
-      "link": "https://threatfox.abuse.ch/ioc/2057219/",
+      "id": "a3b54586a1a010231533973d3aab7b09",
+      "title": "[Threat IOC] Mirai ip:port: 20.124.84.235:22",
+      "link": "https://threatfox.abuse.ch/ioc/2057763/",
       "source": "ThreatFox",
       "source_icon": "📡",
       "image": "images/malware_5.png",
-      "published": "2026-11-28T08:01:17Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "published": "2026-11-29T07:29:59Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: botnet_cc. Reporter: gnpk.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
@@ -635,28 +329,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "146e5860a3c7a0a052438067b0505e7d",
-          "title": "[Threat IOC] Mirai sha256_hash: c8bd94e8c669c4f9f73a0a2830bc42360f8c3f5f217700ca7ee6b1f79c2018c7"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         },
         {
-          "id": "987b33d373a5ba289e71447eb269aaf0",
-          "title": "[Threat IOC] Mirai sha256_hash: f5d0ff8dfd112319f4dc22bdc9d9c7451ec8749e2b799c675d1fc49d70cd5f58"
+          "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+          "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23"
         }
       ]
     },
     {
-      "id": "146e5860a3c7a0a052438067b0505e7d",
-      "title": "[Threat IOC] Mirai sha256_hash: c8bd94e8c669c4f9f73a0a2830bc42360f8c3f5f217700ca7ee6b1f79c2018c7",
-      "link": "https://threatfox.abuse.ch/ioc/2057218/",
+      "id": "e15bdbdd4f1ce1aa203c4e954a0f03a4",
+      "title": "[Threat IOC] Mirai ip:port: 82.200.235.132:22",
+      "link": "https://threatfox.abuse.ch/ioc/2057764/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-11-28T08:01:16Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
+      "published": "2026-11-29T07:29:59Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: botnet_cc. Reporter: gnpk.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
@@ -667,28 +361,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "21f8f696ec7afb6b86796e2766372727",
-          "title": "[Threat IOC] Mirai sha256_hash: 227b6d7988cf1e4e21438cb4f2304ab78ea63dd7f9074faa92011c82ae37c724"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         },
         {
-          "id": "987b33d373a5ba289e71447eb269aaf0",
-          "title": "[Threat IOC] Mirai sha256_hash: f5d0ff8dfd112319f4dc22bdc9d9c7451ec8749e2b799c675d1fc49d70cd5f58"
+          "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+          "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23"
         }
       ]
     },
     {
-      "id": "987b33d373a5ba289e71447eb269aaf0",
-      "title": "[Threat IOC] Mirai sha256_hash: f5d0ff8dfd112319f4dc22bdc9d9c7451ec8749e2b799c675d1fc49d70cd5f58",
-      "link": "https://threatfox.abuse.ch/ioc/2057217/",
+      "id": "a59828299246c115fbb40025b4d67fc9",
+      "title": "[Threat IOC] Mirai ip:port: 195.178.110.78:23",
+      "link": "https://threatfox.abuse.ch/ioc/2057765/",
       "source": "ThreatFox",
       "source_icon": "📡",
       "image": "images/malware_3.png",
-      "published": "2026-11-28T08:01:15Z",
-      "published_fmt": "28 Nov 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "published": "2026-11-29T07:29:58Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: botnet_cc. Reporter: gnpk.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
@@ -699,121 +393,60 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "21f8f696ec7afb6b86796e2766372727",
-          "title": "[Threat IOC] Mirai sha256_hash: 227b6d7988cf1e4e21438cb4f2304ab78ea63dd7f9074faa92011c82ae37c724"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         },
         {
-          "id": "146e5860a3c7a0a052438067b0505e7d",
-          "title": "[Threat IOC] Mirai sha256_hash: c8bd94e8c669c4f9f73a0a2830bc42360f8c3f5f217700ca7ee6b1f79c2018c7"
+          "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+          "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23"
         }
       ]
     },
     {
-      "id": "7dd0d7375fbec4efb6dffcd7641930e7",
-      "title": "[HIGH CVE] CVE-2026-120485 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120485",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_1.png",
-      "published": "2026-11-21T08:16:38Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The Admin Columns plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' parameter in all versions up to, and including, 7.1.8 due to insufficient input sanitization and output escaping.",
+      "id": "7f9a98a6064256bf76c892dd3a323ed9",
+      "title": "[Threat IOC] Mirai ip:port: 101.59.79.119:49040",
+      "link": "https://threatfox.abuse.ch/ioc/2057769/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-11-29T07:29:58Z",
+      "published_fmt": "29 Nov 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: payload_delivery. Reporter: spydisec.",
       "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
+      "category_tag": "IOC Feed",
       "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#mirai"
       ],
       "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
+      "forensic_score": 80,
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "58d69b0b18611f1892a4920214f08a4f",
-          "title": "[HIGH CVE] CVE-2026-120529 in Various Systems"
+          "id": "ff1cfd5f0bb5bcc87640d7e4e2e3ca66",
+          "title": "[Threat IOC] Mirai ip:port: 103.82.22.59:22"
         },
         {
-          "id": "13145f8e53743894b4ba4e54681270e7",
-          "title": "[HIGH CVE] CVE-2026-107713 in Various Systems"
+          "id": "c68d4bb6aec8aa4e175672d89740b5e9",
+          "title": "[Threat IOC] Mirai ip:port: 185.246.127.93:23"
         }
       ]
     },
     {
-      "id": "ff1f2317227ea42e59050a1196b72d85",
-      "title": "[MEDIUM CVE] CVE-2026-120486 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120486",
+      "id": "54bfcfa050931bf490587250670e8906",
+      "title": "[MEDIUM CVE] CVE-2026-109889 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-109889",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "images/cve_3.png",
-      "published": "2026-11-21T08:16:38Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The ShortPixel Image Optimizer – Optimize Images, Convert WebP & AVIF plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 6.6.1 due to insufficient input sanitization and output escaping.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "9d6d4a3121c1ec7dc0c88b12322f5592",
-          "title": "[MEDIUM CVE] CVE-2026-104904 in Various Systems"
-        },
-        {
-          "id": "22f3c5d1a0365e9c013285b534e63be7",
-          "title": "[MEDIUM CVE] CVE-2026-118059 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "58d69b0b18611f1892a4920214f08a4f",
-      "title": "[HIGH CVE] CVE-2026-120529 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120529",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
-      "published": "2026-11-21T08:16:38Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The Admin Columns plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'HTTP_USER_AGENT' parameter in all versions up to, and including, 7.1.7 due to insufficient input sanitization and output escaping.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "7dd0d7375fbec4efb6dffcd7641930e7",
-          "title": "[HIGH CVE] CVE-2026-120485 in Various Systems"
-        },
-        {
-          "id": "13145f8e53743894b4ba4e54681270e7",
-          "title": "[HIGH CVE] CVE-2026-107713 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "9d6d4a3121c1ec7dc0c88b12322f5592",
-      "title": "[MEDIUM CVE] CVE-2026-104904 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104904",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-11-21T08:16:37Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The Shortcodes Ultimate plugin for WordPress is vulnerable to Local File Inclusion in versions up to, and including, 7.9.1 This is due to su_get_current_url() interpolating the raw Host request header into the authority portion of a URL that is then passed to esc_url() — which by design preserves '[' and ']' inside the authority so IPv6 literal hosts remain valid — and the [su_qrcode] shortcode substituting that value into its data attribute (the documented %CURRENT_URL% token) before feeding it to do_shortcode().",
+      "image": "images/cve_5.png",
+      "published": "2026-11-22T11:16:45Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Elementor Image Optimizer by Elementor image-optimization allows Path Traversal.This issue affects Image Optimizer by Elementor: from n/a through 1.7.7.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -823,28 +456,59 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "ff1f2317227ea42e59050a1196b72d85",
-          "title": "[MEDIUM CVE] CVE-2026-120486 in Various Systems"
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
         },
         {
-          "id": "22f3c5d1a0365e9c013285b534e63be7",
-          "title": "[MEDIUM CVE] CVE-2026-118059 in Various Systems"
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
         }
       ]
     },
     {
-      "id": "13145f8e53743894b4ba4e54681270e7",
-      "title": "[HIGH CVE] CVE-2026-107713 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107713",
+      "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+      "title": "[HIGH CVE] CVE-2026-131708 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131708",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
+      "published": "2026-11-22T10:16:40Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Metagauss ProfileGrid profilegrid-user-profiles-groups-and-communities allows Reflected XSS.This issue affects ProfileGrid: from n/a through 6.0.0.6.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "29 Nov 2026",
+      "related": [
+        {
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
+        },
+        {
+          "id": "25446f32b7e1648d81a5069cc7d08372",
+          "title": "[HIGH CVE] CVE-2026-131700 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+      "title": "[HIGH CVE] CVE-2026-131720 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131720",
       "source": "NVD API",
       "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
-      "published": "2026-11-21T08:16:37Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The Flutterwave Payments plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'form_id' parameter in all versions up to, and including, 1.0.7 due to insufficient input sanitization and output escaping.",
+      "published": "2026-11-22T10:16:40Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Insertion of Sensitive Information Into Sent Data vulnerability in Liquid Web / StellarWP BookIt bookit allows Retrieve Embedded Sensitive Data.This issue affects BookIt: from n/a through 2.6.0.8.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -854,28 +518,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "7dd0d7375fbec4efb6dffcd7641930e7",
-          "title": "[HIGH CVE] CVE-2026-120485 in Various Systems"
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
         },
         {
-          "id": "58d69b0b18611f1892a4920214f08a4f",
-          "title": "[HIGH CVE] CVE-2026-120529 in Various Systems"
+          "id": "25446f32b7e1648d81a5069cc7d08372",
+          "title": "[HIGH CVE] CVE-2026-131700 in Various Systems"
         }
       ]
     },
     {
-      "id": "85baf2a5145736f7475da168fa88758a",
-      "title": "[HIGH CVE] CVE-2026-116619 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-116619",
+      "id": "25446f32b7e1648d81a5069cc7d08372",
+      "title": "[HIGH CVE] CVE-2026-131700 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131700",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
-      "published": "2026-11-21T08:16:37Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The MetForm – Contact Form, Survey, Quiz, Conditional Forms, Form Templates & Custom Form Builder for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mf-te (the form-builder-chosen name of the Text Editor field)' parameter in all versions up to, and including, 4.3.3 due to insufficient input sanitization and output escaping.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+      "published": "2026-11-22T10:16:39Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Dylan Kuhn Geo Mashup geo-mashup allows Reflected XSS.This issue affects Geo Mashup: from n/a through 1.13.23.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -885,59 +549,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "7dd0d7375fbec4efb6dffcd7641930e7",
-          "title": "[HIGH CVE] CVE-2026-120485 in Various Systems"
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
         },
         {
-          "id": "58d69b0b18611f1892a4920214f08a4f",
-          "title": "[HIGH CVE] CVE-2026-120529 in Various Systems"
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
         }
       ]
     },
     {
-      "id": "22f3c5d1a0365e9c013285b534e63be7",
-      "title": "[MEDIUM CVE] CVE-2026-118059 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118059",
+      "id": "b62e503eceaa5709d0e3cbb151681c5b",
+      "title": "[HIGH CVE] CVE-2026-131705 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131705",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "images/cve_5.png",
-      "published": "2026-11-21T08:16:37Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The MailerLite – Signup forms (official) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'form_id' parameter in all versions up to, and including, 1.7.27 due to insufficient input sanitization and output escaping.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "ff1f2317227ea42e59050a1196b72d85",
-          "title": "[MEDIUM CVE] CVE-2026-120486 in Various Systems"
-        },
-        {
-          "id": "9d6d4a3121c1ec7dc0c88b12322f5592",
-          "title": "[MEDIUM CVE] CVE-2026-104904 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "037b7ca34bcf9894159ecf1de99d97e5",
-      "title": "[HIGH CVE] CVE-2026-119632 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119632",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
-      "published": "2026-11-21T08:16:37Z",
-      "published_fmt": "21 Nov 2026",
-      "plain_summary": "The Forminator Forms – Contact Form, Payment Form & Custom Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'textarea-N (rich-text draft value, saved as Save-and-Continue draft meta)' parameter in all versions up to, and including, 1.58.4 due to insufficient input sanitization and output escaping.",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
+      "published": "2026-11-22T10:16:39Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Metagauss ProfileGrid profilegrid-user-profiles-groups-and-communities allows SQL Injection.This issue affects ProfileGrid: from n/a through 6.0.0.6.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -947,118 +580,153 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "7dd0d7375fbec4efb6dffcd7641930e7",
-          "title": "[HIGH CVE] CVE-2026-120485 in Various Systems"
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
         },
         {
-          "id": "58d69b0b18611f1892a4920214f08a4f",
-          "title": "[HIGH CVE] CVE-2026-120529 in Various Systems"
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
         }
       ]
     },
     {
-      "id": "650895f5608df54cc40232a7d220136e",
-      "title": "iOS Forensic Toolkit 10.14: app data extraction for iOS 27 and the iPhone 18 range",
-      "link": "https://blog.elcomsoft.com/2026/11/ios-forensic-toolkit-10-14-app-data-extraction-for-ios-27-and-the-iphone-18-range/",
-      "source": "Elcomsoft",
-      "source_icon": "🔑",
-      "image": "https://blog.elcomsoft.com/wp-content/uploads/2026/11/EIFT-10.14-2-1200x630-1.png",
-      "published": "2026-11-27T09:00:14Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "iOS Forensic Toolkit 10.14 extends agent-based extraction to iOS and iPadOS 27.0 through 27.2.1, which is every version of iOS 27 released to date.",
+      "id": "471e15609ac7b9ffbaa544e7c82bb898",
+      "title": "[HIGH CVE] CVE-2026-131706 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131706",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
+      "published": "2026-11-22T10:16:39Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Metagauss ProfileGrid profilegrid-user-profiles-groups-and-communities allows Blind SQL Injection.This issue affects ProfileGrid: from n/a through 6.0.0.6.",
       "deep_lore": "",
-      "category_tag": "GitHub Releases",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#github",
-        "#release"
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "29 Nov 2026",
+      "related": [
+        {
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
+        },
+        {
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "af8b4aa631f094e95bb9cb05ce938c06",
+      "title": "[HIGH CVE] CVE-2026-131707 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131707",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "published": "2026-11-22T10:16:39Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Deserialization of Untrusted Data vulnerability in Metagauss ProfileGrid profilegrid-user-profiles-groups-and-communities allows Object Injection.This issue affects ProfileGrid: from n/a through 6.0.0.6.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "29 Nov 2026",
+      "related": [
+        {
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
+        },
+        {
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "ec7cc1b38a68e7ff82a36590c65384c1",
+      "title": "[HIGH CVE] CVE-2026-129016 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129016",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
+      "published": "2026-11-22T10:16:38Z",
+      "published_fmt": "22 Nov 2026",
+      "plain_summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Andrea Tarantini Menubar menubar allows Reflected XSS.This issue affects Menubar: from n/a through 5.9.4.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "29 Nov 2026",
+      "related": [
+        {
+          "id": "fc9f1d81b0b32bc0378d49221e34f4be",
+          "title": "[HIGH CVE] CVE-2026-131708 in Various Systems"
+        },
+        {
+          "id": "cfffdce5c69373bbb066dcdd0dcc34f7",
+          "title": "[HIGH CVE] CVE-2026-131720 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "526f2ef4d4d86df7c82b2fa1e36dd4bf",
+      "title": "Research Paper: Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines",
+      "link": "https://arxiv.org/abs/2611.34859v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_2.png",
+      "published": "2026-11-25T18:28:20Z",
+      "published_fmt": "25 Nov 2026",
+      "plain_summary": "The Guidelines 02/2026 on anonymisation of the European Data Protection Board (EDPB), published for consultation in July 2026, assess anonymity relative to the entities that may access data.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#machine-learning"
       ],
       "read_time": "1 min read",
       "forensic_score": 20,
-      "collected_date": "28 Nov 2026",
+      "collected_date": "29 Nov 2026",
       "related": [
         {
-          "id": "7b6567dbb7ac84f1eb8b40b4acfaca55",
-          "title": "Microsoft removes WSUS server role in Windows Server 2028"
+          "id": "7c1367ac42deccb111cc69349e282dd7",
+          "title": "Research Paper: Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
         },
         {
-          "id": "24dba1f305ea94a0261ff3476ac00900",
-          "title": "Troubleshooting Extraction Agent OTA Installation"
+          "id": "8fbc39c7395c3a15ee2e36fcbf3d9765",
+          "title": "Research Paper: BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer"
         }
       ]
     },
     {
-      "id": "e612ed6ea17872a76317c67d354d821d",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1600/trojan.jpg",
-      "published": "2026-11-27T09:29:30Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.",
-      "deep_lore": "",
-      "category_tag": "Malware Intelligence",
-      "tags": [
-        "#malware",
-        "#malware-bazaar"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "05fd220bbffe48aa351b69431d62e258",
-          "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026"
-        },
-        {
-          "id": "600fb82ce13cc8e46eae5b0aebbdc5c5",
-          "title": "Anthropic built a honeypot to see if AI agents will break out - Malwarebytes"
-        }
-      ]
-    },
-    {
-      "id": "35001d51f5598c50f3ab9f6dae8b4216",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "id": "21c7603cc0aa014831d4f9629e36c8be",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
-      "image": "images/cve_5.png",
-      "published": "2026-11-27T17:06:13Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "f8a65ddfbdb2bbe9da8697fa634858ff",
-          "title": "Drupal warns of new site takeover flaw exploited in attacks"
-        },
-        {
-          "id": "af0f712374e3f2d08d8b9a232ee4817a",
-          "title": "[KEV Active Exploit] CVE-2026-120705 in OSGeo GeoServer"
-        }
-      ]
-    },
-    {
-      "id": "05fd220bbffe48aa351b69431d62e258",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/malware_4.png",
-      "published": "2026-11-27T14:22:06Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services.",
+      "image": "images/malware_1.png",
+      "published": "2026-11-28T15:32:49Z",
+      "published_fmt": "28 Nov 2026",
+      "plain_summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
       "deep_lore": "",
       "category_tag": "Malware Intelligence",
       "tags": [
@@ -1067,107 +735,8 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "600fb82ce13cc8e46eae5b0aebbdc5c5",
-          "title": "Anthropic built a honeypot to see if AI agents will break out - Malwarebytes"
-        },
-        {
-          "id": "e612ed6ea17872a76317c67d354d821d",
-          "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware"
-        }
-      ]
-    },
-    {
-      "id": "7b6567dbb7ac84f1eb8b40b4acfaca55",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/github_5.png",
-      "published": "2026-11-27T11:18:36Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "deep_lore": "",
-      "category_tag": "GitHub Releases",
-      "tags": [
-        "#github",
-        "#release"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "650895f5608df54cc40232a7d220136e",
-          "title": "iOS Forensic Toolkit 10.14: app data extraction for iOS 27 and the iPhone 18 range"
-        },
-        {
-          "id": "3a3c26de87b9cea1ee2d728c259b38f0",
-          "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control"
-        }
-      ]
-    },
-    {
-      "id": "f8a65ddfbdb2bbe9da8697fa634858ff",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_3.png",
-      "published": "2026-11-27T10:10:15Z",
-      "published_fmt": "27 Nov 2026",
-      "plain_summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "35001d51f5598c50f3ab9f6dae8b4216",
-          "title": "Unpatched Cacti zero-day with public PoC gives remote code execution"
-        },
-        {
-          "id": "194520b747127c1f6bce76136ea36c32",
-          "title": "[KEV Active Exploit] CVE-2026-136716 in Drupal Core"
-        }
-      ]
-    },
-    {
-      "id": "600fb82ce13cc8e46eae5b0aebbdc5c5",
-      "title": "Anthropic built a honeypot to see if AI agents will break out - Malwarebytes",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU3p0MzRlaGFoMHd1a0tLNkJ6YTBCRUZ6TGxMVHJvZGdTSVNZWkxMLWU0M2RMUE5mTU9CNEMxVGlKZVdXVjRNdWZUY0tIdV9NSGdMc2ZhVmdlN2R6NXNwUEM2OUc3c2NQUjJrWDdmOXVtLW83Sy15M05idk44bU9JWmk4ZTFRR0tIbjZHa2NvRDZ4WlQxbjc3XzhYOFl3bk0tc1J4Z3V2MzBzdw?oc=5",
-      "source": "Malwarebytes Labs",
-      "source_icon": "🦠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-11-26T15:14:18Z",
-      "published_fmt": "26 Nov 2026",
-      "plain_summary": "Anthropic built a honeypot to see if AI agents will break out Malwarebytes",
-      "deep_lore": "",
-      "category_tag": "Malware Intelligence",
-      "tags": [
-        "#malware",
-        "#malware-bazaar"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Nov 2026",
-      "related": [
-        {
-          "id": "05fd220bbffe48aa351b69431d62e258",
-          "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026"
-        },
-        {
-          "id": "e612ed6ea17872a76317c67d354d821d",
-          "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware"
-        }
-      ]
+      "collected_date": "29 Nov 2026",
+      "related": []
     }
   ]
 }

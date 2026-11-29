@@ -1,11 +1,11 @@
 {
-  "last_update": "28 Nov 2026, 13:42 IST",
-  "sources_healthy": 73,
-  "sources_failed": 1,
-  "articles_today": 38,
-  "duplicates_discarded": 3,
-  "articles_total": 15609,
-  "runtime": "49 sec",
+  "last_update": "29 Nov 2026, 13:16 IST",
+  "sources_healthy": 71,
+  "sources_failed": 3,
+  "articles_today": 24,
+  "duplicates_discarded": 7,
+  "articles_total": 15633,
+  "runtime": "42 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -16,8 +16,16 @@
   },
   "errors_list": [
     {
+      "name": "Forensic Focus",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:forensicfocus.com&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
       "name": "CrowdStrike Blog",
       "error": "<unknown>:2:0: not well-formed (invalid token)"
+    },
+    {
+      "name": "Forensic Toxicology",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Forensic+Toxicology%22+journal&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }

@@ -1,52 +1,5 @@
 [
   {
-    "timestamp": "2026-08-21T02:08:11.888229+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 67,
-    "sources_failed": 7,
-    "new_articles_count": 238,
-    "total_articles": 9518,
-    "runtime": "3 min 37 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": [
-      {
-        "name": "Forensic Focus",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "DFRWS",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "SANS Stormcast",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "Malwarebytes Labs",
-        "error": "<unknown>:2:1: not well-formed (invalid token)"
-      },
-      {
-        "name": "MSAB Blog",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "ESET Research",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "ScienceDaily Forensics",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-22T01:59:55.398620+00:00",
     "sources_checked": 62,
     "sources_healthy": 67,
@@ -2904,6 +2857,37 @@
       {
         "name": "CrowdStrike Blog",
         "error": "<unknown>:2:0: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-29T07:46:40.367411+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 71,
+    "sources_failed": 3,
+    "new_articles_count": 31,
+    "total_articles": 15633,
+    "runtime": "42 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "Forensic Focus",
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:forensicfocus.com&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
+      },
+      {
+        "name": "Forensic Toxicology",
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Forensic+Toxicology%22+journal&hl=en-US&gl=US&ceid=US:en"
       }
     ]
   }
