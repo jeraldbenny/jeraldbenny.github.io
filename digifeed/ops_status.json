@@ -1,11 +1,11 @@
 {
-  "last_update": "01 Dec 2026, 21:51 IST",
-  "sources_healthy": 72,
-  "sources_failed": 2,
-  "articles_today": 57,
-  "duplicates_discarded": 1,
-  "articles_total": 15728,
-  "runtime": "58 sec",
+  "last_update": "03 Dec 2026, 03:19 IST",
+  "sources_healthy": 73,
+  "sources_failed": 1,
+  "articles_today": 60,
+  "duplicates_discarded": 8,
+  "articles_total": 15788,
+  "runtime": "1 min 15 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -18,10 +18,6 @@
     {
       "name": "CrowdStrike Blog",
       "error": "<unknown>:2:0: not well-formed (invalid token)"
-    },
-    {
-      "name": "Forensic Toxicology",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Forensic+Toxicology%22+journal&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }
