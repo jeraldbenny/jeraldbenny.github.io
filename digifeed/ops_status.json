@@ -1,11 +1,11 @@
 {
-  "last_update": "04 Dec 2026, 06:47 IST",
+  "last_update": "05 Dec 2026, 13:40 IST",
   "sources_healthy": 72,
   "sources_failed": 2,
-  "articles_today": 57,
-  "duplicates_discarded": 2,
-  "articles_total": 15845,
-  "runtime": "1 min 23 sec",
+  "articles_today": 55,
+  "duplicates_discarded": 4,
+  "articles_total": 15900,
+  "runtime": "59 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -16,8 +16,8 @@
   },
   "errors_list": [
     {
-      "name": "Didier Stevens",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Didier+Stevens%22+malware&hl=en-US&gl=US&ceid=US:en"
+      "name": "This Week in 4n6",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:thisweekin4n6.com+OR+%22thisweekin4n6%22&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "CrowdStrike Blog",
