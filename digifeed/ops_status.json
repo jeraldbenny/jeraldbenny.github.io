@@ -1,11 +1,11 @@
 {
-  "last_update": "05 Dec 2026, 13:40 IST",
-  "sources_healthy": 72,
-  "sources_failed": 2,
-  "articles_today": 55,
-  "duplicates_discarded": 4,
-  "articles_total": 15900,
-  "runtime": "59 sec",
+  "last_update": "06 Dec 2026, 13:25 IST",
+  "sources_healthy": 73,
+  "sources_failed": 1,
+  "articles_today": 25,
+  "duplicates_discarded": 7,
+  "articles_total": 15925,
+  "runtime": "49 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -15,10 +15,6 @@
     "MalwareBazaar": "✔"
   },
   "errors_list": [
-    {
-      "name": "This Week in 4n6",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:thisweekin4n6.com+OR+%22thisweekin4n6%22&hl=en-US&gl=US&ceid=US:en"
-    },
     {
       "name": "CrowdStrike Blog",
       "error": "<unknown>:2:0: not well-formed (invalid token)"
