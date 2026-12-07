@@ -1,17 +1,17 @@
 {
-  "last_updated": "06 December 2026, 13:25 IST",
-  "total": 25,
+  "last_updated": "07 December 2026, 14:12 IST",
+  "total": 33,
   "articles": [
     {
-      "id": "0f0dd34bd11ec6f09f8125215576e77b",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
-      "published": "2026-12-05T11:16:48Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change.",
+      "id": "a08557da5bb9875a59d0f68a4af0a839",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_4.png",
+      "published": "2026-12-07T08:30:41Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -19,29 +19,149 @@
         "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "06 Dec 2026",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "25afddad7a3256c5ef4c2a4bf473ec94",
-          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+          "id": "10502c710e062ab0772cb40aac3dbf67",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
         },
         {
-          "id": "6a53af0a4d3ec0c6f2d3509f7e065cdb",
-          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+          "id": "6ee983404ee1cd9bb102cf9531f588ec",
+          "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206 - SANS Internet Storm Center"
         }
       ]
     },
     {
-      "id": "6a53af0a4d3ec0c6f2d3509f7e065cdb",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "id": "10502c710e062ab0772cb40aac3dbf67",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+      "published": "2026-12-07T08:28:10Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "4018e16ab2713dff25ef67580c1cf2ce",
+          "title": "Liberty Mutual investigates data breach after hackers email customers"
+        },
+        {
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
+        }
+      ]
+    },
+    {
+      "id": "6ee983404ee1cd9bb102cf9531f588ec",
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206 - SANS Internet Storm Center",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCRmdvVlFHclhNWjJXVnlBMU9Ma3d0dVJSSktyVk4wV2pieDB0ak13QXNYbnlUMDVDMU9YLUxvZUxJSEVmaU8waDZnMTg?oc=5",
+      "source": "SANS Stormcast",
+      "source_icon": "📡",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-07T02:26:52Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206 SANS Internet Storm Center",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
+        },
+        {
+          "id": "10502c710e062ab0772cb40aac3dbf67",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+        }
+      ]
+    },
+    {
+      "id": "3e58bd1718633c9975757c65bee9018c",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_1.png",
+      "published": "2026-12-06T21:27:55Z",
+      "published_fmt": "06 Dec 2026",
+      "plain_summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
+        },
+        {
+          "id": "10502c710e062ab0772cb40aac3dbf67",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+        }
+      ]
+    },
+    {
+      "id": "4018e16ab2713dff25ef67580c1cf2ce",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_1.png",
+      "published": "2026-12-06T21:01:30Z",
+      "published_fmt": "06 Dec 2026",
+      "plain_summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "3aff44ac4ed95afea686e51f975d7882",
+          "title": "Monash IVF data breach exposes fertility, patient data"
+        },
+        {
+          "id": "10502c710e062ab0772cb40aac3dbf67",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+        }
+      ]
+    },
+    {
+      "id": "ba4cba999650519f0d10a6cc1e0f9828",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/dfir_3.png",
-      "published": "2026-12-05T19:29:11Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "published": "2026-12-06T18:36:49Z",
+      "published_fmt": "06 Dec 2026",
+      "plain_summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -50,28 +170,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "4344bed04501abea68e5fc6e87060706",
-          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
         },
         {
-          "id": "0f0dd34bd11ec6f09f8125215576e77b",
-          "title": "The State of Cybersecurity in the Age of AI"
+          "id": "10502c710e062ab0772cb40aac3dbf67",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
         }
       ]
     },
     {
-      "id": "25afddad7a3256c5ef4c2a4bf473ec94",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
-      "published": "2026-12-05T17:28:53Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.",
+      "id": "595af54166fb4b20e535cc5be5083317",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_2.png",
+      "published": "2026-12-06T17:23:14Z",
+      "published_fmt": "06 Dec 2026",
+      "plain_summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -80,28 +200,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "0f0dd34bd11ec6f09f8125215576e77b",
-          "title": "The State of Cybersecurity in the Age of AI"
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
         },
         {
-          "id": "809ff6d0d73a375b26a7a2a26b37651a",
-          "title": "GL.iNet admits using reverse shells on routers during breach response"
+          "id": "10502c710e062ab0772cb40aac3dbf67",
+          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
         }
       ]
     },
     {
-      "id": "809ff6d0d73a375b26a7a2a26b37651a",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "id": "3aff44ac4ed95afea686e51f975d7882",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/dfir_5.png",
-      "published": "2026-12-05T15:05:15Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "published": "2026-12-06T15:13:25Z",
+      "published_fmt": "06 Dec 2026",
+      "plain_summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -110,58 +230,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "25afddad7a3256c5ef4c2a4bf473ec94",
-          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+          "id": "4018e16ab2713dff25ef67580c1cf2ce",
+          "title": "Liberty Mutual investigates data breach after hackers email customers"
         },
         {
-          "id": "0f0dd34bd11ec6f09f8125215576e77b",
-          "title": "The State of Cybersecurity in the Age of AI"
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
         }
       ]
     },
     {
-      "id": "d50079fda8428579465761a863d9159b",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_3.png",
-      "published": "2026-12-05T14:10:19Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "[...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "0f0dd34bd11ec6f09f8125215576e77b",
-          "title": "The State of Cybersecurity in the Age of AI"
-        },
-        {
-          "id": "6a53af0a4d3ec0c6f2d3509f7e065cdb",
-          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
-        }
-      ]
-    },
-    {
-      "id": "e7d9a9d8ca13d8a2e225f994373ddba8",
-      "title": "How Cape Town’s forensic crisis complicates identification of bodies found at sea - thepost.co.za",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS0tySTlsSy12ektORmY4TjFMeThyVzZzZHNQSFVvOGQzbU1Nc0V1N3VvWWF5WjFGeFVEall4YWE0d2lOekVtS1NZVWNOUWM4Zk9EcU9XbFgtSk5jX0lhb253Ni1RdUVvQ05yWWQ3ZHlpME5WVmJZYWlUU2ZqWk5FY0JqaEs2OFZDQVdpdkZwQTROSWthLXVDWDE1MXZORmVyRnVyY0JEMHQ0R1FSc1JPQV9TaEpJdmM3bVVNRUN5b3NleVRMWmdvZWhxRDBzTk53eURXc3l5VThpVVA4UWc?oc=5",
-      "source": "FS, Medicine and Pathology",
+      "id": "7b5455e35c256bf39362129a5855b19f",
+      "title": "Forensic science student obsessed with ‘Dexter’ pleads guilty to murdering woman ‘in meticulous detail’ - WWNY",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3lfdlAzOGhKQnFqbDRXTmFfRFZRWHVvelBOamFqRlRGSEVDSWUyTU16V2R2OURkOGF0VHM5dnpCYXFxUWdpQVJMazJrMzBxcWNodmI2WFdHYzBwUGlnUUFLbXlISUVuc1l6N0VrWWRtWHlBc2M4dnQ3LVdYa24zWFc4ZjdsTU5fSXQ1UUp1RGRMQTB2a0dKSmttWWVsS2Nfd3c1RWM0RTNPcUVibWJDREJ6VlFFNmVuclRxZVo3bmVwU0IxSVQw0gHbAUFVX3lxTE5NZkZTMFNUbGw4S21pMm9udDR5cWN0SVBLaTJzWnYzODdadlJ4WkJMbUprSWxwdnpxQnpOWUNBSWlQczF0LVhoa3JFQ1FKTk1kUy1mLWRMSWJFRm95a3c1WDJ3SmN5Q05hTDl2NGo0ZWdUeFo0cEt2dzR3c3FJdTVFVGxnZFZoQjE4YUlfMlg1aTZscTc5N01yMjlhU2cwOFd5R2pMRnNqZllxTUxXczh3Nzk4Q0s0QWZ4SDU2ZlhzUF9zTzdCY1F2T29zQnNKWlFvQm4zUkhhZzZ0cw?oc=5",
+      "source": "Google News: Forensic Science",
       "source_icon": "🔬",
-      "image": "images/forensics_2.png",
-      "published": "2026-12-05T15:43:54Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "How Cape Town’s forensic crisis complicates identification of bodies found at sea thepost.co.za",
+      "image": "images/forensics_4.png",
+      "published": "2026-12-04T22:26:00Z",
+      "published_fmt": "04 Dec 2026",
+      "plain_summary": "Forensic science student obsessed with ‘Dexter’ pleads guilty to murdering woman ‘in meticulous detail’ WWNY",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -170,528 +260,689 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 20,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "4344bed04501abea68e5fc6e87060706",
-          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+          "id": "5640d9ab59bcfb9ec33cdf249cada860",
+          "title": "DNA test ‘positive’ in colleague’s rape attempt case against DNA lab employee - Prothom Alo English"
+        },
+        {
+          "id": "6ee983404ee1cd9bb102cf9531f588ec",
+          "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206 - SANS Internet Storm Center"
         }
       ]
     },
     {
-      "id": "26e743d266dc9e650bf8ec033a50b287",
-      "title": "[Threat IOC] StrelaStealer domain: flex32.dk",
-      "link": "https://threatfox.abuse.ch/ioc/2076759/",
+      "id": "5640d9ab59bcfb9ec33cdf249cada860",
+      "title": "DNA test ‘positive’ in colleague’s rape attempt case against DNA lab employee - Prothom Alo English",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ec0F2R0tHMk9scVVvSnhZN3RyTS1pNElTbXBnN1pWUzNLdm1tc0FudURuZmp1SS1ad0pXSEo1Q2llb1Rzb2xCUG1FczhJRHlKajFxT043YUtfWVHSAWhBVV95cUxQTVk3a0o2Ml9STk9ERkxuU1dsWTFvTVBVbnlqakFNbVR0T1BpdDFSRnpjMWwyc2hNYUhSTzk1X1UtUzBOeHZtTnBPVzJud1JsZnZ5aDdzeVd2Zll3eEJHNXlxeWRMaDVVbw?oc=5",
+      "source": "Google News: DNA Profiling",
+      "source_icon": "🧬",
+      "image": "images/forensics_5.png",
+      "published": "2026-12-07T07:18:01Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "DNA test ‘positive’ in colleague’s rape attempt case against DNA lab employee Prothom Alo English",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "7b5455e35c256bf39362129a5855b19f",
+          "title": "Forensic science student obsessed with ‘Dexter’ pleads guilty to murdering woman ‘in meticulous detail’ - WWNY"
+        },
+        {
+          "id": "6ee983404ee1cd9bb102cf9531f588ec",
+          "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206 - SANS Internet Storm Center"
+        }
+      ]
+    },
+    {
+      "id": "d1cccd5634d4840a9f4dd89777c9e2c3",
+      "title": "Research Paper: EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics",
+      "link": "https://arxiv.org/abs/2612.06967v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_4.png",
+      "published": "2026-12-04T06:55:15Z",
+      "published_fmt": "04 Dec 2026",
+      "plain_summary": "Large language models are increasingly used as automatic judges, yet high accuracy on a fixed benchmark does not show that a judge is responding to the evidence that should determine its decision.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#digital-forensics"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 110,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "849a6a82bd03ab72516525d9acd3896e",
+          "title": "Research Paper: Cryptography for Secure Cooperation among AI Agents"
+        },
+        {
+          "id": "ef2d7770c086ebc235624028e4140ce1",
+          "title": "Research Paper: Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis"
+        }
+      ]
+    },
+    {
+      "id": "849a6a82bd03ab72516525d9acd3896e",
+      "title": "Research Paper: Cryptography for Secure Cooperation among AI Agents",
+      "link": "https://arxiv.org/abs/2612.06371v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-03T03:37:23Z",
+      "published_fmt": "03 Dec 2026",
+      "plain_summary": "Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 85,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "d1cccd5634d4840a9f4dd89777c9e2c3",
+          "title": "Research Paper: EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics"
+        },
+        {
+          "id": "ef2d7770c086ebc235624028e4140ce1",
+          "title": "Research Paper: Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis"
+        }
+      ]
+    },
+    {
+      "id": "90bae6bf95eac5c82957d673d6129a3b",
+      "title": "[Threat IOC] StrelaStealer domain: wakeofbake.com",
+      "link": "https://threatfox.abuse.ch/ioc/2080370/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
+      "published": "2026-12-07T08:37:31Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for StrelaStealer. Type: domain. Threat Category: payload_delivery. Reporter: threatcat_ch.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#strelastealer"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
+        },
+        {
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
+        }
+      ]
+    },
+    {
+      "id": "f1c48efea08f1c6d84b963e6594d1445",
+      "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2",
+      "link": "https://threatfox.abuse.ch/ioc/2080369/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-07T08:35:51Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
+        },
+        {
+          "id": "fbd597fc0be329f1e792f6b5841e4ba7",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dbcf3852c3d8dbc2249c81bb4a383a6863897462fa0c300f153c96e40955e16c"
+        }
+      ]
+    },
+    {
+      "id": "776893e46e868d939264f4e1d75b7e03",
+      "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55",
+      "link": "https://threatfox.abuse.ch/ioc/2080368/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-07T08:35:50Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
+        },
+        {
+          "id": "fbd597fc0be329f1e792f6b5841e4ba7",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dbcf3852c3d8dbc2249c81bb4a383a6863897462fa0c300f153c96e40955e16c"
+        }
+      ]
+    },
+    {
+      "id": "fbd597fc0be329f1e792f6b5841e4ba7",
+      "title": "[Threat IOC] Unknown malware sha256_hash: dbcf3852c3d8dbc2249c81bb4a383a6863897462fa0c300f153c96e40955e16c",
+      "link": "https://threatfox.abuse.ch/ioc/2080367/",
       "source": "ThreatFox",
       "source_icon": "📡",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
-      "published": "2026-12-06T07:48:35Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for StrelaStealer. Type: domain. Threat Category: payload_delivery. Reporter: threatcat_ch.",
+      "published": "2026-12-07T08:35:49Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#strelastealer"
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "f4c7525dd03e3f5919c6c8997aff98b7",
-          "title": "[Threat IOC] StrelaStealer domain: fetchingforfreedom.com"
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
         },
         {
-          "id": "b0f6c2471100121459526088c5d02501",
-          "title": "[Threat IOC] ClearFake domain: dgkk523y.evaeducation.org"
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
         }
       ]
     },
     {
-      "id": "1345bd1d0f89aebac7637bef0a228134",
-      "title": "[Threat IOC] AMOS sha256_hash: 1dccd851525dce9c4092addff075d6a675e2acb873e3cb6b6ca0cdc407c52d61",
-      "link": "https://threatfox.abuse.ch/ioc/2076758/",
+      "id": "c7f9e74453c33cf59a61a25b96e5ed89",
+      "title": "[Threat IOC] Unknown malware sha256_hash: cb091e2797c269f5dd5d658892c33700992d12e7db887ee1620288514e74a969",
+      "link": "https://threatfox.abuse.ch/ioc/2080366/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_1.png",
-      "published": "2026-12-06T07:47:49Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for AMOS. Type: sha256_hash. Threat Category: payload. Reporter: c4ffeine.",
+      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
+      "published": "2026-12-07T08:35:48Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#amos"
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "ccd9c203d2647d5a039ff92bfd409c45",
-          "title": "[Threat IOC] AMOS sha256_hash: 76ead2b7aeae0c3865ea28797d61e5be5d23b5e034f06c0ee7725433673cc74f"
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
         },
         {
-          "id": "88f322d3ab14408bb4d875607e556da7",
-          "title": "[Threat IOC] AMOS sha256_hash: 18f8a9d3f81213587e4afa1b4462763deacee6597bdaf86ea51479721f605d16"
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
         }
       ]
     },
     {
-      "id": "ccd9c203d2647d5a039ff92bfd409c45",
-      "title": "[Threat IOC] AMOS sha256_hash: 76ead2b7aeae0c3865ea28797d61e5be5d23b5e034f06c0ee7725433673cc74f",
-      "link": "https://threatfox.abuse.ch/ioc/2076757/",
+      "id": "c1f5d5f22cbb639fb033a64120a1795d",
+      "title": "[Threat IOC] Unknown malware sha256_hash: c95740ffba98f6d7b0754801671c20c021bd7ade47ddc054696dc084975b739e",
+      "link": "https://threatfox.abuse.ch/ioc/2080365/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-06T07:45:46Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for AMOS. Type: sha256_hash. Threat Category: payload. Reporter: c4ffeine.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#amos"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "1345bd1d0f89aebac7637bef0a228134",
-          "title": "[Threat IOC] AMOS sha256_hash: 1dccd851525dce9c4092addff075d6a675e2acb873e3cb6b6ca0cdc407c52d61"
-        },
-        {
-          "id": "88f322d3ab14408bb4d875607e556da7",
-          "title": "[Threat IOC] AMOS sha256_hash: 18f8a9d3f81213587e4afa1b4462763deacee6597bdaf86ea51479721f605d16"
-        }
-      ]
-    },
-    {
-      "id": "b0f6c2471100121459526088c5d02501",
-      "title": "[Threat IOC] ClearFake domain: dgkk523y.evaeducation.org",
-      "link": "https://threatfox.abuse.ch/ioc/2076756/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_1.png",
-      "published": "2026-12-06T07:44:52Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#clearfake"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "26e743d266dc9e650bf8ec033a50b287",
-          "title": "[Threat IOC] StrelaStealer domain: flex32.dk"
-        },
-        {
-          "id": "f4c7525dd03e3f5919c6c8997aff98b7",
-          "title": "[Threat IOC] StrelaStealer domain: fetchingforfreedom.com"
-        }
-      ]
-    },
-    {
-      "id": "88f322d3ab14408bb4d875607e556da7",
-      "title": "[Threat IOC] AMOS sha256_hash: 18f8a9d3f81213587e4afa1b4462763deacee6597bdaf86ea51479721f605d16",
-      "link": "https://threatfox.abuse.ch/ioc/2076755/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-06T07:43:44Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for AMOS. Type: sha256_hash. Threat Category: payload. Reporter: c4ffeine.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#amos"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "1345bd1d0f89aebac7637bef0a228134",
-          "title": "[Threat IOC] AMOS sha256_hash: 1dccd851525dce9c4092addff075d6a675e2acb873e3cb6b6ca0cdc407c52d61"
-        },
-        {
-          "id": "ccd9c203d2647d5a039ff92bfd409c45",
-          "title": "[Threat IOC] AMOS sha256_hash: 76ead2b7aeae0c3865ea28797d61e5be5d23b5e034f06c0ee7725433673cc74f"
-        }
-      ]
-    },
-    {
-      "id": "f4c7525dd03e3f5919c6c8997aff98b7",
-      "title": "[Threat IOC] StrelaStealer domain: fetchingforfreedom.com",
-      "link": "https://threatfox.abuse.ch/ioc/2076754/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_2.png",
-      "published": "2026-12-06T07:43:36Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for StrelaStealer. Type: domain. Threat Category: payload_delivery. Reporter: threatcat_ch.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#strelastealer"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "26e743d266dc9e650bf8ec033a50b287",
-          "title": "[Threat IOC] StrelaStealer domain: flex32.dk"
-        },
-        {
-          "id": "b0f6c2471100121459526088c5d02501",
-          "title": "[Threat IOC] ClearFake domain: dgkk523y.evaeducation.org"
-        }
-      ]
-    },
-    {
-      "id": "ddb8c81453b470b3d9b2aee1ade01745",
-      "title": "[Threat IOC] AMOS sha256_hash: d589ebf8db9901182598ba342b8a1f34756c2a93cde5c28ff17d11320a3184de",
-      "link": "https://threatfox.abuse.ch/ioc/2076753/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_5.png",
-      "published": "2026-12-06T07:41:56Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for AMOS. Type: sha256_hash. Threat Category: payload. Reporter: c4ffeine.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#amos"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "1345bd1d0f89aebac7637bef0a228134",
-          "title": "[Threat IOC] AMOS sha256_hash: 1dccd851525dce9c4092addff075d6a675e2acb873e3cb6b6ca0cdc407c52d61"
-        },
-        {
-          "id": "ccd9c203d2647d5a039ff92bfd409c45",
-          "title": "[Threat IOC] AMOS sha256_hash: 76ead2b7aeae0c3865ea28797d61e5be5d23b5e034f06c0ee7725433673cc74f"
-        }
-      ]
-    },
-    {
-      "id": "2af281be5e260a66b1ce3ce67d56e72c",
-      "title": "[Threat IOC] AMOS sha256_hash: 9ab55c8495998236fdc635bc83153b2ff1cd314ada1e0cf889194b12eb247211",
-      "link": "https://threatfox.abuse.ch/ioc/2076752/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
-      "published": "2026-12-06T07:39:53Z",
-      "published_fmt": "06 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for AMOS. Type: sha256_hash. Threat Category: payload. Reporter: c4ffeine.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#amos"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "1345bd1d0f89aebac7637bef0a228134",
-          "title": "[Threat IOC] AMOS sha256_hash: 1dccd851525dce9c4092addff075d6a675e2acb873e3cb6b6ca0cdc407c52d61"
-        },
-        {
-          "id": "ccd9c203d2647d5a039ff92bfd409c45",
-          "title": "[Threat IOC] AMOS sha256_hash: 76ead2b7aeae0c3865ea28797d61e5be5d23b5e034f06c0ee7725433673cc74f"
-        }
-      ]
-    },
-    {
-      "id": "40f8c69609b9bcf7122f6045ccb6f062",
-      "title": "[LOW CVE] CVE-2026-138211 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138211",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-11-29T10:16:58Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A vulnerability was identified in CCExtractor up to 0.96.6. This affects the function process_avc_sample of the file src/lib_ccx/mp4.c of the component MP4 AVC track parser. The manipulation leads to out-of-bounds read.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
-        },
-        {
-          "id": "7bce8a1f51083dc9c4fcd5fffc57c121",
-          "title": "[LOW CVE] CVE-2026-138209 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "11d8b38fd8b08bea2971153271fb6994",
-      "title": "[LOW CVE] CVE-2026-138208 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138208",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
-      "published": "2026-11-29T09:16:56Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A vulnerability has been found in MediaArea MediaInfoLib up to 26.10. Impacted is the function File_Mpeg4::moov_trak_mdia_minf_stbl_stts of the file Source/MediaInfo/Multiple/File_Mpeg4_Elements.cpp of the component MPEG-4 Parser.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
-        },
-        {
-          "id": "7bce8a1f51083dc9c4fcd5fffc57c121",
-          "title": "[LOW CVE] CVE-2026-138209 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "7bce8a1f51083dc9c4fcd5fffc57c121",
-      "title": "[LOW CVE] CVE-2026-138209 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138209",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
-      "published": "2026-11-29T09:16:56Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A vulnerability was found in BBC bmx up to 1.7. The affected element is the function GetReferencedPackage of the file src/mxf_reader/MXFFileReader.cpp of the component mxf2raw. Performing a manipulation results in uncontrolled recursion.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
-        },
-        {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "73965e380fefcf041ffbab3c086818b9",
-      "title": "[LOW CVE] CVE-2026-138210 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138210",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_3.png",
-      "published": "2026-11-29T09:16:56Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A vulnerability was determined in BBC bmx 1.6.0. The impacted element is the function mxf_get_ul of the file deps/libMXF/mxf/mxf_header_metadata.c of the component libMXF. Executing a manipulation can lead to out-of-bounds read.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
-        },
-        {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "66b796d3649125d30b361bd859b70a30",
-      "title": "[LOW CVE] CVE-2026-138207 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138207",
-      "source": "NVD API",
-      "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-11-29T09:16:55Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file src/permissions/loader.ts of the component Permission Loader. This manipulation causes incorrect control flow scoping.",
+      "published": "2026-12-07T08:35:47Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
       "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
+      "category_tag": "IOC Feed",
       "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
         },
         {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
         }
       ]
     },
     {
-      "id": "8a3bfeb65f955995818ebd264a538bf5",
-      "title": "[LOW CVE] CVE-2026-138205 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138205",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
-      "published": "2026-11-29T08:17:01Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A security vulnerability has been detected in shareAI-lab Kode-CLI up to 2.2.1. This affects the function readSettingsFile of the file packages/config/src/files.ts of the component Permission Settings Loader.",
+      "id": "69ae0b9c2b5ffb01c04847e6a1e0e450",
+      "title": "[Threat IOC] Unknown malware sha256_hash: a1e140c4ee9481f1ed433a88426677a613c165d0ef3e42be53bef64783911dd2",
+      "link": "https://threatfox.abuse.ch/ioc/2080364/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_3.png",
+      "published": "2026-12-07T08:35:45Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
       "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
+      "category_tag": "IOC Feed",
       "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
         },
         {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
         }
       ]
     },
     {
-      "id": "03be28e3d93c6a9071db58eb4ad3d68f",
-      "title": "[LOW CVE] CVE-2026-138206 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138206",
+      "id": "2e6c43a1ac972dd8ff8fce5e1c8ef2ca",
+      "title": "[Threat IOC] Unknown malware sha256_hash: 9f6c49aff3acfdaae2a4993bd4137241784e6b362ee18da5184714820c016a3b",
+      "link": "https://threatfox.abuse.ch/ioc/2080363/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
+      "published": "2026-12-07T08:35:44Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "f1c48efea08f1c6d84b963e6594d1445",
+          "title": "[Threat IOC] Unknown malware sha256_hash: ec13d60c56cc970a6df73d0de534d810ddaf5d98b2c1adbb66ca91dd221ae8d2"
+        },
+        {
+          "id": "776893e46e868d939264f4e1d75b7e03",
+          "title": "[Threat IOC] Unknown malware sha256_hash: dc8ca458a132e78e62825a1e71df8b3e604283fda5a349fd97017a7192705c55"
+        }
+      ]
+    },
+    {
+      "id": "ef2d7770c086ebc235624028e4140ce1",
+      "title": "Research Paper: Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis",
+      "link": "https://arxiv.org/abs/2612.07856v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_5.png",
+      "published": "2026-12-04T17:35:19Z",
+      "published_fmt": "04 Dec 2026",
+      "plain_summary": "Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#machine-learning"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 80,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "d1cccd5634d4840a9f4dd89777c9e2c3",
+          "title": "Research Paper: EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics"
+        },
+        {
+          "id": "849a6a82bd03ab72516525d9acd3896e",
+          "title": "Research Paper: Cryptography for Secure Cooperation among AI Agents"
+        }
+      ]
+    },
+    {
+      "id": "7bd90bfcc4cea9cc686fb36da8a42d4f",
+      "title": "[HIGH CVE] CVE-2026-127147 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127147",
       "source": "NVD API",
       "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
-      "published": "2026-11-29T08:17:01Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A vulnerability was detected in Neovateai neovate-code up to 0.28.5. This vulnerability affects the function createTaskTool of the file src/tools/task.ts of the component Subagent Tool Approval Callback.",
+      "published": "2026-11-30T09:17:19Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "The CmpSettings component of the CODESYS Control runtime system performs improper length checking when handling online service requests, resulting in an integer underflow.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#low-severity"
+        "#high-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
+          "id": "e4516de43349962ef26e8b3473b3bf22",
+          "title": "[HIGH CVE] CVE-2026-127072 in Various Systems"
         },
         {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
+          "id": "75c723008aca84981b3c53566ab65cac",
+          "title": "[CRITICAL CVE] CVE-2026-127148 in Various Systems"
         }
       ]
     },
     {
-      "id": "872720e0ef807a3e3838bac7dc693779",
-      "title": "[LOW CVE] CVE-2026-138203 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138203",
+      "id": "75c723008aca84981b3c53566ab65cac",
+      "title": "[CRITICAL CVE] CVE-2026-127148 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
-      "published": "2026-11-29T08:17:00Z",
-      "published_fmt": "29 Nov 2026",
-      "plain_summary": "A weakness has been identified in itsourcecode Event Management System 1.0. Affected by this issue is some unknown functionality of the file registration.php of the component Registration Endpoint.",
+      "image": "images/cve_4.png",
+      "published": "2026-11-30T09:17:19Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#low-severity"
+        "#critical-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
+          "id": "10b407b3aa3138556c298d61046fae43",
+          "title": "[CRITICAL CVE] CVE-2026-127071 in Various Systems"
         },
         {
-          "id": "11d8b38fd8b08bea2971153271fb6994",
-          "title": "[LOW CVE] CVE-2026-138208 in Various Systems"
+          "id": "7bd90bfcc4cea9cc686fb36da8a42d4f",
+          "title": "[HIGH CVE] CVE-2026-127147 in Various Systems"
         }
       ]
     },
     {
-      "id": "bfdc01f9d94cfb21a7b552f4ffa81154",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_1.png",
-      "published": "2026-12-05T20:33:30Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "id": "d5496807cd6b1198a167bc26bc45adf6",
+      "title": "[MEDIUM CVE] CVE-2026-124264 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124264",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "published": "2026-11-30T09:17:18Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in silverplugins217 Dynamic Text Field For Contact Form 7 dynamic-text-field-for-contact-form-7 allows Code Injection.This issue affects Dynamic Text Field For Contact Form 7: from n/a through 1.0.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "a4d61feae0d27e883a63eb7e7cfd1d05",
+          "title": "[MEDIUM CVE] CVE-2026-127146 in Various Systems"
+        },
+        {
+          "id": "4e0de234838ead4bfb177f134fc67381",
+          "title": "[MEDIUM CVE] CVE-2025-27757 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "10b407b3aa3138556c298d61046fae43",
+      "title": "[CRITICAL CVE] CVE-2026-127071 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127071",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
+      "published": "2026-11-30T09:17:18Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "The affected products contain a use-after-free vulnerability in the WebSocket handling of the web server component.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#critical-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "75c723008aca84981b3c53566ab65cac",
+          "title": "[CRITICAL CVE] CVE-2026-127148 in Various Systems"
+        },
+        {
+          "id": "7bd90bfcc4cea9cc686fb36da8a42d4f",
+          "title": "[HIGH CVE] CVE-2026-127147 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "e4516de43349962ef26e8b3473b3bf22",
+      "title": "[HIGH CVE] CVE-2026-127072 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127072",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+      "published": "2026-11-30T09:17:18Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "The affected products perform insufficient validation of length values when processing WebVisu HTTP or WebSocket requests, resulting in an integer underflow.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "7bd90bfcc4cea9cc686fb36da8a42d4f",
+          "title": "[HIGH CVE] CVE-2026-127147 in Various Systems"
+        },
+        {
+          "id": "75c723008aca84981b3c53566ab65cac",
+          "title": "[CRITICAL CVE] CVE-2026-127148 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "a4d61feae0d27e883a63eb7e7cfd1d05",
+      "title": "[MEDIUM CVE] CVE-2026-127146 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127146",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
+      "published": "2026-11-30T09:17:18Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "The CmpAppBP component of the CODESYS Control runtime system does not sufficiently verify authorization for some debug operations.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "d5496807cd6b1198a167bc26bc45adf6",
+          "title": "[MEDIUM CVE] CVE-2026-124264 in Various Systems"
+        },
+        {
+          "id": "4e0de234838ead4bfb177f134fc67381",
+          "title": "[MEDIUM CVE] CVE-2025-27757 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "4e0de234838ead4bfb177f134fc67381",
+      "title": "[MEDIUM CVE] CVE-2025-27757 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-27757",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
+      "published": "2026-11-30T09:17:17Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "A reflected cross-site scripting (XSS) vulnerability was discovered in Nokia BMC versions earlier than R14. Unvalidated input from an HTTP request could potentially be sent back to the response page without proper validation.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "d5496807cd6b1198a167bc26bc45adf6",
+          "title": "[MEDIUM CVE] CVE-2026-124264 in Various Systems"
+        },
+        {
+          "id": "a4d61feae0d27e883a63eb7e7cfd1d05",
+          "title": "[MEDIUM CVE] CVE-2026-127146 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "80dbb19935aea43e01d3e021047ff71c",
+      "title": "[MEDIUM CVE] CVE-2025-0983 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-0983",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
+      "published": "2026-11-30T09:17:16Z",
+      "published_fmt": "30 Nov 2026",
+      "plain_summary": "A stored cross-site scripting (XSS) vulnerability was discovered in BMC versions earlier than R14. In a successful exploit, an authenticated attacker could potentially inject scripts that are stored on the server.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "d5496807cd6b1198a167bc26bc45adf6",
+          "title": "[MEDIUM CVE] CVE-2026-124264 in Various Systems"
+        },
+        {
+          "id": "a4d61feae0d27e883a63eb7e7cfd1d05",
+          "title": "[MEDIUM CVE] CVE-2026-127146 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "16e4de754a44cb5ec0636b4833a56164",
+      "title": "Research Paper: Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+      "link": "https://arxiv.org/abs/2612.07089v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_4.png",
+      "published": "2026-12-04T08:52:09Z",
+      "published_fmt": "04 Dec 2026",
+      "plain_summary": "Detectors of AI-generated speech are trained on public corpora of real and synthetic audio.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#media-forensics"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 10,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "d1cccd5634d4840a9f4dd89777c9e2c3",
+          "title": "Research Paper: EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics"
+        },
+        {
+          "id": "849a6a82bd03ab72516525d9acd3896e",
+          "title": "Research Paper: Cryptography for Secure Cooperation among AI Agents"
+        }
+      ]
+    },
+    {
+      "id": "29f17c4c7d01af5d76ed356556413e1a",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+      "published": "2026-12-07T06:16:21Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -700,58 +951,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "e1679672df836bee3cd29d2caae7a222",
-          "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+          "id": "c75e9d75ebe0737b90d60a179327c141",
+          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
         },
         {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
+          "id": "a08557da5bb9875a59d0f68a4af0a839",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
         }
       ]
     },
     {
-      "id": "4344bed04501abea68e5fc6e87060706",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "id": "c75e9d75ebe0737b90d60a179327c141",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
-      "published": "2026-12-05T18:12:30Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today.",
-      "deep_lore": "",
-      "category_tag": "GitHub Releases",
-      "tags": [
-        "#github",
-        "#release"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
-      "related": [
-        {
-          "id": "6a53af0a4d3ec0c6f2d3509f7e065cdb",
-          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
-        },
-        {
-          "id": "0f0dd34bd11ec6f09f8125215576e77b",
-          "title": "The State of Cybersecurity in the Age of AI"
-        }
-      ]
-    },
-    {
-      "id": "e1679672df836bee3cd29d2caae7a222",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
-      "published": "2026-12-05T11:04:59Z",
-      "published_fmt": "05 Dec 2026",
-      "plain_summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+      "published": "2026-12-07T05:42:14Z",
+      "published_fmt": "07 Dec 2026",
+      "plain_summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -760,15 +981,45 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "06 Dec 2026",
+      "collected_date": "07 Dec 2026",
       "related": [
         {
-          "id": "bfdc01f9d94cfb21a7b552f4ffa81154",
-          "title": "Mixpanel discloses new security breach impacting customers"
+          "id": "29f17c4c7d01af5d76ed356556413e1a",
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
         },
         {
-          "id": "40f8c69609b9bcf7122f6045ccb6f062",
-          "title": "[LOW CVE] CVE-2026-138211 in Various Systems"
+          "id": "7bd90bfcc4cea9cc686fb36da8a42d4f",
+          "title": "[HIGH CVE] CVE-2026-127147 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "15e1153af174cff4da8cd84705581b42",
+      "title": "Extortion gang emails LifeStance patients a link to leaked data - Malwarebytes",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjlmblFqNFR4dVZTT1pGUDh0Um9acG5DaVJscUxzWjl0Z1JzSFExbzBjX19IMW53eHY5bnNwSU1KeUl0d2VTYUcwZDJQbUk2OGRkSTZtaW1vZFM0Q2YtaXRQcUxVNEltaXhBU3F0WDdIM3hDVFhfREx3RWtHc2xMMGwyMnpRYkJSa24wVmJNZWJ0TURLeW1lUkc3TnJmV3R3MllhcVZoVmdjOGtfSzR5djRaa1g5R0hFUnNR?oc=5",
+      "source": "Malwarebytes Labs",
+      "source_icon": "🦠",
+      "image": "images/malware_2.png",
+      "published": "2026-12-04T16:19:32Z",
+      "published_fmt": "04 Dec 2026",
+      "plain_summary": "Extortion gang emails LifeStance patients a link to leaked data Malwarebytes",
+      "deep_lore": "",
+      "category_tag": "Malware Intelligence",
+      "tags": [
+        "#malware",
+        "#malware-bazaar"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "07 Dec 2026",
+      "related": [
+        {
+          "id": "6ee983404ee1cd9bb102cf9531f588ec",
+          "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206 - SANS Internet Storm Center"
+        },
+        {
+          "id": "4018e16ab2713dff25ef67580c1cf2ce",
+          "title": "Liberty Mutual investigates data breach after hackers email customers"
         }
       ]
     }

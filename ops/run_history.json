@@ -1,52 +1,5 @@
 [
   {
-    "timestamp": "2026-08-28T11:37:25.674335+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 67,
-    "sources_failed": 7,
-    "new_articles_count": 241,
-    "total_articles": 10617,
-    "runtime": "2 min 48 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": [
-      {
-        "name": "Forensic Focus",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "DFRWS",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "SANS Stormcast",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "Malwarebytes Labs",
-        "error": "<unknown>:2:0: syntax error"
-      },
-      {
-        "name": "MSAB Blog",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "ESET Research",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      },
-      {
-        "name": "ScienceDaily Forensics",
-        "error": "<unknown>:2:0: not well-formed (invalid token)"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-29T07:15:36.740491+00:00",
     "sources_checked": 62,
     "sources_healthy": 67,
@@ -2753,6 +2706,33 @@
       "MalwareBazaar": "✔"
     },
     "errors": [
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T08:42:47.286231+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 72,
+    "sources_failed": 2,
+    "new_articles_count": 34,
+    "total_articles": 15958,
+    "runtime": "46 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "DFRWS",
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22DFRWS%22+forensics&hl=en-US&gl=US&ceid=US:en"
+      },
       {
         "name": "CrowdStrike Blog",
         "error": "<unknown>:2:0: not well-formed (invalid token)"
