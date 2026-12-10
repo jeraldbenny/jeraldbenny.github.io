@@ -1,11 +1,11 @@
 {
-  "last_update": "09 Dec 2026, 17:17 IST",
-  "sources_healthy": 73,
-  "sources_failed": 1,
-  "articles_today": 47,
-  "duplicates_discarded": 1,
-  "articles_total": 16055,
-  "runtime": "57 sec",
+  "last_update": "10 Dec 2026, 20:10 IST",
+  "sources_healthy": 72,
+  "sources_failed": 2,
+  "articles_today": 55,
+  "duplicates_discarded": 4,
+  "articles_total": 16110,
+  "runtime": "1 min 0 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -16,8 +16,12 @@
   },
   "errors_list": [
     {
+      "name": "MSAB Blog",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:msab.com&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
       "name": "CrowdStrike Blog",
-      "error": "<unknown>:2:0: not well-formed (invalid token)"
+      "error": "<unknown>:2:2: not well-formed (invalid token)"
     }
   ]
 }
