@@ -1,11 +1,11 @@
 {
-  "last_update": "14 Dec 2026, 20:08 IST",
+  "last_update": "16 Dec 2026, 01:13 IST",
   "sources_healthy": 73,
   "sources_failed": 1,
-  "articles_today": 45,
-  "duplicates_discarded": 1,
-  "articles_total": 16270,
-  "runtime": "57 sec",
+  "articles_today": 59,
+  "duplicates_discarded": 3,
+  "articles_total": 16329,
+  "runtime": "1 min 2 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -17,7 +17,7 @@
   "errors_list": [
     {
       "name": "CrowdStrike Blog",
-      "error": "<unknown>:2:0: not well-formed (invalid token)"
+      "error": "<unknown>:2:1: not well-formed (invalid token)"
     }
   ]
 }

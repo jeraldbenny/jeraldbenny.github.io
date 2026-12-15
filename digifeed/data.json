@@ -1,257 +1,17 @@
 {
-  "last_updated": "14 December 2026, 20:08 IST",
-  "total": 45,
+  "last_updated": "16 December 2026, 01:13 IST",
+  "total": 59,
   "articles": [
     {
-      "id": "18a6afb45760dd28dc26c16b29d366b3",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_3.png",
-      "published": "2026-12-14T14:04:56Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "10642eb424185a8640861848435593ae",
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-        },
-        {
-          "id": "bba6151eee7467c9136b1b8e8afa8136",
-          "title": "Microsoft: Windows Server 2016 reaches end of support next month"
-        }
-      ]
-    },
-    {
-      "id": "10642eb424185a8640861848435593ae",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
-      "published": "2026-12-14T13:16:33Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Kryptos Logic, a U.S.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        },
-        {
-          "id": "bba6151eee7467c9136b1b8e8afa8136",
-          "title": "Microsoft: Windows Server 2016 reaches end of support next month"
-        }
-      ]
-    },
-    {
-      "id": "bba6151eee7467c9136b1b8e8afa8136",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_5.png",
-      "published": "2026-12-14T12:53:26Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        },
-        {
-          "id": "10642eb424185a8640861848435593ae",
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-        }
-      ]
-    },
-    {
-      "id": "c6236da5524b788a048a860e2ee3cfe4",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg",
-      "published": "2026-12-14T11:40:03Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        },
-        {
-          "id": "10642eb424185a8640861848435593ae",
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-        }
-      ]
-    },
-    {
-      "id": "ad31ffa5ea0d0e2207aa4535d6e20a0c",
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_3.png",
-      "published": "2026-12-14T10:40:07Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        },
-        {
-          "id": "10642eb424185a8640861848435593ae",
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-        }
-      ]
-    },
-    {
-      "id": "1d567334ec9b5342aefe2304c2fcb1c5",
-      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
-      "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
-      "source": "Securelist",
-      "source_icon": "🦠",
-      "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/11144001/cloud2-trust-boundary_securelist-featured_1200x600.jpg",
-      "published": "2026-12-14T10:00:49Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        },
-        {
-          "id": "10642eb424185a8640861848435593ae",
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-        }
-      ]
-    },
-    {
-      "id": "f7b55bc4c7e8eb1f42c7a4bdde53328b",
-      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-      "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg",
-      "published": "2026-12-14T09:28:23Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "4e721ec6493c1a904fb0b6182cc8eb79",
-          "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2"
-        },
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        }
-      ]
-    },
-    {
-      "id": "66c4e051c292ca9d2325da7dad40b2aa",
-      "title": "ArtexPot Deception; NemesIIS X-Cmd Header; Unpatched orjson Bugs; F5 BIG-IP RCE (Dec 14th, 2026) - SANS Internet Storm Center",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00d0NGOTlsMUUtTG5Wd1BmZ1lVQ25aa0JGSGN2SVhkMy13dG5fUUs5VldzVHZDaUtIeW9Ncms5Nnl4R3JncU83SEsxbXlBd0NyMVE?oc=5",
-      "source": "SANS Stormcast",
-      "source_icon": "📡",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-12-14T02:03:48Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ArtexPot Deception; NemesIIS X-Cmd Header; Unpatched orjson Bugs; F5 BIG-IP RCE (Dec 14th, 2026) SANS Internet Storm Center",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
-        },
-        {
-          "id": "10642eb424185a8640861848435593ae",
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-        }
-      ]
-    },
-    {
-      "id": "4e721ec6493c1a904fb0b6182cc8eb79",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "id": "6698d497da89bf022d72381b38c896e1",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/dfir_1.png",
-      "published": "2026-12-13T15:26:13Z",
-      "published_fmt": "13 Dec 2026",
-      "plain_summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "published": "2026-12-15T16:18:25Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -260,88 +20,448 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "f7b55bc4c7e8eb1f42c7a4bdde53328b",
-          "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027"
+          "id": "4213b308a6b948f3f6636d7af29d575b",
+          "title": "Microsoft warns of freezes, performance issues on PCs without TPM"
         },
         {
-          "id": "18a6afb45760dd28dc26c16b29d366b3",
-          "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
+          "id": "c9a968b6f1d6ba607d4c3154c44ab1bb",
+          "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT"
         }
       ]
     },
     {
-      "id": "a5be4fa98e8a21c13dfbad1bbeef82e6",
-      "title": "Grisly Forensic Study Shows How Long a Key Piece of Evidence Lasts in Homicide Investigations - ScienceAlert",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1d4Qm9QRlUyeWNPRUpWQlVWc1hCVXVwcGdGUTZTSHQtcUNxS2tKaHhHclVlNE5lVm9CVW5IT05tbHFWRmJEak01VW0wNUppclhxR1QxN0kwVVpoa0lQZjJMZkY3ZG8taDNLZkJYdEtaS1RHckFUSkNCNFM5MXNEcE9kUXRkaHVySUlXUkFILTg3eXlyNm81UGF6QWRoMFVpR1JjODdEc3FuaWU4dE1YcnZoY0M4T2NjU2U4Q0o0cw?oc=5",
-      "source": "Google News: Forensic Science",
-      "source_icon": "🔬",
-      "image": "images/forensics_2.png",
-      "published": "2026-12-13T22:03:14Z",
-      "published_fmt": "13 Dec 2026",
-      "plain_summary": "Grisly Forensic Study Shows How Long a Key Piece of Evidence Lasts in Homicide Investigations ScienceAlert",
+      "id": "b564f5d995d32c385bd528ffa507c9c4",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
+      "published": "2026-12-15T16:10:25Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.",
       "deep_lore": "",
-      "category_tag": "Forensics",
+      "category_tag": "DFIR Articles",
       "tags": [
-        "#forensics",
-        "#science"
+        "#dfir",
+        "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 40,
-      "collected_date": "14 Dec 2026",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "a9e0a885139ad57ddd46ce2e36be3b5e",
-          "title": "Thirty-five years after a brutal murder, DNA evidence pointed to the killer. Or did it? - The Boston Globe"
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
         },
         {
-          "id": "b46a565db4437084f6e101df92f809ed",
-          "title": "Exhibit A: Secrets of Forensic Science (1997) - IMDb"
+          "id": "4e494ec550e03631282835e2188f87ea",
+          "title": "Cloud security: Credentials can be rotated, but trust can't"
         }
       ]
     },
     {
-      "id": "a9e0a885139ad57ddd46ce2e36be3b5e",
-      "title": "Thirty-five years after a brutal murder, DNA evidence pointed to the killer. Or did it? - The Boston Globe",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanlMbGF0RlR0azBSY0RYVU9wREk4WFVvWjNrVnhySGZNNkZxREVwTk0zLV9fQzE0YlVuV2FqblEtNG1odE5TZVd2b2pQekYyczN3RTlPNGRqdjEzT0t2eFNFSWRoVllNQVJWQUg2OTBxREt0VG9XSDFqSlJjUTBJRkJBZE9HWnJO?oc=5",
-      "source": "Google News: Forensic Science",
-      "source_icon": "🔬",
-      "image": "images/forensics_3.png",
-      "published": "2026-12-14T08:06:24Z",
+      "id": "4e494ec550e03631282835e2188f87ea",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_1.png",
+      "published": "2026-12-15T15:01:11Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "bd66d51f40bd4ad98342683b03f62a53",
+          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+        },
+        {
+          "id": "2eeaa6893221bd894bd427112275b6a2",
+          "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands"
+        }
+      ]
+    },
+    {
+      "id": "bd66d51f40bd4ad98342683b03f62a53",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
+      "published": "2026-12-15T12:40:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "4e494ec550e03631282835e2188f87ea",
+          "title": "Cloud security: Credentials can be rotated, but trust can't"
+        },
+        {
+          "id": "36631b4703de7f64a0a2e398ae00c000",
+          "title": "Google Threat Intelligence Group and Mandiant report on a cyber-espionage campaign conducted by PLUME CASTLE - Digital Watch Observatory"
+        }
+      ]
+    },
+    {
+      "id": "36631b4703de7f64a0a2e398ae00c000",
+      "title": "Google Threat Intelligence Group and Mandiant report on a cyber-espionage campaign conducted by PLUME CASTLE - Digital Watch Observatory",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zLWctdWVmZWlVR3hycm5OaGFlZzZRRGNNV3oxVXlZSFNiX3NQYm8xLTMteHc5d05rOEdVOVZYZmZTU2VPXzhEbi1sbXl3My1wcTVGQ3V5QVdiMWdROXpTNEhwcVV6N1hGT2dKOWdfVmtFWVgtU0NJ?oc=5",
+      "source": "Google Threat Intel",
+      "source_icon": "🌐",
+      "image": "images/dfir_4.png",
+      "published": "2026-12-15T11:23:37Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Google Threat Intelligence Group and Mandiant report on a cyber-espionage campaign conducted by PLUME CASTLE Digital Watch Observatory",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "bd66d51f40bd4ad98342683b03f62a53",
+          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+        },
+        {
+          "id": "53f4b90e9134c4977ad6c4c99508fce3",
+          "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218 - SANS Internet Storm Center"
+        }
+      ]
+    },
+    {
+      "id": "689e0418233b5e5b455f795dee9631c2",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_2.png",
+      "published": "2026-12-15T11:14:19Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        },
+        {
+          "id": "b564f5d995d32c385bd528ffa507c9c4",
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+        }
+      ]
+    },
+    {
+      "id": "2eeaa6893221bd894bd427112275b6a2",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
+      "published": "2026-12-15T11:00:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "4e494ec550e03631282835e2188f87ea",
+          "title": "Cloud security: Credentials can be rotated, but trust can't"
+        },
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        }
+      ]
+    },
+    {
+      "id": "4213b308a6b948f3f6636d7af29d575b",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_1.png",
+      "published": "2026-12-15T09:54:27Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "49c711181b755ee01acc0d1b35eb42a9",
+          "title": "Microsoft pushes emergency hotpatch for Windows startup issues"
+        },
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        }
+      ]
+    },
+    {
+      "id": "c9a968b6f1d6ba607d4c3154c44ab1bb",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "source": "Securelist",
+      "source_icon": "🦠",
+      "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/15054631/silver-fox_securelist-featured_1200x600.jpg",
+      "published": "2026-12-15T08:48:06Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        },
+        {
+          "id": "b564f5d995d32c385bd528ffa507c9c4",
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+        }
+      ]
+    },
+    {
+      "id": "49c711181b755ee01acc0d1b35eb42a9",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_4.png",
+      "published": "2026-12-15T08:47:51Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "4213b308a6b948f3f6636d7af29d575b",
+          "title": "Microsoft warns of freezes, performance issues on PCs without TPM"
+        },
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        }
+      ]
+    },
+    {
+      "id": "ee2b966ff74f191c303a88d1444fa4c7",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
+      "published": "2026-12-15T08:46:42Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        },
+        {
+          "id": "b564f5d995d32c385bd528ffa507c9c4",
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+        }
+      ]
+    },
+    {
+      "id": "6ed6cb2655bab5e9862cf3ffdcc7ebe8",
+      "title": "184: NoirNet 2",
+      "link": "https://darknetdiaries.com/episode/184",
+      "source": "Darknet Diaries",
+      "source_icon": "🎙️",
+      "image": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3",
+      "published": "2026-12-15T08:00:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "A holiday special: NoirNet 2. The office is empty, but someone is still inside the company's servers. One sysadmin stays late to find who's lurking in the wires. Sponsors This episode is sponsored by Incogni .",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        },
+        {
+          "id": "b564f5d995d32c385bd528ffa507c9c4",
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+        }
+      ]
+    },
+    {
+      "id": "38184a70ac6eeac64ec54e2ee8c7ce6d",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_2.png",
+      "published": "2026-12-15T07:29:12Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+        },
+        {
+          "id": "b564f5d995d32c385bd528ffa507c9c4",
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+        }
+      ]
+    },
+    {
+      "id": "53f4b90e9134c4977ad6c4c99508fce3",
+      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218 - SANS Internet Storm Center",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMZklDdldkUjYyNU4ySTM0b1p0ejJHbGdydWtpTTVfTzV4NlotNG83RVN3VWtmdnFldkZNMG42ejBWaU1XME9IRGdDc3Q?oc=5",
+      "source": "SANS Stormcast",
+      "source_icon": "📡",
+      "image": "images/dfir_1.png",
+      "published": "2026-12-15T03:19:37Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218 SANS Internet Storm Center",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "bd66d51f40bd4ad98342683b03f62a53",
+          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+        },
+        {
+          "id": "36631b4703de7f64a0a2e398ae00c000",
+          "title": "Google Threat Intelligence Group and Mandiant report on a cyber-espionage campaign conducted by PLUME CASTLE - Digital Watch Observatory"
+        }
+      ]
+    },
+    {
+      "id": "703c3dbe37734753a551c1e3cd7fa329",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "source": "Unit 42",
+      "source_icon": "🔍",
+      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/05_General_Category_1505x922.jpg",
+      "published": "2026-12-14T23:00:26Z",
       "published_fmt": "14 Dec 2026",
-      "plain_summary": "Thirty-five years after a brutal murder, DNA evidence pointed to the killer. Or did it? The Boston Globe",
+      "plain_summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
       "deep_lore": "",
-      "category_tag": "Forensics",
+      "category_tag": "DFIR Articles",
       "tags": [
-        "#forensics",
-        "#science"
+        "#dfir",
+        "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 20,
-      "collected_date": "14 Dec 2026",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "a5be4fa98e8a21c13dfbad1bbeef82e6",
-          "title": "Grisly Forensic Study Shows How Long a Key Piece of Evidence Lasts in Homicide Investigations - ScienceAlert"
+          "id": "36631b4703de7f64a0a2e398ae00c000",
+          "title": "Google Threat Intelligence Group and Mandiant report on a cyber-espionage campaign conducted by PLUME CASTLE - Digital Watch Observatory"
         },
         {
-          "id": "7f227d2e9fd2a025ecdb4d8dbd2aad01",
-          "title": "Santa makes it look easy: The deadly science of getting stuck in chimneys - Murdoch University"
+          "id": "6698d497da89bf022d72381b38c896e1",
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
         }
       ]
     },
     {
-      "id": "b46a565db4437084f6e101df92f809ed",
-      "title": "Exhibit A: Secrets of Forensic Science (1997) - IMDb",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDBkLXJjaklaa3liVk9nYnJuam5qWENod3BUcU1kT2JQanB5U1lCck5rOUh2dVl0VVRMbkRXbnZuN1FLNjZLU2lDVUNXcmZuMVZwd2xSWWZCNC1semNyZjVFWFQ4UUxGUmlCcWJnNC1SR2hCS1FESTRrMUotcEtDX05rZw?oc=5",
+      "id": "7ea440a2538dab441c25c665682f35d2",
+      "title": "UCO Forensic Science Institute Earns First US Patent - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2FTcmlBRVRnVHJNNGhKdUxfRW5GNS1McHJ4aUxMekM5dFg3aks1TWtDT0Y5MVFiWVF5NVd1a1BGWFZ3dERhX0pFRXE4clJaVmFKYk5WZFZERU5sRUZ1WEMwdjlKR2thcEFvYTBIUDNLb25ESXV3ZWMzaEY4WFc2TkozbkF0Vzk0SkxuYnh3VDExM0xyUXk2TnNYOWI?oc=5",
       "source": "Google News: Forensic Science",
       "source_icon": "🔬",
       "image": "images/forensics_1.png",
-      "published": "2026-12-13T15:15:48Z",
-      "published_fmt": "13 Dec 2026",
-      "plain_summary": "Exhibit A: Secrets of Forensic Science (1997) IMDb",
+      "published": "2026-12-15T18:58:06Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "UCO Forensic Science Institute Earns First US Patent Hoodline",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -350,28 +470,148 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 20,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "a5be4fa98e8a21c13dfbad1bbeef82e6",
-          "title": "Grisly Forensic Study Shows How Long a Key Piece of Evidence Lasts in Homicide Investigations - ScienceAlert"
+          "id": "eee7af6568d24aa1bb62502f7380c095",
+          "title": "UCO forensic science institute earns first US patent for lab device - The Journal Record"
         },
         {
-          "id": "7f227d2e9fd2a025ecdb4d8dbd2aad01",
-          "title": "Santa makes it look easy: The deadly science of getting stuck in chimneys - Murdoch University"
+          "id": "ef532946d6eb42d2f3d1d8f4ea21b8c7",
+          "title": "UCO Forensic Science Institute Secures First US Patent - news.uco.edu"
         }
       ]
     },
     {
-      "id": "7f227d2e9fd2a025ecdb4d8dbd2aad01",
-      "title": "Santa makes it look easy: The deadly science of getting stuck in chimneys - Murdoch University",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUG1JT1hpMGk0eU5xcmdXZTVyZ2twYnY0bzBJUV9LbzJXR01FYzJvMGRYZ1V5bnRfNlRpd19hX2xkclFxb3FCZDVwQVdseWVrWHNIWElwWEdORjNkYjZQRGdRNEt2M1U5bF9TR1dIN0VwYzJrOGk3dU4xdWRFcGV3QVhSSTRZc19wTjVibTZjZ0dfX0hDTmJ1SF9rX1lXdnJaNmdtYzFpUXd3NlJXeWMxSzRaS04?oc=5",
+      "id": "e7e6d3011dcff8fde2ff5b2da4bf9383",
+      "title": "SHSU breaks ground on forensic science center expansion - itemonline.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXZROWRxWlVzSXFUTjdiazczYTBFVmZ0QjJubTRLemI5cWRrRFBScjl1ekN4d241ZGRLVUFNZDNBbG1IWkd1c016T3hkQm1raExoYW5YQ1VaaF9BdnVBZ1B1ZldwaE1LakJWTjlhOTdERnFvMFVBTUZzVWREdlgwdkdfMmE3d1NuOEhLQTYyY050N2U5R2FCdlJaVTNhRDljTDRoNUhwVnE3dl9sNjNwZnRJNzBPbkc3TFJlMWVrdjBLdWc2eGVucjlMWkZYSzNlRFMw?oc=5",
       "source": "Google News: Forensic Science",
       "source_icon": "🔬",
-      "image": "images/forensics_4.png",
-      "published": "2026-12-14T05:37:21Z",
+      "image": "images/forensics_3.png",
+      "published": "2026-12-15T17:45:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "SHSU breaks ground on forensic science center expansion itemonline.com",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "7ea440a2538dab441c25c665682f35d2",
+          "title": "UCO Forensic Science Institute Earns First US Patent - Hoodline"
+        },
+        {
+          "id": "eee7af6568d24aa1bb62502f7380c095",
+          "title": "UCO forensic science institute earns first US patent for lab device - The Journal Record"
+        }
+      ]
+    },
+    {
+      "id": "eee7af6568d24aa1bb62502f7380c095",
+      "title": "UCO forensic science institute earns first US patent for lab device - The Journal Record",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG5rQmRwd2V5Zm8wd09RLVM5aXVFaTJhNWEwNnVubEZtZUEzMXJKZXFlRXBUdzBDSjNFaGZNVnROM0M0dlpMcklidHhneHFCZXoyYmFkdTFoeE04bWlaZElHQVl0TFk3VmtBRWR1dHEtUHRsVExiNkVjY2hfMUdCblJVQzNmSEVCbUxIOQ?oc=5",
+      "source": "Google News: Forensic Science",
+      "source_icon": "🔬",
+      "image": "images/forensics_5.png",
+      "published": "2026-12-15T16:16:56Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "UCO forensic science institute earns first US patent for lab device The Journal Record",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "7ea440a2538dab441c25c665682f35d2",
+          "title": "UCO Forensic Science Institute Earns First US Patent - Hoodline"
+        },
+        {
+          "id": "ef532946d6eb42d2f3d1d8f4ea21b8c7",
+          "title": "UCO Forensic Science Institute Secures First US Patent - news.uco.edu"
+        }
+      ]
+    },
+    {
+      "id": "d935b30c7de5d81ec4dc2e7b65794c28",
+      "title": "Police Investigators Depend on Forensic Science Services - Greater Belize Media",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGN6QzlfY3lZcG11eXNvRHNld3lVZFBCNE9yS0NqYWQ4amZsWUp1c3ZyZXE5akVjcTllbUo0c280V1hsejc1MGFrd1VkblFZWFVTX1g1cUtuLWdHNWJvdlBoeXpTTTFsZWRqOU9UanBRbXNxRHJiZ3ZMS2RlMXN5ZHpCMGd4bk9Kd1gtZmhzb3g?oc=5",
+      "source": "Google News: Forensic Science",
+      "source_icon": "🔬",
+      "image": "images/forensics_2.png",
+      "published": "2026-12-15T05:41:30Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Police Investigators Depend on Forensic Science Services Greater Belize Media",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "7ea440a2538dab441c25c665682f35d2",
+          "title": "UCO Forensic Science Institute Earns First US Patent - Hoodline"
+        },
+        {
+          "id": "e7e6d3011dcff8fde2ff5b2da4bf9383",
+          "title": "SHSU breaks ground on forensic science center expansion - itemonline.com"
+        }
+      ]
+    },
+    {
+      "id": "ef532946d6eb42d2f3d1d8f4ea21b8c7",
+      "title": "UCO Forensic Science Institute Secures First US Patent - news.uco.edu",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0p1QzBPUW8zZ1ZzY0NETElBeENISFNYOHVGalFPb0dFb21jLWkxZHdNSGN5T0hPWGhrTDRMZFgwMnZJbkU4QnRzMUhmbUc2UGFiSHNJakRtMDF4SXRNdTNGS0lUbTZpNzYxNFFTN1o4NnZma2haY3NYRWxyUnZGZw?oc=5",
+      "source": "Google News: Forensic Science",
+      "source_icon": "🔬",
+      "image": "images/forensics_2.png",
+      "published": "2026-12-14T08:00:00Z",
       "published_fmt": "14 Dec 2026",
-      "plain_summary": "Santa makes it look easy: The deadly science of getting stuck in chimneys Murdoch University",
+      "plain_summary": "UCO Forensic Science Institute Secures First US Patent news.uco.edu",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "7ea440a2538dab441c25c665682f35d2",
+          "title": "UCO Forensic Science Institute Earns First US Patent - Hoodline"
+        },
+        {
+          "id": "eee7af6568d24aa1bb62502f7380c095",
+          "title": "UCO forensic science institute earns first US patent for lab device - The Journal Record"
+        }
+      ]
+    },
+    {
+      "id": "32654f287181ac5f75973f0b7e257cdc",
+      "title": "Waste management for power generation - Allied Academies",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS05fcTg3UG1CRUhMajM3V0tUaFV4dkNJV3hPSHFPQk1vSG96Zkp4UlBCMkwtZ0Fzb3NoY01YbjFNd28zNVhfZWF4VDJDb2Q5UURCUlYzdWdPLW1zUkNTZUpLZFJqWnNVWG00eTdSdmktbUkxVUZhc1NjZDU2WnA0VVdtc1AyVkZBdzdHMElR?oc=5",
+      "source": "Forensic Toxicology",
+      "source_icon": "🧪",
+      "image": "images/forensics_2.png",
+      "published": "2026-12-14T13:46:18Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "Waste management for power generation Allied Academies",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -380,627 +620,124 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "a9e0a885139ad57ddd46ce2e36be3b5e",
-          "title": "Thirty-five years after a brutal murder, DNA evidence pointed to the killer. Or did it? - The Boston Globe"
+          "id": "7ea440a2538dab441c25c665682f35d2",
+          "title": "UCO Forensic Science Institute Earns First US Patent - Hoodline"
         },
         {
-          "id": "b46a565db4437084f6e101df92f809ed",
-          "title": "Exhibit A: Secrets of Forensic Science (1997) - IMDb"
+          "id": "e7e6d3011dcff8fde2ff5b2da4bf9383",
+          "title": "SHSU breaks ground on forensic science center expansion - itemonline.com"
         }
       ]
     },
     {
-      "id": "43d67e7386edc19b06cbb9da2e8d7f84",
-      "title": "Research Paper: Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
-      "link": "https://arxiv.org/abs/2612.18866v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_5.png",
-      "published": "2026-12-11T17:18:31Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Current safety oversight of large language models (LLMs) rests on a rarely questioned assumption: if all external agent interactions are logged in plaintext, protected against tampering, and available for subsequent inspection by humans or auditing models, covert communication and escape beyond prescribed boundaries can be effectively contained.",
+      "id": "aabf486298e229923da4ccd7a2e15e95",
+      "title": "[KEV Active Exploit] CVE-2026-142119 in ONLYOFFICE Workspace",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "images/cve_1.png",
+      "published": "2026-12-15T00:00:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono.",
       "deep_lore": "",
-      "category_tag": "Research Papers",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#research",
-        "#arxiv",
-        "#ai"
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#onlyoffice"
       ],
-      "read_time": "1 min read",
+      "read_time": "3 min read",
       "forensic_score": 85,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "1e82a7d57a607a179fc8476fc249cc62",
-          "title": "Research Paper: ResGate: A Category Firewall for Selectively Serving Abliterated Language Models"
+          "id": "115156e2bedb69d2ae51dbff5285dd90",
+          "title": "[KEV Active Exploit] CVE-2026-123903 in Broadcom VMware vCenter Server"
         },
         {
-          "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-          "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
+          "id": "962693aec11c7018538e2eb8d60e4a47",
+          "title": "[HIGH CVE] CVE-2026-110790 in Various Systems"
         }
       ]
     },
     {
-      "id": "1e82a7d57a607a179fc8476fc249cc62",
-      "title": "Research Paper: ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
-      "link": "https://arxiv.org/abs/2612.18498v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_4.png",
-      "published": "2026-12-11T13:33:49Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\").",
+      "id": "115156e2bedb69d2ae51dbff5285dd90",
+      "title": "[KEV Active Exploit] CVE-2026-123903 in Broadcom VMware vCenter Server",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "images/cve_2.png",
+      "published": "2026-12-15T00:00:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir).",
       "deep_lore": "",
-      "category_tag": "Research Papers",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#deep-learning"
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#broadcom"
       ],
-      "read_time": "1 min read",
+      "read_time": "3 min read",
       "forensic_score": 85,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "43d67e7386edc19b06cbb9da2e8d7f84",
-          "title": "Research Paper: Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models"
+          "id": "aabf486298e229923da4ccd7a2e15e95",
+          "title": "[KEV Active Exploit] CVE-2026-142119 in ONLYOFFICE Workspace"
         },
         {
-          "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-          "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
+          "id": "962693aec11c7018538e2eb8d60e4a47",
+          "title": "[HIGH CVE] CVE-2026-110790 in Various Systems"
         }
       ]
     },
     {
-      "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c",
-      "link": "https://threatfox.abuse.ch/ioc/2096837/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
-      "published": "2026-12-14T14:35:51Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        },
-        {
-          "id": "0cd0b62cb252e9b55f5ded6beed2a35c",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 37f5cb867585bdc10ad6700becf9f8d24c2cee4eeb9ab7db2176e632671474f4"
-        }
-      ]
-    },
-    {
-      "id": "6b356b4acfc0becce7722a444368668f",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad",
-      "link": "https://threatfox.abuse.ch/ioc/2096836/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
-      "published": "2026-12-14T14:35:49Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "0cd0b62cb252e9b55f5ded6beed2a35c",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 37f5cb867585bdc10ad6700becf9f8d24c2cee4eeb9ab7db2176e632671474f4"
-        }
-      ]
-    },
-    {
-      "id": "0cd0b62cb252e9b55f5ded6beed2a35c",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 37f5cb867585bdc10ad6700becf9f8d24c2cee4eeb9ab7db2176e632671474f4",
-      "link": "https://threatfox.abuse.ch/ioc/2096835/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_2.png",
-      "published": "2026-12-14T14:35:45Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        }
-      ]
-    },
-    {
-      "id": "a6d878852ee6ef9974336b7fcedb2c7e",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 32e53588aac914dba404e8733f5ae6d1e1f2afd83c0eeae04d138e58b4e84a40",
-      "link": "https://threatfox.abuse.ch/ioc/2096834/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
-      "published": "2026-12-14T14:35:42Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        }
-      ]
-    },
-    {
-      "id": "1f9fe82a61453bb43f418f5735d2d728",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 30ae9e7bb669287c908065d2c11fe12405b3c3209a39d619e773f1937190987e",
-      "link": "https://threatfox.abuse.ch/ioc/2096833/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
-      "published": "2026-12-14T14:35:41Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        }
-      ]
-    },
-    {
-      "id": "824bd2e56da9fe32259a91749ef3d5da",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 1c82a987377c06250958dce310d2150d1824cf52ee292577d3caee342bbb168e",
-      "link": "https://threatfox.abuse.ch/ioc/2096832/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_2.png",
-      "published": "2026-12-14T14:35:37Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        }
-      ]
-    },
-    {
-      "id": "7b815e0961643bbc2f809daab688f92b",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 1850216c3efdf8ad4a044cbbcd6d29bc505008bd1c6c096a9b992b5c3ed03350",
-      "link": "https://threatfox.abuse.ch/ioc/2096831/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_1.png",
-      "published": "2026-12-14T14:35:36Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        }
-      ]
-    },
-    {
-      "id": "970808726191102ee899a8fa19625f22",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 0287e20b871cf385c100943ab8deae2255732b50980c276acabbf410030cd92a",
-      "link": "https://threatfox.abuse.ch/ioc/2096830/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-12-14T14:35:30Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6e0bf565e266ec50e377a0a4946c1cc",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 4d6aab26004ff0fe1a6c3fc84d4b86d1a51f5ece811e1f245cc6d2969073f98c"
-        },
-        {
-          "id": "6b356b4acfc0becce7722a444368668f",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 45a38b758d1f3714d3f6789e72c6812818d96367bb64311fa20796deb409b5ad"
-        }
-      ]
-    },
-    {
-      "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-      "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
-      "link": "https://arxiv.org/abs/2612.18922v1",
+      "id": "2c1011efb0f510bdfbc799b81ae027b0",
+      "title": "Research Paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos",
+      "link": "https://arxiv.org/abs/2612.22041v1",
       "source": "arXiv",
       "source_icon": "🏆",
       "image": "images/research_1.png",
-      "published": "2026-12-11T17:58:26Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging.",
+      "published": "2026-12-14T11:41:25Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "The latest advances in generative AI have enabled the creation of synthetic media that are indistinguishable from authentic content.",
       "deep_lore": "",
       "category_tag": "Research Papers",
       "tags": [
         "#research",
         "#arxiv",
         "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 80,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "29495446c2da49d6b85e8986a89c0e41",
-          "title": "Research Paper: Version, fragment or shared content? Approximate matching tools judged against five forensic ground truths"
-        },
-        {
-          "id": "dd6980acce4494e5c0135e7ec7553529",
-          "title": "Research Paper: Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition"
-        }
-      ]
-    },
-    {
-      "id": "5fc295fe5699ca6d11933bb49a239c9a",
-      "title": "[MEDIUM CVE] CVE-2026-133542 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133542",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_4.png",
-      "published": "2026-12-07T15:22:10Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Mogh Tech's Komodo v2.3.4 and earlier versions contain a DOM-based cross-site scripting vulnerability on the login page (CWE-79).",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
+        "#media-forensics"
       ],
       "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
+      "forensic_score": 85,
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "8eb74be98f2892f6e16a36b607bdeb60",
-          "title": "[MEDIUM CVE] CVE-2026-133543 in Various Systems"
+          "id": "426195ca1a27240a68cb3eb4d0814847",
+          "title": "Research Paper: ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection"
         },
         {
-          "id": "1c4e4b07b05bfeea94f6e7ab38e02fb1",
-          "title": "[MEDIUM CVE] CVE-2026-103170 in Various Systems"
+          "id": "cc4271eb764b27c82c389a92d4cc5869",
+          "title": "Research Paper: One Detector Can Catch Them All: Unified On-device AI Audio Detection"
         }
       ]
     },
     {
-      "id": "8eb74be98f2892f6e16a36b607bdeb60",
-      "title": "[MEDIUM CVE] CVE-2026-133543 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133543",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_3.png",
-      "published": "2026-12-07T15:22:10Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Mogh Tech's Komodo v2.3.4 and earlier versions send login tokens in cleartext (CWE-319) when Core is exposed over plain HTTP without a proxy that enforces HTTPS.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "5fc295fe5699ca6d11933bb49a239c9a",
-          "title": "[MEDIUM CVE] CVE-2026-133542 in Various Systems"
-        },
-        {
-          "id": "1c4e4b07b05bfeea94f6e7ab38e02fb1",
-          "title": "[MEDIUM CVE] CVE-2026-103170 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "d5368dda341b9a1e39c018d3a26a7c1a",
-      "title": "[CRITICAL CVE] CVE-2026-133538 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133538",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
-      "published": "2026-12-07T15:22:09Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Mogh Tech's Komodo, versions 1.13.0 through 2.3.4, ships with a published default value for the secret used to sign login tokens (CWE-1392).",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#critical-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "2fd92d1990ebbf4bc06c7a8f1db7f091",
-          "title": "[CRITICAL CVE] CVE-2026-133539 in Various Systems"
-        },
-        {
-          "id": "5fc295fe5699ca6d11933bb49a239c9a",
-          "title": "[MEDIUM CVE] CVE-2026-133542 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "2fd92d1990ebbf4bc06c7a8f1db7f091",
-      "title": "[CRITICAL CVE] CVE-2026-133539 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133539",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_1.png",
-      "published": "2026-12-07T15:22:09Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Mogh Tech’s Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default (CWE-306).",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#critical-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "d5368dda341b9a1e39c018d3a26a7c1a",
-          "title": "[CRITICAL CVE] CVE-2026-133538 in Various Systems"
-        },
-        {
-          "id": "5fc295fe5699ca6d11933bb49a239c9a",
-          "title": "[MEDIUM CVE] CVE-2026-133542 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "7be09490c8f21ec735fca715e8c0734b",
-      "title": "[HIGH CVE] CVE-2026-133540 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133540",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
-      "published": "2026-12-07T15:22:09Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Mogh Tech's Komodo v2.3.4 and earlier versions do not properly escape four user-supplied Deployment settings before placing them into a shell command that starts a container (CWE-78).",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "2fa0e874a03f393aea8bcc1c1aa5cef7",
-          "title": "[HIGH CVE] CVE-2026-133541 in Various Systems"
-        },
-        {
-          "id": "7c974eaf420056d5fcf5d8a05497b43d",
-          "title": "[HIGH CVE] CVE-2025-59173 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "2fa0e874a03f393aea8bcc1c1aa5cef7",
-      "title": "[HIGH CVE] CVE-2026-133541 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133541",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
-      "published": "2026-12-07T15:22:09Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Mogh Tech's Komodo v2.3.4 and earlier versions do not properly validate the branch name passed to git when cloning a Repo, Stack, or Build (CWE-88).",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "7be09490c8f21ec735fca715e8c0734b",
-          "title": "[HIGH CVE] CVE-2026-133540 in Various Systems"
-        },
-        {
-          "id": "7c974eaf420056d5fcf5d8a05497b43d",
-          "title": "[HIGH CVE] CVE-2025-59173 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "7c974eaf420056d5fcf5d8a05497b43d",
-      "title": "[HIGH CVE] CVE-2025-59173 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-59173",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-12-07T15:22:03Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "Ericsson Core Network Operations Manager (CNOM) versions prior to 2.7 contain an External Control of File Name or Path (CWE-73) and Improper Neutralization of Special Elements used in a Command (CWE-77) vulnerability where an authenticated attacker with administrative privileges can achieve remote code execution, potentially impacting the confidentiality, integrity and availability of the system.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "7be09490c8f21ec735fca715e8c0734b",
-          "title": "[HIGH CVE] CVE-2026-133540 in Various Systems"
-        },
-        {
-          "id": "2fa0e874a03f393aea8bcc1c1aa5cef7",
-          "title": "[HIGH CVE] CVE-2026-133541 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "1c4e4b07b05bfeea94f6e7ab38e02fb1",
-      "title": "[MEDIUM CVE] CVE-2026-103170 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-103170",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
-      "published": "2026-12-07T15:22:03Z",
-      "published_fmt": "07 Dec 2026",
-      "plain_summary": "The Login Management Export function in HCL AppScan Standard may expose sensitive information from login workflows in exported data.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "5fc295fe5699ca6d11933bb49a239c9a",
-          "title": "[MEDIUM CVE] CVE-2026-133542 in Various Systems"
-        },
-        {
-          "id": "8eb74be98f2892f6e16a36b607bdeb60",
-          "title": "[MEDIUM CVE] CVE-2026-133543 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "35ad05eb3f4a9997860bd7e5a98a4492",
-      "title": "Research Paper: Continual Facial Deepfake Detection Using Relative Representations",
-      "link": "https://arxiv.org/abs/2612.18270v1",
+      "id": "426195ca1a27240a68cb3eb4d0814847",
+      "title": "Research Paper: ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection",
+      "link": "https://arxiv.org/abs/2612.21950v1",
       "source": "arXiv",
       "source_icon": "🏆",
       "image": "images/research_2.png",
-      "published": "2026-12-11T10:16:33Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training.",
+      "published": "2026-12-14T10:45:07Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "Lip motion is a behavioral identity cue whose rapid dynamics frame cameras struggle to capture, whereas event cameras sense it at fine temporal resolution and respond to display-induced brightness changes.",
       "deep_lore": "",
       "category_tag": "Research Papers",
       "tags": [
@@ -1010,29 +747,596 @@
         "#media-forensics"
       ],
       "read_time": "1 min read",
-      "forensic_score": 50,
-      "collected_date": "14 Dec 2026",
+      "forensic_score": 85,
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-          "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
+          "id": "2c1011efb0f510bdfbc799b81ae027b0",
+          "title": "Research Paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos"
         },
         {
-          "id": "43d67e7386edc19b06cbb9da2e8d7f84",
-          "title": "Research Paper: Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models"
+          "id": "cc4271eb764b27c82c389a92d4cc5869",
+          "title": "Research Paper: One Detector Can Catch Them All: Unified On-device AI Audio Detection"
         }
       ]
     },
     {
-      "id": "74aaf53c958aeeeb67eb985a4c31caf4",
-      "title": "Research Paper: Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
-      "link": "https://arxiv.org/abs/2612.17564v1",
+      "id": "6e65a23f811d7c14cb0ea7eff16c6498",
+      "title": "Research Paper: P^3GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
+      "link": "https://arxiv.org/abs/2612.20711v1",
       "source": "arXiv",
       "source_icon": "🏆",
       "image": "images/research_1.png",
-      "published": "2026-12-10T19:09:39Z",
+      "published": "2026-12-13T12:38:00Z",
+      "published_fmt": "13 Dec 2026",
+      "plain_summary": "With the growing scale and complexity of modern network systems, ensuring cybersecurity has become an increasingly formidable challenge.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 85,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "2c1011efb0f510bdfbc799b81ae027b0",
+          "title": "Research Paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos"
+        },
+        {
+          "id": "426195ca1a27240a68cb3eb4d0814847",
+          "title": "Research Paper: ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection"
+        }
+      ]
+    },
+    {
+      "id": "cc4271eb764b27c82c389a92d4cc5869",
+      "title": "Research Paper: One Detector Can Catch Them All: Unified On-device AI Audio Detection",
+      "link": "https://arxiv.org/abs/2612.19189v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_5.png",
+      "published": "2026-12-10T16:53:54Z",
       "published_fmt": "10 Dec 2026",
-      "plain_summary": "Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity.",
+      "plain_summary": "Today, AI audio can be used maliciously at low cost, from deepfake calls (voice), to streaming fraud, and even to fake emergency scenarios. In response, we need the ability to detect AI-generated audio content.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#media-forensics"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 85,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "2c1011efb0f510bdfbc799b81ae027b0",
+          "title": "Research Paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos"
+        },
+        {
+          "id": "426195ca1a27240a68cb3eb4d0814847",
+          "title": "Research Paper: ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection"
+        }
+      ]
+    },
+    {
+      "id": "02c65fdbdd06f6f20c08b001dc65f2dc",
+      "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:9268",
+      "link": "https://threatfox.abuse.ch/ioc/2099368/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_2.png",
+      "published": "2026-12-15T19:39:43Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ValleyRAT. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#valleyrat"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "7f7b22c87ddf46617e307a91ca09cea3",
+          "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:333"
+        },
+        {
+          "id": "97e2cdf3d01738a693fa922f709562c5",
+          "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:1289"
+        }
+      ]
+    },
+    {
+      "id": "7f7b22c87ddf46617e307a91ca09cea3",
+      "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:333",
+      "link": "https://threatfox.abuse.ch/ioc/2099369/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
+      "published": "2026-12-15T19:39:43Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ValleyRAT. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#valleyrat"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "02c65fdbdd06f6f20c08b001dc65f2dc",
+          "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:9268"
+        },
+        {
+          "id": "97e2cdf3d01738a693fa922f709562c5",
+          "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:1289"
+        }
+      ]
+    },
+    {
+      "id": "97e2cdf3d01738a693fa922f709562c5",
+      "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:1289",
+      "link": "https://threatfox.abuse.ch/ioc/2099367/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_5.png",
+      "published": "2026-12-15T19:39:42Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ValleyRAT. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#valleyrat"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "02c65fdbdd06f6f20c08b001dc65f2dc",
+          "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:9268"
+        },
+        {
+          "id": "7f7b22c87ddf46617e307a91ca09cea3",
+          "title": "[Threat IOC] ValleyRAT ip:port: 134.122.170.93:333"
+        }
+      ]
+    },
+    {
+      "id": "4b0431dce4830444342fe637d4109353",
+      "title": "[Threat IOC] Unknown malware domain: echallanwen.qpon",
+      "link": "https://threatfox.abuse.ch/ioc/2099366/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_3.png",
+      "published": "2026-12-15T19:37:28Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: domain. Threat Category: payload_delivery. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "eb4fb2841f9b37c50febe0d663731af0",
+          "title": "[Threat IOC] Unknown malware url: https://2norn6o7s288t.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk"
+        },
+        {
+          "id": "fe77a1eb4b5595fbe195d87112d97f1d",
+          "title": "[Threat IOC] Unknown malware url: https://echallanwen.qpon/"
+        }
+      ]
+    },
+    {
+      "id": "eb4fb2841f9b37c50febe0d663731af0",
+      "title": "[Threat IOC] Unknown malware url: https://2norn6o7s288t.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk",
+      "link": "https://threatfox.abuse.ch/ioc/2099365/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_1.png",
+      "published": "2026-12-15T19:37:26Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: url. Threat Category: payload_delivery. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "fe77a1eb4b5595fbe195d87112d97f1d",
+          "title": "[Threat IOC] Unknown malware url: https://echallanwen.qpon/"
+        },
+        {
+          "id": "4b0431dce4830444342fe637d4109353",
+          "title": "[Threat IOC] Unknown malware domain: echallanwen.qpon"
+        }
+      ]
+    },
+    {
+      "id": "fe77a1eb4b5595fbe195d87112d97f1d",
+      "title": "[Threat IOC] Unknown malware url: https://echallanwen.qpon/",
+      "link": "https://threatfox.abuse.ch/ioc/2099364/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_1.png",
+      "published": "2026-12-15T19:37:24Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: url. Threat Category: payload_delivery. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "eb4fb2841f9b37c50febe0d663731af0",
+          "title": "[Threat IOC] Unknown malware url: https://2norn6o7s288t.s3.ap-south-1.amazonaws.com/Oya7KmkUD7NU.apk"
+        },
+        {
+          "id": "4b0431dce4830444342fe637d4109353",
+          "title": "[Threat IOC] Unknown malware domain: echallanwen.qpon"
+        }
+      ]
+    },
+    {
+      "id": "aab1536ccb99b77eb59c0a065fc308be",
+      "title": "[Threat IOC] Unknown malware sha256_hash: 29a99f85c94f3947bc740bd475d7806b94673c067d3770f8f95d991010e60607",
+      "link": "https://threatfox.abuse.ch/ioc/2099363/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_1.png",
+      "published": "2026-12-15T19:36:04Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "4b26a418e38e763c688d7ab591d8c3b3",
+          "title": "[Threat IOC] Unknown malware sha256_hash: 281292a5fe97114883b9e70a90ea9408bff6aaa679efc9c54c115a7eb3e79d74"
+        },
+        {
+          "id": "4b0431dce4830444342fe637d4109353",
+          "title": "[Threat IOC] Unknown malware domain: echallanwen.qpon"
+        }
+      ]
+    },
+    {
+      "id": "4b26a418e38e763c688d7ab591d8c3b3",
+      "title": "[Threat IOC] Unknown malware sha256_hash: 281292a5fe97114883b9e70a90ea9408bff6aaa679efc9c54c115a7eb3e79d74",
+      "link": "https://threatfox.abuse.ch/ioc/2099362/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-15T19:36:03Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "aab1536ccb99b77eb59c0a065fc308be",
+          "title": "[Threat IOC] Unknown malware sha256_hash: 29a99f85c94f3947bc740bd475d7806b94673c067d3770f8f95d991010e60607"
+        },
+        {
+          "id": "4b0431dce4830444342fe637d4109353",
+          "title": "[Threat IOC] Unknown malware domain: echallanwen.qpon"
+        }
+      ]
+    },
+    {
+      "id": "962693aec11c7018538e2eb8d60e4a47",
+      "title": "[HIGH CVE] CVE-2026-110790 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-110790",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+      "published": "2026-12-08T20:17:43Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "DataEase is an open source data visualization and analysis tool.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "5d63f9cea08baf0b6a8e238d1806a855",
+          "title": "[HIGH CVE] CVE-2026-110783 in Various Systems"
+        },
+        {
+          "id": "b8766ac322583fe1eea5bf6b44db0702",
+          "title": "[HIGH CVE] CVE-2026-104794 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "bd78544b309bc43c18afb2997e643448",
+      "title": "[LOW CVE] CVE-2026-110800 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-110800",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
+      "published": "2026-12-08T20:17:43Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "ZITADEL is an open source identity management platform. Prior to 4.16.2, ZITADEL Organization Domain HTTP Verification uses Go's default http.Get for the challenge fetch instead of the configured protected HTTP client.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#low-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "962693aec11c7018538e2eb8d60e4a47",
+          "title": "[HIGH CVE] CVE-2026-110790 in Various Systems"
+        },
+        {
+          "id": "5e760701ea93dc860e8e8dff5f3036bc",
+          "title": "[CRITICAL CVE] CVE-2026-110801 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "5e760701ea93dc860e8e8dff5f3036bc",
+      "title": "[CRITICAL CVE] CVE-2026-110801 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-110801",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
+      "published": "2026-12-08T20:17:43Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "ZITADEL is an open source identity management platform.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#critical-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "962693aec11c7018538e2eb8d60e4a47",
+          "title": "[HIGH CVE] CVE-2026-110790 in Various Systems"
+        },
+        {
+          "id": "bd78544b309bc43c18afb2997e643448",
+          "title": "[LOW CVE] CVE-2026-110800 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "3b4b759c262aca33378fcb4ce19f8310",
+      "title": "[MEDIUM CVE] CVE-2026-115568 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115568",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
+      "published": "2026-12-08T20:17:43Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "Sparkle is a software update framework for macOS. From 2.9.2 until 2.9.5, the CVE-2026-47121 fix in SUBinaryDeltaApply.m excludes the final path component from its symlink checks.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "60d2678faa57eb504d7d80852c6fb916",
+          "title": "[MEDIUM CVE] CVE-2026-123345 in Various Systems"
+        },
+        {
+          "id": "35cb206306efc7f801d17d44004467de",
+          "title": "[MEDIUM CVE] CVE-2026-105685 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "60d2678faa57eb504d7d80852c6fb916",
+      "title": "[MEDIUM CVE] CVE-2026-123345 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123345",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "published": "2026-12-08T20:17:43Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "DCS for Windows prior to version 7.1 contains an improper signature verification vulnerability in signed package processing.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "3b4b759c262aca33378fcb4ce19f8310",
+          "title": "[MEDIUM CVE] CVE-2026-115568 in Various Systems"
+        },
+        {
+          "id": "35cb206306efc7f801d17d44004467de",
+          "title": "[MEDIUM CVE] CVE-2026-105685 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "35cb206306efc7f801d17d44004467de",
+      "title": "[MEDIUM CVE] CVE-2026-105685 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105685",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
+      "published": "2026-12-08T20:17:42Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "Penpot is an open-source design and prototyping platform.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "3b4b759c262aca33378fcb4ce19f8310",
+          "title": "[MEDIUM CVE] CVE-2026-115568 in Various Systems"
+        },
+        {
+          "id": "60d2678faa57eb504d7d80852c6fb916",
+          "title": "[MEDIUM CVE] CVE-2026-123345 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "5d63f9cea08baf0b6a8e238d1806a855",
+      "title": "[HIGH CVE] CVE-2026-110783 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-110783",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
+      "published": "2026-12-08T20:17:42Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "SIPGO is a library for writing SIP services in the GO language.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "962693aec11c7018538e2eb8d60e4a47",
+          "title": "[HIGH CVE] CVE-2026-110790 in Various Systems"
+        },
+        {
+          "id": "b8766ac322583fe1eea5bf6b44db0702",
+          "title": "[HIGH CVE] CVE-2026-104794 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "b8766ac322583fe1eea5bf6b44db0702",
+      "title": "[HIGH CVE] CVE-2026-104794 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104794",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+      "published": "2026-12-08T20:17:40Z",
+      "published_fmt": "08 Dec 2026",
+      "plain_summary": "Go ShangMi (Commercial Cryptography) Library (GMSM) is a cryptographic library that covers the Chinese commercial cryptographic public algorithms SM2/SM3/SM4/SM9/ZUC.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "962693aec11c7018538e2eb8d60e4a47",
+          "title": "[HIGH CVE] CVE-2026-110790 in Various Systems"
+        },
+        {
+          "id": "5d63f9cea08baf0b6a8e238d1806a855",
+          "title": "[HIGH CVE] CVE-2026-110783 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "91ff4868fd5ad42daa4f15fdb9fe73b5",
+      "title": "Research Paper: ForensicWorld: A Residual World Model of Authentic Imaging for Generalizable Image Manipulation Localization",
+      "link": "https://arxiv.org/abs/2612.19747v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_2.png",
+      "published": "2026-12-12T08:09:56Z",
+      "published_fmt": "12 Dec 2026",
+      "plain_summary": "Image manipulation localizers generalize poorly beyond the editors, generators and postprocessing seen in training.",
       "deep_lore": "",
       "category_tag": "Research Papers",
       "tags": [
@@ -1042,123 +1346,125 @@
         "#machine-learning"
       ],
       "read_time": "2 min read",
-      "forensic_score": 20,
-      "collected_date": "14 Dec 2026",
+      "forensic_score": 50,
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "43d67e7386edc19b06cbb9da2e8d7f84",
-          "title": "Research Paper: Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models"
+          "id": "733b179fe0cf01e8fd417a9888a15bd0",
+          "title": "Research Paper: LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems"
         },
         {
-          "id": "1e82a7d57a607a179fc8476fc249cc62",
-          "title": "Research Paper: ResGate: A Category Firewall for Selectively Serving Abliterated Language Models"
+          "id": "bb4f97bfd05ba617e0017f1cdc4bdc56",
+          "title": "Research Paper: FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting"
         }
       ]
     },
     {
-      "id": "18db400caf1830506d8e63e6d6af8ee0",
-      "title": "InfoSec News Nuggets – 12/14/2026",
-      "link": "https://aboutdfir.com/infosec-news-nuggets-12-14-2026/",
-      "source": "AboutDFIR",
-      "source_icon": "📋",
-      "image": "images/github_2.png",
-      "published": "2026-12-14T11:38:29Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories GitHub says the May 2026 supply chain attack on its systems exposed information some enterprise customers had provided to the company, with the count of stolen internal repositories now about 4,300, roughly 500 more than first reported.",
-      "deep_lore": "",
-      "category_tag": "GitHub Releases",
-      "tags": [
-        "#github",
-        "#release"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "c6eca24f9cdd8c3eeb9cebe25409d3fa",
-          "title": "Microsoft says December security updates may fail on some PCs"
-        },
-        {
-          "id": "27e1cfb64703f4e271750bb1246be70b",
-          "title": "Microsoft releases emergency fix for Windows Bluetooth issues"
-        }
-      ]
-    },
-    {
-      "id": "29495446c2da49d6b85e8986a89c0e41",
-      "title": "Research Paper: Version, fragment or shared content? Approximate matching tools judged against five forensic ground truths",
-      "link": "https://arxiv.org/abs/2612.18282v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_2.png",
-      "published": "2026-12-11T10:22:37Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Approximate matching tools are usually ranked as if similarity were a single notion. An examiner asks different questions: is this file a version of that one, does this fragment come from that file, do these documents share content?",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 10,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-          "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
-        },
-        {
-          "id": "dd6980acce4494e5c0135e7ec7553529",
-          "title": "Research Paper: Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition"
-        }
-      ]
-    },
-    {
-      "id": "dd6980acce4494e5c0135e7ec7553529",
-      "title": "Research Paper: Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition",
-      "link": "https://arxiv.org/abs/2612.18253v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_5.png",
-      "published": "2026-12-11T09:55:33Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Millions of commodity closed-circuit television (CCTV) and Internet Protocol (IP) cameras deployed across schools, enterprises, hospitals, industrial sites, retail stores, and residential campuses remain passive forensic recorders, whereas dedicated biometric terminals require costly hardware replacement and introduce entry bottlenecks.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 10,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-          "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
-        },
-        {
-          "id": "29495446c2da49d6b85e8986a89c0e41",
-          "title": "Research Paper: Version, fragment or shared content? Approximate matching tools judged against five forensic ground truths"
-        }
-      ]
-    },
-    {
-      "id": "e7744fa2cbf39894015ae69a943247f6",
-      "title": "Research Paper: Exposing Lattice-Consistent Generative Traces via Sine-Based Nonlinear Embedding",
-      "link": "https://arxiv.org/abs/2612.17998v1",
+      "id": "733b179fe0cf01e8fd417a9888a15bd0",
+      "title": "Research Paper: LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems",
+      "link": "https://arxiv.org/abs/2612.21308v1",
       "source": "arXiv",
       "source_icon": "🏆",
       "image": "images/research_3.png",
-      "published": "2026-12-11T05:35:18Z",
-      "published_fmt": "11 Dec 2026",
-      "plain_summary": "Photorealistic image generation poses a growing challenge for digital image forensics.",
+      "published": "2026-12-14T01:36:01Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "Autonomous network and distributed-systems operations increasingly rely on fork-join multi-agent Large Language Model (LLM) workflows: parallel worker agents start from one shared incident prompt, inspect separate telemetry or configuration files, and merge their findings at a verifier node.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#machine-learning"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 30,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "91ff4868fd5ad42daa4f15fdb9fe73b5",
+          "title": "Research Paper: ForensicWorld: A Residual World Model of Authentic Imaging for Generalizable Image Manipulation Localization"
+        },
+        {
+          "id": "2c1011efb0f510bdfbc799b81ae027b0",
+          "title": "Research Paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos"
+        }
+      ]
+    },
+    {
+      "id": "791c51ee38c297d0fc9333dd0f31521c",
+      "title": "Research Paper: Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection",
+      "link": "https://arxiv.org/abs/2612.19530v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-12T01:06:08Z",
+      "published_fmt": "12 Dec 2026",
+      "plain_summary": "Most video deepfake detectors rely on a single pretrained backbone, chosen by domain knowledge or experience. This gives them only one visual representation of each frame.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#digital-forensics"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 30,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "bb4f97bfd05ba617e0017f1cdc4bdc56",
+          "title": "Research Paper: FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting"
+        },
+        {
+          "id": "426195ca1a27240a68cb3eb4d0814847",
+          "title": "Research Paper: ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection"
+        }
+      ]
+    },
+    {
+      "id": "bb4f97bfd05ba617e0017f1cdc4bdc56",
+      "title": "Research Paper: FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
+      "link": "https://arxiv.org/abs/2612.22133v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_5.png",
+      "published": "2026-12-14T12:35:23Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "As generative AI models produce increasingly realistic imagery, detecting synthetic content has become a critical research objective.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#digital-forensics"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "791c51ee38c297d0fc9333dd0f31521c",
+          "title": "Research Paper: Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection"
+        },
+        {
+          "id": "717e1d2afbf50fe30d09ca56884de7a3",
+          "title": "Research Paper: Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER"
+        }
+      ]
+    },
+    {
+      "id": "5efc0e5e80f7bcfe1aa2a5b339e53bb6",
+      "title": "Research Paper: Weight-Space Programming Needs a Standard Library",
+      "link": "https://arxiv.org/abs/2612.22773v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_1.png",
+      "published": "2026-12-14T17:43:06Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations.",
       "deep_lore": "",
       "category_tag": "Research Papers",
       "tags": [
@@ -1169,58 +1475,60 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 10,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "7cf471b4d1a0f9df2ac36f98989353c1",
-          "title": "Research Paper: TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection"
+          "id": "791c51ee38c297d0fc9333dd0f31521c",
+          "title": "Research Paper: Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection"
         },
         {
-          "id": "29495446c2da49d6b85e8986a89c0e41",
-          "title": "Research Paper: Version, fragment or shared content? Approximate matching tools judged against five forensic ground truths"
+          "id": "bb4f97bfd05ba617e0017f1cdc4bdc56",
+          "title": "Research Paper: FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting"
         }
       ]
     },
     {
-      "id": "ea47b0171256fde795ef560aa0206fec",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "id": "717e1d2afbf50fe30d09ca56884de7a3",
+      "title": "Research Paper: Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER",
+      "link": "https://arxiv.org/abs/2612.20774v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-13T13:50:58Z",
+      "published_fmt": "13 Dec 2026",
+      "plain_summary": "Flat-text PII benchmarks miss three failure classes in Swiss document redaction: checksum identifiers next to legal citations that must stay readable, non-text leaks (QR-bills, scans, embedded images), and spreadsheets.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#digital-forensics"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 10,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "bb4f97bfd05ba617e0017f1cdc4bdc56",
+          "title": "Research Paper: FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting"
+        },
+        {
+          "id": "791c51ee38c297d0fc9333dd0f31521c",
+          "title": "Research Paper: Two Views, One Truth: Dual Visual Representation for Video Deepfake Detection"
+        }
+      ]
+    },
+    {
+      "id": "d6b9fd5629179d2b6409cddab841e6fd",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
-      "published": "2026-12-14T13:16:08Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.",
-      "deep_lore": "",
-      "category_tag": "Malware Intelligence",
-      "tags": [
-        "#malware",
-        "#malware-bazaar"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "6e0cb2cacdb74ffd9fe7044a18bf6832",
-          "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows"
-        },
-        {
-          "id": "bba6151eee7467c9136b1b8e8afa8136",
-          "title": "Microsoft: Windows Server 2016 reaches end of support next month"
-        }
-      ]
-    },
-    {
-      "id": "c6eca24f9cdd8c3eeb9cebe25409d3fa",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/github_2.png",
-      "published": "2026-12-14T11:46:23Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
+      "published": "2026-12-15T16:22:43Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
@@ -1229,28 +1537,58 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "27e1cfb64703f4e271750bb1246be70b",
-          "title": "Microsoft releases emergency fix for Windows Bluetooth issues"
+          "id": "8fcf02bfea2b5a4b3f94db156191d6a8",
+          "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
         },
         {
-          "id": "18db400caf1830506d8e63e6d6af8ee0",
-          "title": "InfoSec News Nuggets – 12/14/2026"
+          "id": "a30ce6fcfe00badf835e7e90b063385b",
+          "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2"
         }
       ]
     },
     {
-      "id": "6e0cb2cacdb74ffd9fe7044a18bf6832",
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
-      "published": "2026-12-14T10:59:08Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.",
+      "id": "f0a85fc24bf50b19033c2f192cbf090a",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/cve_3.png",
+      "published": "2026-12-15T16:00:30Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "13c31158e271f7c51042a30d09ee5fbb",
+          "title": "Hackers automate NemesIIS exploitation with self-spreading malware"
+        },
+        {
+          "id": "045e673a631673f76702e9afa2b48a04",
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
+        }
+      ]
+    },
+    {
+      "id": "a30ce6fcfe00badf835e7e90b063385b",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "source": "Unit 42",
+      "source_icon": "🔍",
+      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-5.jpg",
+      "published": "2026-12-15T15:00:08Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.",
       "deep_lore": "",
       "category_tag": "Malware Intelligence",
       "tags": [
@@ -1259,58 +1597,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "ea47b0171256fde795ef560aa0206fec",
-          "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS"
+          "id": "672c7a1796410f19c8cf765ec94aa9e1",
+          "title": "Ledger flaw could let attackers spend your bitcoin remotely - Malwarebytes"
         },
         {
-          "id": "bba6151eee7467c9136b1b8e8afa8136",
-          "title": "Microsoft: Windows Server 2016 reaches end of support next month"
+          "id": "c775e79f56223401467463f342722af6",
+          "title": "A week in security (December 7 – December 13) - Malwarebytes"
         }
       ]
     },
     {
-      "id": "a76ae775d5d9b0974e6247fa15740e77",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "id": "8fcf02bfea2b5a4b3f94db156191d6a8",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg",
-      "published": "2026-12-14T10:03:00Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
-      "related": [
-        {
-          "id": "009693601b8eebd846d9e0cd32cb6ac1",
-          "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
-        },
-        {
-          "id": "3a5daf25d5277bdb404f9be2101f21bd",
-          "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
-        }
-      ]
-    },
-    {
-      "id": "27e1cfb64703f4e271750bb1246be70b",
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/github_2.png",
-      "published": "2026-12-14T08:44:29Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg",
+      "published": "2026-12-15T14:27:17Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
@@ -1319,28 +1627,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "c6eca24f9cdd8c3eeb9cebe25409d3fa",
-          "title": "Microsoft says December security updates may fail on some PCs"
+          "id": "d6b9fd5629179d2b6409cddab841e6fd",
+          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
         },
         {
-          "id": "18db400caf1830506d8e63e6d6af8ee0",
-          "title": "InfoSec News Nuggets – 12/14/2026"
+          "id": "b564f5d995d32c385bd528ffa507c9c4",
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
         }
       ]
     },
     {
-      "id": "3a5daf25d5277bdb404f9be2101f21bd",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "id": "045e673a631673f76702e9afa2b48a04",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
-      "published": "2026-12-14T07:57:25Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
+      "published": "2026-12-15T12:35:00Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1349,28 +1657,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "a76ae775d5d9b0974e6247fa15740e77",
-          "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
+          "id": "db9115961bf9603fc54541570e500c78",
+          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
         },
         {
-          "id": "009693601b8eebd846d9e0cd32cb6ac1",
-          "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
+          "id": "f0a85fc24bf50b19033c2f192cbf090a",
+          "title": "Trend Micro discloses data breach after NemesIIS attacks"
         }
       ]
     },
     {
-      "id": "009693601b8eebd846d9e0cd32cb6ac1",
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "id": "db9115961bf9603fc54541570e500c78",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
-      "published": "2026-12-14T07:48:35Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
+      "published": "2026-12-15T09:27:30Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1379,15 +1687,135 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "14 Dec 2026",
+      "collected_date": "15 Dec 2026",
       "related": [
         {
-          "id": "a76ae775d5d9b0974e6247fa15740e77",
-          "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
+          "id": "045e673a631673f76702e9afa2b48a04",
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
         },
         {
-          "id": "3a5daf25d5277bdb404f9be2101f21bd",
-          "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
+          "id": "13c31158e271f7c51042a30d09ee5fbb",
+          "title": "Hackers automate NemesIIS exploitation with self-spreading malware"
+        }
+      ]
+    },
+    {
+      "id": "13c31158e271f7c51042a30d09ee5fbb",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/cve_4.png",
+      "published": "2026-12-15T08:55:30Z",
+      "published_fmt": "15 Dec 2026",
+      "plain_summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "f0a85fc24bf50b19033c2f192cbf090a",
+          "title": "Trend Micro discloses data breach after NemesIIS attacks"
+        },
+        {
+          "id": "db9115961bf9603fc54541570e500c78",
+          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
+        }
+      ]
+    },
+    {
+      "id": "bb8adb608767e56f4afa05b6549b0331",
+      "title": "NVD-CVE-2026-132473 - NVD (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45YzhnT3hSMU11Uno0R0F3aEhHdllvZnBFei1USE80cmNiSFcxMk9VSHkyT0RHa3Z3Q0NFVXZXbW1MT2RfXzM5bTNaT1NoNFA3U3Z1OFJmZ29NMlRR?oc=5",
+      "source": "NIST Cybersecurity",
+      "source_icon": "🏢",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-14T23:26:55Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "NVD-CVE-2026-132473 NVD (.gov)",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "f0a85fc24bf50b19033c2f192cbf090a",
+          "title": "Trend Micro discloses data breach after NemesIIS attacks"
+        },
+        {
+          "id": "045e673a631673f76702e9afa2b48a04",
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
+        }
+      ]
+    },
+    {
+      "id": "672c7a1796410f19c8cf765ec94aa9e1",
+      "title": "Ledger flaw could let attackers spend your bitcoin remotely - Malwarebytes",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGVEOTdTVk5xbVRjM3BkUTFLenFvdU9DNXc1eGdGUGlOMVdjVjk2NE9hZEdtTy1lekg1UUVRak9fUzlVandGeDdMb0xIWnc3TWJ1ekMtN1lWbTBvZWpObEx1WGxqN3NkNUtnQmxHazJNb0dTTHBQMHR0VnZTbDY2aGx1SnZZN1Z6cFcxdVdlUTVmWFBtX3FKWGRVTnJ6Z3JmU2VKQUdHRDkxQQ?oc=5",
+      "source": "Malwarebytes Labs",
+      "source_icon": "🦠",
+      "image": "images/malware_4.png",
+      "published": "2026-12-14T12:42:32Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "Ledger flaw could let attackers spend your bitcoin remotely Malwarebytes",
+      "deep_lore": "",
+      "category_tag": "Malware Intelligence",
+      "tags": [
+        "#malware",
+        "#malware-bazaar"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "c775e79f56223401467463f342722af6",
+          "title": "A week in security (December 7 – December 13) - Malwarebytes"
+        },
+        {
+          "id": "a30ce6fcfe00badf835e7e90b063385b",
+          "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2"
+        }
+      ]
+    },
+    {
+      "id": "c775e79f56223401467463f342722af6",
+      "title": "A week in security (December 7 – December 13) - Malwarebytes",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVdGWFlQc2ZfQTlPNF9CZzdyWXdoMERRdmhpemxPSkFLaF9wWkNhVkpvd3ZqSEJXSXpXVW9SQW5US0d2X0JGM25QeWtmNjBQbVQyZ2k1TC14TWJ2N2NtekZTd2h5eDRxcGZyeFBnNjY2bEYtQzk3cVpyVnY1aWZuT0hidWltaFh5MXhmSmlwdkZoYjRU?oc=5",
+      "source": "Malwarebytes Labs",
+      "source_icon": "🦠",
+      "image": "images/malware_1.png",
+      "published": "2026-12-14T09:21:16Z",
+      "published_fmt": "14 Dec 2026",
+      "plain_summary": "A week in security (December 7 – December 13) Malwarebytes",
+      "deep_lore": "",
+      "category_tag": "Malware Intelligence",
+      "tags": [
+        "#malware",
+        "#malware-bazaar"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "15 Dec 2026",
+      "related": [
+        {
+          "id": "672c7a1796410f19c8cf765ec94aa9e1",
+          "title": "Ledger flaw could let attackers spend your bitcoin remotely - Malwarebytes"
+        },
+        {
+          "id": "a30ce6fcfe00badf835e7e90b063385b",
+          "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2"
         }
       ]
     }
