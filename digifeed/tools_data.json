@@ -744,17 +744,17 @@
   },
   {
     "name": "Velociraptor",
-    "version": "0.77.4",
-    "released": "23 November 2026",
+    "version": "0.77.5",
+    "released": "17 December 2026",
     "category": "Timeline & Decryption",
     "github_repo": "Velocidex/velociraptor",
     "features": [
-      "Artifact changes",
-      "Added Windows.Forensics.BitLocker, Windows.Forensics.BITS and Windows.Forensics.MPLog for BitLocker state, BITS job databases and Defender support logs. (5145, 2026-11-19) (5124, 2026-11-10) (5121, 2026-11-04)",
-      "Added Windows.Forensics.Recall, Windows.Forensics.CBS and Windows.Applications.WinGet for Windows 11 Recall, servicing logs and WinGet logs. (5130, 2026-11-08) (5125, 2026-11-11)"
+      "Remote datastore and minion file reads no longer fail on files larger than the gRPC transfer limit. Large reads are split and reassembled. (5166, 2026-11-26)",
+      "New notebook cells are no longer limited to 50 rows. Flow notebooks show the full collected table instead of a truncated first page. (5171, 2026-11-27)",
+      "On Windows, console log output goes to stderr, so config show and other verbose commands keep stdout clean for redirection and piping. (5173, 2026-11-27)"
     ],
     "bugs": [
-      "General bug fixes and code optimizations"
+      "Resolved minor stability and performance issues"
     ]
   },
   {
