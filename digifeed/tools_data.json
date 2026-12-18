@@ -377,7 +377,7 @@
   {
     "name": "Wireshark",
     "version": "5.0.0",
-    "released": "16 December 2026",
+    "released": "18 December 2026",
     "category": "Network Forensics",
     "github_repo": "wireshark/wireshark",
     "features": [
@@ -749,12 +749,12 @@
     "category": "Timeline & Decryption",
     "github_repo": "Velocidex/velociraptor",
     "features": [
+      "Offline collector deadlock",
       "Remote datastore and minion file reads no longer fail on files larger than the gRPC transfer limit. Large reads are split and reassembled. (5166, 2026-11-26)",
-      "New notebook cells are no longer limited to 50 rows. Flow notebooks show the full collected table instead of a truncated first page. (5171, 2026-11-27)",
-      "On Windows, console log output goes to stderr, so config show and other verbose commands keep stdout clean for redirection and piping. (5173, 2026-11-27)"
+      "New notebook cells are no longer limited to 50 rows. Flow notebooks show the full collected table instead of a truncated first page. (5171, 2026-11-27)"
     ],
     "bugs": [
-      "Resolved minor stability and performance issues"
+      "Known bugs"
     ]
   },
   {

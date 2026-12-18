@@ -1,17 +1,47 @@
 {
-  "last_updated": "17 December 2026, 11:47 IST",
-  "total": 60,
+  "last_updated": "18 December 2026, 11:12 IST",
+  "total": 44,
   "articles": [
     {
-      "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-      "title": "Digital evidence authenticity: when evidence is challenged as AI-generated",
-      "link": "https://www.magnetforensics.com/blog/digital-evidence-authenticity-when-evidence-is-challenged-as-ai-generated/",
-      "source": "Magnet Forensics",
-      "source_icon": "🧲",
-      "image": "https://www.magnetforensics.com/wp-content/uploads/2026/12/LE_Trend3_BlogHeader_1600x550.png",
-      "published": "2026-12-17T03:22:10Z",
+      "id": "646c0624fb5888084eb2f2480ea60111",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51YnRvOFVyRXVCTTBMdnJ2R2l3Sk14OUI3RkNiSGtBRWR5bnRiSFAwMDBCQmM4SDMzRFdyWFhwcEhMOVAwUDVycENDWHM?oc=5",
+      "source": "SANS Stormcast",
+      "source_icon": "📡",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-18T03:34:35Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 SANS Internet Storm Center",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "c8549a2b56d0662668fb08f5b09a559a",
+          "title": "Booking.com warns of third-party breach exposing ID verification data"
+        },
+        {
+          "id": "bb034b090a6322da9f8abafcce2eb7f9",
+          "title": "Pour one out for our incident response friends"
+        }
+      ]
+    },
+    {
+      "id": "c8549a2b56d0662668fb08f5b09a559a",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_5.png",
+      "published": "2026-12-17T20:19:23Z",
       "published_fmt": "17 Dec 2026",
-      "plain_summary": "More than a third of public sector digital investigation professionals have faced a claim that evidence was AI-generated. See how agencies verify and defend digital media.",
+      "plain_summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -19,29 +49,29 @@
         "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 70,
-      "collected_date": "17 Dec 2026",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "390190e31196691d4e8e5b8bcd8770bb",
-          "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives"
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
         },
         {
-          "id": "acfe55f61302817e7148bb1a39388553",
-          "title": "Who is getting coal this year? The insider who stole Christmas"
+          "id": "bb034b090a6322da9f8abafcce2eb7f9",
+          "title": "Pour one out for our incident response friends"
         }
       ]
     },
     {
-      "id": "acfe55f61302817e7148bb1a39388553",
-      "title": "Who is getting coal this year? The insider who stole Christmas",
-      "link": "https://www.magnetforensics.com/blog/who-is-getting-coal-this-year-the-insider-who-stole-christmas/",
-      "source": "Magnet Forensics",
-      "source_icon": "🧲",
-      "image": "https://www.magnetforensics.com/wp-content/uploads/2026/12/Blog_The-insider-who-stole-christmas_Unlocked_BlogHeader_1600x550-scaled.webp",
-      "published": "2026-12-16T20:04:01Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Insider threats and AI-powered attacks are lowering the barrier to cybercrime. Why preservation, timelines and complete investigations matter heading into 2027. The post Who is getting coal this year?",
+      "id": "bb034b090a6322da9f8abafcce2eb7f9",
+      "title": "Pour one out for our incident response friends",
+      "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "source": "Cisco Talos Blog",
+      "source_icon": "🛡️",
+      "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source-2.jpg",
+      "published": "2026-12-17T19:00:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -49,59 +79,29 @@
         "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 20,
-      "collected_date": "17 Dec 2026",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
         },
         {
-          "id": "aff98f133d5ab7ec8b219cb09dc7e3a0",
-          "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens"
+          "id": "c8549a2b56d0662668fb08f5b09a559a",
+          "title": "Booking.com warns of third-party breach exposing ID verification data"
         }
       ]
     },
     {
-      "id": "aff98f133d5ab7ec8b219cb09dc7e3a0",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "id": "b44598bad5f951dc37fbf606bdb614be",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
-      "published": "2026-12-16T16:56:17Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
-        },
-        {
-          "id": "acfe55f61302817e7148bb1a39388553",
-          "title": "Who is getting coal this year? The insider who stole Christmas"
-        }
-      ]
-    },
-    {
-      "id": "156a696f5cced1529bcd6b2588071aeb",
-      "title": "The Future of OAuth Threats",
-      "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-      "source": "Unit 42",
-      "source_icon": "🔍",
-      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/08_Opinion_Category_1505x922.jpg",
-      "published": "2026-12-16T23:00:45Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
+      "published": "2026-12-17T18:55:47Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -110,58 +110,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
         },
         {
-          "id": "acfe55f61302817e7148bb1a39388553",
-          "title": "Who is getting coal this year? The insider who stole Christmas"
+          "id": "c8549a2b56d0662668fb08f5b09a559a",
+          "title": "Booking.com warns of third-party breach exposing ID verification data"
         }
       ]
     },
     {
-      "id": "42eda40d1a97d2b05eaa2eeae164e756",
-      "title": "Google says the first autonomous AI cyberattack has happened. It won't be the last. - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGxDWWVnZnFZdVIwa0hpYi1hTVNsVEo1eGtmS3cyVVVOanA3N0RvU1ZGcjR1YkxOOE5fdVNjMWhCNWIwSVJEYUk2MUxjTkd3bWdUMjFlT2htZlZwSEhNcFFDblZ0RTZPb1N3NDU4NzRPR2t5U1FUcVVteHBMMDFOZlQ2VGhMTXdnd1E?oc=5",
-      "source": "Google Threat Intel",
-      "source_icon": "🌐",
-      "image": "images/dfir_2.png",
-      "published": "2026-12-16T22:54:39Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Google says the first autonomous AI cyberattack has happened. It won't be the last. Mashable",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "23c232fe50aab98abd70b10942c8140f",
-          "title": "Apple Patches December 2026 - SANS Internet Storm Center"
-        },
-        {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
-        }
-      ]
-    },
-    {
-      "id": "4778ce516ddc7f9c199d413eb126e488",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "id": "7d49b25a1a34a5795df139d5499e349f",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/dfir_3.png",
-      "published": "2026-12-16T20:46:03Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "published": "2026-12-17T15:29:51Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -170,58 +140,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
+          "id": "a9b1681c1fc3c371096b9524ede6b4e6",
+          "title": "TikTok fined $2 bilion in Europe over addictive design"
         },
         {
-          "id": "acfe55f61302817e7148bb1a39388553",
-          "title": "Who is getting coal this year? The insider who stole Christmas"
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
         }
       ]
     },
     {
-      "id": "390190e31196691d4e8e5b8bcd8770bb",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_4.png",
-      "published": "2026-12-16T16:46:07Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
-        },
-        {
-          "id": "acfe55f61302817e7148bb1a39388553",
-          "title": "Who is getting coal this year? The insider who stole Christmas"
-        }
-      ]
-    },
-    {
-      "id": "f2bd38aa0ab8dcb236faa855fe5a319d",
-      "title": "Rebuild the planet",
-      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "id": "e4a39720c1a4feb05c1c12272202cfe8",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg",
-      "published": "2026-12-16T11:46:04Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+      "published": "2026-12-17T14:49:19Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -230,28 +170,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
         },
         {
-          "id": "acfe55f61302817e7148bb1a39388553",
-          "title": "Who is getting coal this year? The insider who stole Christmas"
+          "id": "c8549a2b56d0662668fb08f5b09a559a",
+          "title": "Booking.com warns of third-party breach exposing ID verification data"
         }
       ]
     },
     {
-      "id": "23c232fe50aab98abd70b10942c8140f",
-      "title": "Apple Patches December 2026 - SANS Internet Storm Center",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CTm5wRWlWZXF1TUNKd3ZDOTdnamxaa0U1VnlsYkpGcXFRYWFQanV2bHJmelB5RVpsMGtzd2RwRktyOWRoQ0xZ?oc=5",
-      "source": "SANS Stormcast",
-      "source_icon": "📡",
-      "image": "images/dfir_5.png",
-      "published": "2026-12-16T00:45:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Apple Patches December 2026 SANS Internet Storm Center",
+      "id": "51a36dcbdb303724fb09fae1871fc965",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+      "published": "2026-12-17T14:24:20Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -260,28 +200,88 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "42eda40d1a97d2b05eaa2eeae164e756",
-          "title": "Google says the first autonomous AI cyberattack has happened. It won't be the last. - Mashable"
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
         },
         {
-          "id": "913a1bfe65a8f9c8fb68537b32ba5355",
-          "title": "Digital evidence authenticity: when evidence is challenged as AI-generated"
+          "id": "c8549a2b56d0662668fb08f5b09a559a",
+          "title": "Booking.com warns of third-party breach exposing ID verification data"
         }
       ]
     },
     {
-      "id": "718a75a39f885e82352ece5903f0240d",
-      "title": "University Breaks Ground on World’s Largest Forensic Science Facility",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWF9tSU81UFdkYXpfcnNLaVZKMUV0MUJDNDFQV1pDbkJlOTV2cXVVaHhYLXdqc0dQTW1Cakt2TjQxcGEwaE80alE2NjRxRm5fRDR2T1RBM3hDemNMOTRKeUpEalROYkdCVWk2aWIySkxzZVFTUUxjR1VQb0RBaVd3RFl2RUxINEhQRnlzR2RlUHFoMW5LaDM2WDlKQ2dObVNWQ213Z0Y3UDlPQTJ3dDVSdlR4LU1nMDVrVjk0?oc=5",
+      "id": "a9b1681c1fc3c371096b9524ede6b4e6",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_2.png",
+      "published": "2026-12-17T13:24:48Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "7d49b25a1a34a5795df139d5499e349f",
+          "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy"
+        },
+        {
+          "id": "646c0624fb5888084eb2f2480ea60111",
+          "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224 - SANS Internet Storm Center"
+        }
+      ]
+    },
+    {
+      "id": "2da935cf7ee87cbcfc3bb7e33bb41386",
+      "title": "How forensic science is giving Rhode Island cold cases a fresh look - WJAR",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOY05JV0lGUmZjZXpobTRjZlNOR3M1bDBSX1h3d2MyUXMtbUxGQVljUE11X2xHQ05DM2lvSHYtMnhfV2QtRjdteU5rbkZYX1Vua1JUOEdnWHgzU29QdVVxWFQtNUVCNFhvQU9sWmQ2ZWtoYWRtbEM3XzNPM3V2OHcwd0Iwc2FvNkNBOEFfODdTeXRoa25DbUpabk5vVGtIVGF6ZHZTT1lRMzZ1WHBvemZoNnhyc3Z6MVdZMDJKamRidGE2TDk3YnFMR2tCUWJ0ZE85SldjN0dnSFF3MHRaWHZOT05SdEkwdXc2VnRjTDRGWFRjcXY5Y0NsU0Y1T2duX01xQm04?oc=5",
+      "source": "Google News: Forensic Science",
+      "source_icon": "🔬",
+      "image": "images/forensics_5.png",
+      "published": "2026-12-17T23:33:08Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "How forensic science is giving Rhode Island cold cases a fresh look WJAR",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "a0f61e2e4e551d9351f5f08c5d924351",
+          "title": "Personal experience puts ASU Local grad on path to career in forensic science - ASU News"
+        },
+        {
+          "id": "845a52bd2fa1f9b0f483b2227d3b36cf",
+          "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence - National Institute of Standards and Technology (.gov)"
+        }
+      ]
+    },
+    {
+      "id": "a0f61e2e4e551d9351f5f08c5d924351",
+      "title": "Personal experience puts ASU Local grad on path to career in forensic science - ASU News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2JiSjBXeENpX0xsMmE1RlpjVTdtVHZ4SEd3NWwwWUdHa2QweHcwenZiYy1vcWo1QUdrMmZqSzBCakdIa3NvemlJWl9MZlBCcWlMcUN5QzNBMURobnZVYUk2QUUyMzdaazNjOW9Qc3VsUEFOcGoxV0I4YWliajYxOUFTclpnZkNuOEFjTkF1WGFGMGhNZ24xaW1XczRleG1FMWU0OWxfLWhoZ3U5NllkekNPdkZoNlRORGc?oc=5",
       "source": "Google News: Forensic Science",
       "source_icon": "🔬",
       "image": "images/forensics_1.png",
-      "published": "2026-12-16T08:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "University Breaks Ground on World’s Largest Forensic Science Facility Forensic Magazine",
+      "published": "2026-12-17T21:38:28Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Personal experience puts ASU Local grad on path to career in forensic science ASU News",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -289,59 +289,59 @@
         "#science"
       ],
       "read_time": "1 min read",
-      "forensic_score": 30,
-      "collected_date": "17 Dec 2026",
+      "forensic_score": 20,
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "2c0b0d03489354664254a4eb24e0accd",
-          "title": "University's Forensic Science Institute Secures First US Patent"
+          "id": "2da935cf7ee87cbcfc3bb7e33bb41386",
+          "title": "How forensic science is giving Rhode Island cold cases a fresh look - WJAR"
         },
         {
-          "id": "59bbfa75a7b450760c4c916aa21de1a7",
-          "title": "Cap-lamp numbers, DNA tests help identify Bengal miners' bodies - Rediff.com"
+          "id": "845a52bd2fa1f9b0f483b2227d3b36cf",
+          "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence - National Institute of Standards and Technology (.gov)"
         }
       ]
     },
     {
-      "id": "2c0b0d03489354664254a4eb24e0accd",
-      "title": "University's Forensic Science Institute Secures First US Patent",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVVHdkxkdjIxa1UteGR6RnRMTS16UEpYX0JVSGFUNEpsVDVuc3YwcVNRS1FQd3RRdXVkaTNWQ1RjelZfVDFYMEs5QXA1S3NlbVAwRW52MlR2VURyaUt3a05QYzQ1SmNPNm5CbkU2eElhV0lNTkd2bXVOR3lYZDNiZmRvZlYzTkdPR2RNeld4NndlWFUxVGp3V094U05LTnRNV0w2SUdpYUFUZmZydzFPemNmSQ?oc=5",
+      "id": "845a52bd2fa1f9b0f483b2227d3b36cf",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence - National Institute of Standards and Technology (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQzZNOGxQdlZXZXU4WTRGYmZsR2pTR2lGNUF3OWV3ME15TnU5LWlrYXE0aFptSjJWY3otdEpmRTBHa3hRVWZRbWROQlQ0cG9lVWIyZlN1SFBER1VwNGdVQ3I1c1dxWTNHa1NWaGZjd0poWngtSXB5ZEN3ODhnbVA1YlUwemM4M1ZSdU1vdFBYWXIydkk2dTAzT1czdjlTcGJUVmdhRGlZblBELVlL?oc=5",
+      "source": "NIST Forensic Science",
+      "source_icon": "🏛️",
+      "image": "images/forensics_2.png",
+      "published": "2026-12-17T12:00:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence National Institute of Standards and Technology (.gov)",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "35ab53f7f2be92fe171f4d6237128ed4",
+          "title": "Could the DNA people leave in the air help crack a case? - The Washington Post"
+        },
+        {
+          "id": "2da935cf7ee87cbcfc3bb7e33bb41386",
+          "title": "How forensic science is giving Rhode Island cold cases a fresh look - WJAR"
+        }
+      ]
+    },
+    {
+      "id": "35ab53f7f2be92fe171f4d6237128ed4",
+      "title": "Could the DNA people leave in the air help crack a case? - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGQ3QXFoMlhlMThfbGtVR1RQakd3bXA2NUV1d2UwZmJQNVYxa0FfSXJpQk1tWHVPVzhFc0EtVVNaTVBSODZqenhfMTd6RXRERkNzZHEwTEFuVHhhMTBxUm5iaHJmaEFLM2xYYWxzaTZ6NVFWUjdRQ0tLN19KMENKcnVDdldXYmpCZlNKWkFpdXdiSWZIbXA0azhmZnl6ODVackhtNUNjTktGb1VBSll3cEtuOWpfd0pG?oc=5",
       "source": "Google News: Forensic Science",
       "source_icon": "🔬",
-      "image": "images/forensics_3.png",
-      "published": "2026-12-16T08:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "University's Forensic Science Institute Secures First US Patent Forensic Magazine",
-      "deep_lore": "",
-      "category_tag": "Forensics",
-      "tags": [
-        "#forensics",
-        "#science"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 30,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "718a75a39f885e82352ece5903f0240d",
-          "title": "University Breaks Ground on World’s Largest Forensic Science Facility"
-        },
-        {
-          "id": "59bbfa75a7b450760c4c916aa21de1a7",
-          "title": "Cap-lamp numbers, DNA tests help identify Bengal miners' bodies - Rediff.com"
-        }
-      ]
-    },
-    {
-      "id": "59bbfa75a7b450760c4c916aa21de1a7",
-      "title": "Cap-lamp numbers, DNA tests help identify Bengal miners' bodies - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUZkZkxZS1hyV2xsV0tHQUxITnRHOUc5OTBZdDNvcHJiXzRFSlp6Zk9nbVZQOHZKRHJWclA1XzBGZ1dDeVAzQ1JtWUdiemlMd3dOenZCeUdEUnBBWVVMeThxTlRuSVdwR1laYlBRajBYWFd3YnhYVlJ0UWt2Yng1QVlwcG1pcGxnMjNJaDJJMUxfR2RRRTFXWGFWUHpJOUxVYTNuLTVpZkstMkhjZUHSAbABQVVfeXFMT3BxNkhuQnl2THMxcHJfVURQTWppOWVmZ1MyUktVZ0l1bTNwWmI5ZjdVUlhKX19RMVllckpSdHM0Z1Z0YXByYnJzMmVRNERSWU5VY2s0QWRfY2cxcDNoaTZqaEE5YjExM3A3SUFxYU1nbGctSi1sTnFxMmcwbVU4dElTWFdSZXZzTFRRaEdtUGlrQVRWSGx4Ymx1Q3piS3dDeVdHQTh2XzJYZWl1OE01RGY?oc=5",
-      "source": "Google News: DNA Profiling",
-      "source_icon": "🧬",
-      "image": "images/forensics_4.png",
-      "published": "2026-12-16T18:13:17Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Cap-lamp numbers, DNA tests help identify Bengal miners' bodies Rediff.com",
+      "image": "images/forensics_5.png",
+      "published": "2026-12-17T18:00:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Could the DNA people leave in the air help crack a case? The Washington Post",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -350,378 +350,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "3c2b78e2d02efbfb756cadb59423ddbb",
-          "title": "Jaeger v2.22 previews AI-assisted troubleshooting and OpenTelemetry trace tools - TechGig"
+          "id": "845a52bd2fa1f9b0f483b2227d3b36cf",
+          "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence - National Institute of Standards and Technology (.gov)"
         },
         {
-          "id": "718a75a39f885e82352ece5903f0240d",
-          "title": "University Breaks Ground on World’s Largest Forensic Science Facility"
+          "id": "2da935cf7ee87cbcfc3bb7e33bb41386",
+          "title": "How forensic science is giving Rhode Island cold cases a fresh look - WJAR"
         }
       ]
     },
     {
-      "id": "3c2b78e2d02efbfb756cadb59423ddbb",
-      "title": "Jaeger v2.22 previews AI-assisted troubleshooting and OpenTelemetry trace tools - TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjNNM3VxbmoyU0Zlb2VlOXRsMW1XeGJ0M0tvaVl5dFRSYmZRcF9xYkEzMnI0XzBwYndRb2ttMWpROXlsNGRIUm9CbWNJNW9ZQksyQjVUeVdZS1NOaThsS2Qxbkl5N01vTllfbjFZd3BDVFl4d0w0QmZkQmR1c0VRVENuMU9tUTJveXZkWmRETmphMHpleGFXajJFeEtGRXo2NTZNWnpZa2FRTDRpT3dzOVZBbjV6UXJB0gG-AUFVX3lxTE41TkVsNEJCckJzQUdaWGwyMFl2VVhxTmNRaDNOQUZPTkYzNjVONHh3WlBRRlRkZlhleEUyLVpzQ3JJSDVSXzZ0SXFHQ3ZWOTQ1LTl0cFF6SGNBR1JqZGxOSkEtdE00bUhmdHQ4c2M4M2dJOTQxLVZIVDBSaUZWa2lKdWp2T0wzUi1hdDVQRWYtT0p0c09ScHhRVGFLLVI4NVpTd29mWFZkYWZLaHNzcUxVWTQzVHYtOWZWOGk3OXc?oc=5",
-      "source": "Google News: Trace Evidence",
-      "source_icon": "🔍",
-      "image": "images/forensics_4.png",
-      "published": "2026-12-16T14:58:47Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Jaeger v2.22 previews AI-assisted troubleshooting and OpenTelemetry trace tools TechGig",
-      "deep_lore": "",
-      "category_tag": "Forensics",
-      "tags": [
-        "#forensics",
-        "#science"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "59bbfa75a7b450760c4c916aa21de1a7",
-          "title": "Cap-lamp numbers, DNA tests help identify Bengal miners' bodies - Rediff.com"
-        },
-        {
-          "id": "718a75a39f885e82352ece5903f0240d",
-          "title": "University Breaks Ground on World’s Largest Forensic Science Facility"
-        }
-      ]
-    },
-    {
-      "id": "e034632d8a0d159a849618bcc1565bd3",
-      "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation",
-      "link": "https://arxiv.org/abs/2612.26038v1",
+      "id": "a77cb020d2fcca62cd1f7a2bb5fc29c8",
+      "title": "Research Paper: IT-RAP: Image Transformation-Robust Adversarial Perturbation for Deepfake Defense Through Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.28184v1",
       "source": "arXiv",
       "source_icon": "🏆",
       "image": "images/research_2.png",
-      "published": "2026-12-16T07:21:15Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Forensic vision-language models (VLMs) are judged by clean accuracy and fluent reports, yet neither reveals whether a model actually inspected the image or simply repeated the evidence it was handed.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 100,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "57ecc020e5987b26e6226afabc604e39",
-          "title": "Research Paper: Online Continual AI-Generated Image Detection via Residual Expert Adaptation"
-        },
-        {
-          "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-          "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection"
-        }
-      ]
-    },
-    {
-      "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-      "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection",
-      "link": "https://arxiv.org/abs/2612.24462v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_3.png",
-      "published": "2026-12-15T13:26:14Z",
-      "published_fmt": "15 Dec 2026",
-      "plain_summary": "Deepfake detection is commonly formulated as a binary classification problem, where models produce real or fake predictions without exposing the underlying reasoning process.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 100,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "e034632d8a0d159a849618bcc1565bd3",
-          "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation"
-        },
-        {
-          "id": "57ecc020e5987b26e6226afabc604e39",
-          "title": "Research Paper: Online Continual AI-Generated Image Detection via Residual Expert Adaptation"
-        }
-      ]
-    },
-    {
-      "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-      "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_2.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#apple"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "60b27993ee5c410b6f017e62c6a7acdd",
-          "title": "[KEV Active Exploit] CVE-2022-26771 in Apple Multiple Products"
-        },
-        {
-          "id": "02dee37f30b92600e5abb2adb1d2c0b1",
-          "title": "[KEV Active Exploit] CVE-2024-3157 in Google Chromium"
-        }
-      ]
-    },
-    {
-      "id": "60b27993ee5c410b6f017e62c6a7acdd",
-      "title": "[KEV Active Exploit] CVE-2022-26771 in Apple Multiple Products",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_4.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#apple"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        },
-        {
-          "id": "02dee37f30b92600e5abb2adb1d2c0b1",
-          "title": "[KEV Active Exploit] CVE-2024-3157 in Google Chromium"
-        }
-      ]
-    },
-    {
-      "id": "02dee37f30b92600e5abb2adb1d2c0b1",
-      "title": "[KEV Active Exploit] CVE-2024-3157 in Google Chromium",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_3.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#google"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        },
-        {
-          "id": "60b27993ee5c410b6f017e62c6a7acdd",
-          "title": "[KEV Active Exploit] CVE-2022-26771 in Apple Multiple Products"
-        }
-      ]
-    },
-    {
-      "id": "6563345e0b49ecc7444f075c0453b50d",
-      "title": "[KEV Active Exploit] CVE-2026-120017 in SAP NetWeaver AS ABAP and ABAP Platform",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_4.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#sap"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        },
-        {
-          "id": "60b27993ee5c410b6f017e62c6a7acdd",
-          "title": "[KEV Active Exploit] CVE-2022-26771 in Apple Multiple Products"
-        }
-      ]
-    },
-    {
-      "id": "5e11a9e084ec6c4f33e0fd11bb5a2b5f",
-      "title": "[KEV Active Exploit] CVE-2025-29927 in Vercel Next.js",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_4.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#vercel"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        },
-        {
-          "id": "60b27993ee5c410b6f017e62c6a7acdd",
-          "title": "[KEV Active Exploit] CVE-2022-26771 in Apple Multiple Products"
-        }
-      ]
-    },
-    {
-      "id": "e0d7b88e057272758b92bc77495115b1",
-      "title": "[KEV Active Exploit] CVE-2026-86934 in Claris FileMaker Server",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_5.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#claris"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        },
-        {
-          "id": "60b27993ee5c410b6f017e62c6a7acdd",
-          "title": "[KEV Active Exploit] CVE-2022-26771 in Apple Multiple Products"
-        }
-      ]
-    },
-    {
-      "id": "74aa65dc1e815f0e290c535f21af51a0",
-      "title": "[KEV Active Exploit] CVE-2026-58072 in Veeam Service Provider Console",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "images/cve_1.png",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#veeam"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "3905777a7cbcc5543505053cd3021328",
-          "title": "[KEV Active Exploit] CVE-2026-58073 in Veeam Service Provider Console"
-        },
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        }
-      ]
-    },
-    {
-      "id": "3905777a7cbcc5543505053cd3021328",
-      "title": "[KEV Active Exploit] CVE-2026-58073 in Veeam Service Provider Console",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "source": "CISA KEV",
-      "source_icon": "🚨",
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
-      "published": "2026-12-16T00:00:00Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cisa-kev",
-        "#active-exploit",
-        "#cve",
-        "#veeam"
-      ],
-      "read_time": "3 min read",
-      "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "74aa65dc1e815f0e290c535f21af51a0",
-          "title": "[KEV Active Exploit] CVE-2026-58072 in Veeam Service Provider Console"
-        },
-        {
-          "id": "9e5cc54b801b763f5e7d0c8be5e6dc85",
-          "title": "[KEV Active Exploit] CVE-2022-32793 in Apple Multiple Products"
-        }
-      ]
-    },
-    {
-      "id": "6286c3dd8def9a001bd30e577f9c50f4",
-      "title": "Research Paper: The Deepfake Hydra: An empirical audit of open-weights deepfake models post-takedown",
-      "link": "https://arxiv.org/abs/2612.23104v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_3.png",
-      "published": "2026-12-14T15:47:21Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "In May 2025 tens of thousands of downloadable model weights designed to generate images of specific identifiable people, mostly women, were removed by the Civitai platform. Over a year later we audit the impact of this takedown.",
+      "published": "2026-12-17T08:37:01Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Adversarial perturbations that proactively defend against generative AI technologies, such as Deepfakes, often lose their effectiveness when subjected to common image transformations.",
       "deep_lore": "",
       "category_tag": "Research Papers",
       "tags": [
@@ -732,91 +382,146 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 85,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-          "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection"
-        },
-        {
-          "id": "e034632d8a0d159a849618bcc1565bd3",
-          "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation"
-        }
-      ]
+      "collected_date": "18 Dec 2026",
+      "related": []
     },
     {
-      "id": "514ed5467a97afce0a4910e19b9d7804",
-      "title": "[Threat IOC] Cobalt Strike ip:port: 204.194.50.157:80",
-      "link": "https://threatfox.abuse.ch/ioc/2102160/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
+      "id": "9f16edd90f8d3f914025c1f30de33b04",
+      "title": "[KEV Active Exploit] CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG)",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
       "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
-      "published": "2026-12-17T06:16:41Z",
+      "published": "2026-12-17T00:00:00Z",
       "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Cobalt Strike. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
+      "plain_summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#barracudanetworks"
+      ],
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "7c259fd19e769f275e4fd8e3ebc0f0d9",
+          "title": "[KEV Active Exploit] CVE-2026-154269 in Drupal Core"
+        },
+        {
+          "id": "cd06c2387b581663e558c4d9fbc05220",
+          "title": "[KEV Active Exploit] CVE-2026-133146 in Ping Identity PingAM"
+        }
+      ]
+    },
+    {
+      "id": "7c259fd19e769f275e4fd8e3ebc0f0d9",
+      "title": "[KEV Active Exploit] CVE-2026-154269 in Drupal Core",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
+      "published": "2026-12-17T00:00:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#drupal"
+      ],
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "9f16edd90f8d3f914025c1f30de33b04",
+          "title": "[KEV Active Exploit] CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG)"
+        },
+        {
+          "id": "cd06c2387b581663e558c4d9fbc05220",
+          "title": "[KEV Active Exploit] CVE-2026-133146 in Ping Identity PingAM"
+        }
+      ]
+    },
+    {
+      "id": "cd06c2387b581663e558c4d9fbc05220",
+      "title": "[KEV Active Exploit] CVE-2026-133146 in Ping Identity PingAM",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "images/cve_5.png",
+      "published": "2026-12-17T00:00:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#pingidentity"
+      ],
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "9f16edd90f8d3f914025c1f30de33b04",
+          "title": "[KEV Active Exploit] CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG)"
+        },
+        {
+          "id": "7c259fd19e769f275e4fd8e3ebc0f0d9",
+          "title": "[KEV Active Exploit] CVE-2026-154269 in Drupal Core"
+        }
+      ]
+    },
+    {
+      "id": "d60bc244995cb98c82234c3028016be9",
+      "title": "[Threat IOC] StrelaStealer domain: goldengrovehomesteadccc.com.au",
+      "link": "https://threatfox.abuse.ch/ioc/2107687/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_3.png",
+      "published": "2026-12-18T05:40:15Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for StrelaStealer. Type: domain. Threat Category: payload_delivery. Reporter: threatcat_ch.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#cobaltstrike"
+        "#strelastealer"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "05960ce4bbc34c2e1e71c57ae2818eea",
-          "title": "[Threat IOC] Unknown malware ip:port: 43.153.227.76:9119"
+          "id": "f26940b6f6007ddbd2c59dcd17c11af7",
+          "title": "[Threat IOC] AsyncRAT domain: bel-store.com"
         },
         {
-          "id": "08ad2b75ef33604a405ef3513d7df84f",
-          "title": "[Threat IOC] Unknown malware ip:port: 179.254.163.142:443"
+          "id": "def49724fdeb4c434110daef7b4fe3d1",
+          "title": "[Threat IOC] IcedID domain: coastleme.biz"
         }
       ]
     },
     {
-      "id": "b8bddae00aa720c99f764b8e33525678",
-      "title": "[Threat IOC] ClearFake domain: fashionfeet.lk",
-      "link": "https://threatfox.abuse.ch/ioc/2102159/",
+      "id": "b3cdc6e15fed6db772b573f58657a243",
+      "title": "[Threat IOC] Unknown malware ip:port: 43.114.176.149:443",
+      "link": "https://threatfox.abuse.ch/ioc/2107686/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-17T06:12:19Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#clearfake"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "1522b056614392fc98e9f3d1cfdcdd10",
-          "title": "[Threat IOC] ClearFake domain: ingcivilperu.com"
-        },
-        {
-          "id": "eb3a177f1a9117a695db2d97038a554a",
-          "title": "[Threat IOC] ClearFake domain: 92lotterygame.net"
-        }
-      ]
-    },
-    {
-      "id": "05960ce4bbc34c2e1e71c57ae2818eea",
-      "title": "[Threat IOC] Unknown malware ip:port: 43.153.227.76:9119",
-      "link": "https://threatfox.abuse.ch/ioc/2102158/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
-      "published": "2026-12-17T06:11:38Z",
-      "published_fmt": "17 Dec 2026",
+      "image": "images/malware_2.png",
+      "published": "2026-12-18T05:38:20Z",
+      "published_fmt": "18 Dec 2026",
       "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: fe80_network.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
@@ -828,124 +533,60 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "08ad2b75ef33604a405ef3513d7df84f",
-          "title": "[Threat IOC] Unknown malware ip:port: 179.254.163.142:443"
+          "id": "7a4b3eaa4537666ea5763e5c92892fa6",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.108.22.175:443"
         },
         {
-          "id": "e683e84fafb81636f8a7596fb67e9382",
-          "title": "[Threat IOC] Unknown malware url: https://roblocl.pro/api/extension-ingest"
+          "id": "dc8994ea3127dc8ab77c99c54a773e92",
+          "title": "[Threat IOC] Unknown malware ip:port: 47.250.221.70:443"
         }
       ]
     },
     {
-      "id": "1522b056614392fc98e9f3d1cfdcdd10",
-      "title": "[Threat IOC] ClearFake domain: ingcivilperu.com",
-      "link": "https://threatfox.abuse.ch/ioc/2102157/",
+      "id": "f26940b6f6007ddbd2c59dcd17c11af7",
+      "title": "[Threat IOC] AsyncRAT domain: bel-store.com",
+      "link": "https://threatfox.abuse.ch/ioc/2107684/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_5.png",
-      "published": "2026-12-17T06:10:58Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: threatcat_ch.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+      "published": "2026-12-18T05:36:00Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for AsyncRAT. Type: domain. Threat Category: botnet_cc. Reporter: abuse_ch.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#clearfake"
+        "#asyncrat"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "b8bddae00aa720c99f764b8e33525678",
-          "title": "[Threat IOC] ClearFake domain: fashionfeet.lk"
+          "id": "d60bc244995cb98c82234c3028016be9",
+          "title": "[Threat IOC] StrelaStealer domain: goldengrovehomesteadccc.com.au"
         },
         {
-          "id": "eb3a177f1a9117a695db2d97038a554a",
-          "title": "[Threat IOC] ClearFake domain: 92lotterygame.net"
+          "id": "def49724fdeb4c434110daef7b4fe3d1",
+          "title": "[Threat IOC] IcedID domain: coastleme.biz"
         }
       ]
     },
     {
-      "id": "eb3a177f1a9117a695db2d97038a554a",
-      "title": "[Threat IOC] ClearFake domain: 92lotterygame.net",
-      "link": "https://threatfox.abuse.ch/ioc/2102156/",
+      "id": "57003f5aa1956837a6d253559732769e",
+      "title": "[Threat IOC] Unknown malware sha256_hash: 175e040ed5a6d64cd1b3971f8add3919de9332315e102a534a3347ad375dea65",
+      "link": "https://threatfox.abuse.ch/ioc/2107685/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_3.png",
-      "published": "2026-12-17T06:07:18Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#clearfake"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "b8bddae00aa720c99f764b8e33525678",
-          "title": "[Threat IOC] ClearFake domain: fashionfeet.lk"
-        },
-        {
-          "id": "1522b056614392fc98e9f3d1cfdcdd10",
-          "title": "[Threat IOC] ClearFake domain: ingcivilperu.com"
-        }
-      ]
-    },
-    {
-      "id": "d36c3948bf479eac89db1d31addda189",
-      "title": "[Threat IOC] Vidar domain: kw.biksports78.org",
-      "link": "https://threatfox.abuse.ch/ioc/2102155/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-17T06:05:34Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Vidar. Type: domain. Threat Category: botnet_cc. Reporter: crep1x.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#vidar"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "b8bddae00aa720c99f764b8e33525678",
-          "title": "[Threat IOC] ClearFake domain: fashionfeet.lk"
-        },
-        {
-          "id": "1522b056614392fc98e9f3d1cfdcdd10",
-          "title": "[Threat IOC] ClearFake domain: ingcivilperu.com"
-        }
-      ]
-    },
-    {
-      "id": "e683e84fafb81636f8a7596fb67e9382",
-      "title": "[Threat IOC] Unknown malware url: https://roblocl.pro/api/extension-ingest",
-      "link": "https://threatfox.abuse.ch/ioc/2102153/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-12-17T06:05:11Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: url. Threat Category: botnet_cc. Reporter: lukasch.",
+      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
+      "published": "2026-12-18T05:36:00Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: Tuxxin.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
@@ -956,28 +597,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "05960ce4bbc34c2e1e71c57ae2818eea",
-          "title": "[Threat IOC] Unknown malware ip:port: 43.153.227.76:9119"
+          "id": "b3cdc6e15fed6db772b573f58657a243",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.114.176.149:443"
         },
         {
-          "id": "08ad2b75ef33604a405ef3513d7df84f",
-          "title": "[Threat IOC] Unknown malware ip:port: 179.254.163.142:443"
+          "id": "7a4b3eaa4537666ea5763e5c92892fa6",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.108.22.175:443"
         }
       ]
     },
     {
-      "id": "08ad2b75ef33604a405ef3513d7df84f",
-      "title": "[Threat IOC] Unknown malware ip:port: 179.254.163.142:443",
-      "link": "https://threatfox.abuse.ch/ioc/2102154/",
+      "id": "7a4b3eaa4537666ea5763e5c92892fa6",
+      "title": "[Threat IOC] Unknown malware ip:port: 43.108.22.175:443",
+      "link": "https://threatfox.abuse.ch/ioc/2107683/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-17T06:05:11Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: lukasch.",
+      "image": "images/malware_2.png",
+      "published": "2026-12-18T05:32:52Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: fe80_network.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
@@ -988,59 +629,124 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "05960ce4bbc34c2e1e71c57ae2818eea",
-          "title": "[Threat IOC] Unknown malware ip:port: 43.153.227.76:9119"
+          "id": "b3cdc6e15fed6db772b573f58657a243",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.114.176.149:443"
         },
         {
-          "id": "e683e84fafb81636f8a7596fb67e9382",
-          "title": "[Threat IOC] Unknown malware url: https://roblocl.pro/api/extension-ingest"
+          "id": "dc8994ea3127dc8ab77c99c54a773e92",
+          "title": "[Threat IOC] Unknown malware ip:port: 47.250.221.70:443"
         }
       ]
     },
     {
-      "id": "d4a6309a348be6517f73fefcd95b80ab",
-      "title": "[Tool Release] Velociraptor v0.77.5 published on GitHub",
-      "link": "https://github.com/Velocidex/velociraptor/releases/latest",
-      "source": "GitHub API",
-      "source_icon": "⌨",
-      "image": "images/github_4.png",
-      "published": "2026-12-17T00:00:00Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "New GitHub release of Velociraptor (v0.77.5). Highlights: Remote datastore and minion file reads no longer fail on files larger than the gRPC transfer limit. Large reads are split and reassembled. (5166, 2026-11-26), New notebook cells are no longer limited to 50 rows. Flow notebooks show the full collected table instead of a truncated first page. (5171, 2026-11-27), On Windows, console log output goes to stderr, so config show and other verbose commands keep stdout clean for redirection and piping. (5173, 2026-11-27).",
+      "id": "dc8994ea3127dc8ab77c99c54a773e92",
+      "title": "[Threat IOC] Unknown malware ip:port: 47.250.221.70:443",
+      "link": "https://threatfox.abuse.ch/ioc/2107682/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-18T05:32:48Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: fe80_network.",
       "deep_lore": "",
-      "category_tag": "GitHub Releases",
+      "category_tag": "IOC Feed",
       "tags": [
-        "#github",
-        "#release",
-        "#velociraptor"
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "forensic_score": 80,
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "27bba2eb05c5c5374f0264d160ae5ce3",
-          "title": "Velociraptor Release 0.77.5"
+          "id": "b3cdc6e15fed6db772b573f58657a243",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.114.176.149:443"
         },
         {
-          "id": "acbf7edb303b7fe30207a6c3ef7a5538",
-          "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key"
+          "id": "7a4b3eaa4537666ea5763e5c92892fa6",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.108.22.175:443"
         }
       ]
     },
     {
-      "id": "deceb5fee36c5ec78788c25290f6c8f9",
-      "title": "[HIGH CVE] CVE-2026-115809 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115809",
+      "id": "4dfd4153e5ca55b36eeb43b5cbce1c6a",
+      "title": "[Threat IOC] Unknown malware ip:port: 43.110.21.64:443",
+      "link": "https://threatfox.abuse.ch/ioc/2107681/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
+      "published": "2026-12-18T05:14:09Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: fe80_network.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "b3cdc6e15fed6db772b573f58657a243",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.114.176.149:443"
+        },
+        {
+          "id": "7a4b3eaa4537666ea5763e5c92892fa6",
+          "title": "[Threat IOC] Unknown malware ip:port: 43.108.22.175:443"
+        }
+      ]
+    },
+    {
+      "id": "def49724fdeb4c434110daef7b4fe3d1",
+      "title": "[Threat IOC] IcedID domain: coastleme.biz",
+      "link": "https://threatfox.abuse.ch/ioc/2107678/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-18T05:13:23Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for IcedID. Type: domain. Threat Category: botnet_cc. Reporter: juroots.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#icedid"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "d60bc244995cb98c82234c3028016be9",
+          "title": "[Threat IOC] StrelaStealer domain: goldengrovehomesteadccc.com.au"
+        },
+        {
+          "id": "f26940b6f6007ddbd2c59dcd17c11af7",
+          "title": "[Threat IOC] AsyncRAT domain: bel-store.com"
+        }
+      ]
+    },
+    {
+      "id": "a7b1787f0f624a962a749a4d7fa14316",
+      "title": "[HIGH CVE] CVE-2026-107766 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107766",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
-      "published": "2026-12-10T07:17:59Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.1.14 due to insufficient input sanitization and output escaping.",
+      "image": "images/cve_4.png",
+      "published": "2026-12-11T07:17:13Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The WP fail2ban – Advanced Security plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'purchased_plan' parameter in all versions up to, and including, 5.4.2 due to insufficient input sanitization and output escaping.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1050,28 +756,59 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "25ec347718a2c29742927b762f52f9e1",
-          "title": "[HIGH CVE] CVE-2026-107628 in Various Systems"
+          "id": "7fd920e7c3399fd5ad8214c24bc5ab7c",
+          "title": "[HIGH CVE] CVE-2026-119082 in Various Systems"
         },
         {
-          "id": "9a108fdb37bb3536b2a26ddd2af3e365",
-          "title": "[HIGH CVE] CVE-2026-110727 in Various Systems"
+          "id": "48f7f900094d2dc3e33ee43e18783121",
+          "title": "[HIGH CVE] CVE-2026-16795 in Various Systems"
         }
       ]
     },
     {
-      "id": "a4e165ea4ce5c07ac184a64952f970bd",
-      "title": "[MEDIUM CVE] CVE-2026-115872 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115872",
+      "id": "7fd920e7c3399fd5ad8214c24bc5ab7c",
+      "title": "[HIGH CVE] CVE-2026-119082 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119082",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-12-10T07:17:59Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "A heap out-of-bounds read/write flaw was found in GRUB2's LUKS1 key recovery.",
+      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
+      "published": "2026-12-11T07:17:13Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The OTP Authenticator plugin for WordPress is vulnerable to Authentication Bypass in versions up to, and including, 1.1 This is due to the plugin's passwordless-login API handler returning the generated one-time password inside the JSON response of the unauthenticated `request_otp_code` endpoint (the gateway's `request_code()` attaches `$result['otp_code'] = $otp_code` and `handle_api_request()` forwards the entire result through `wp_send_json_success()`), while the only gate — an `otpa_nonce` — is served to logged-out visitors on the public passwordless-login page and keyed to the caller's IP.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#high-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
+        },
+        {
+          "id": "48f7f900094d2dc3e33ee43e18783121",
+          "title": "[HIGH CVE] CVE-2026-16795 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "ce2fbc24ba23700ad410e219c41faf72",
+      "title": "[MEDIUM CVE] CVE-2026-120480 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120480",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+      "published": "2026-12-11T07:17:13Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The Admin Columns plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'closed → closedpostboxes_dashboard' parameter in all versions up to, and including, 7.1.8 due to insufficient input sanitization and output escaping.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1081,59 +818,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "1d31abdfc722921cb86893795a532805",
-          "title": "[MEDIUM CVE] CVE-2026-113747 in Various Systems"
+          "id": "cef4055c1a959621cfaa0da230e7eaa3",
+          "title": "[MEDIUM CVE] CVE-2026-115254 in Various Systems"
         },
         {
-          "id": "d4eb7670f0da2b2a6bbe1b2bc2ec3c66",
-          "title": "[MEDIUM CVE] CVE-2026-111741 in Various Systems"
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
         }
       ]
     },
     {
-      "id": "1d31abdfc722921cb86893795a532805",
-      "title": "[MEDIUM CVE] CVE-2026-113747 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-113747",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_5.png",
-      "published": "2026-12-10T07:17:58Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "A use-after-free write flaw was found in GRUB2's IPv4 fragment reassembly.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "a4e165ea4ce5c07ac184a64952f970bd",
-          "title": "[MEDIUM CVE] CVE-2026-115872 in Various Systems"
-        },
-        {
-          "id": "d4eb7670f0da2b2a6bbe1b2bc2ec3c66",
-          "title": "[MEDIUM CVE] CVE-2026-111741 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "25ec347718a2c29742927b762f52f9e1",
-      "title": "[HIGH CVE] CVE-2026-107628 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107628",
+      "id": "48f7f900094d2dc3e33ee43e18783121",
+      "title": "[HIGH CVE] CVE-2026-16795 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-16795",
       "source": "NVD API",
       "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
-      "published": "2026-12-10T07:17:57Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "The Social Feed Gallery plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'caption (Instagram Graph API field)' parameter in all versions up to, and including, 5.0.14 due to insufficient input sanitization and output escaping.",
+      "published": "2026-12-11T06:18:12Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1143,59 +849,59 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "deceb5fee36c5ec78788c25290f6c8f9",
-          "title": "[HIGH CVE] CVE-2026-115809 in Various Systems"
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
         },
         {
-          "id": "9a108fdb37bb3536b2a26ddd2af3e365",
-          "title": "[HIGH CVE] CVE-2026-110727 in Various Systems"
+          "id": "7fd920e7c3399fd5ad8214c24bc5ab7c",
+          "title": "[HIGH CVE] CVE-2026-119082 in Various Systems"
         }
       ]
     },
     {
-      "id": "9a108fdb37bb3536b2a26ddd2af3e365",
-      "title": "[HIGH CVE] CVE-2026-110727 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-110727",
+      "id": "dcf7720714e588cf826960fc3831b25f",
+      "title": "[UNKNOWN CVE] CVE-2026-110929 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-110929",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
-      "published": "2026-12-10T07:17:57Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "The JAY Login & Register plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.6.10 This is due to an incomplete fix applied in response to CVE-2025-15100, where the `jay_login_register_ajax_submit_inline_details_callback()` function — accessible to any authenticated user via the `wp_ajax_jay_submit_inline_details` AJAX action — enforces a meta-key blacklist and prefix check that only block keys beginning with the literal string `wp_`, while allowing the attacker-controlled `fields_config_enc` POST parameter to fully construct the Level-3 whitelist of writable meta keys.",
+      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+      "published": "2026-12-11T06:18:11Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "Rejected reason: This CVE ID is a duplicate of CVE-2026-106589. Use CVE-2026-106589.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#unknown-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "deceb5fee36c5ec78788c25290f6c8f9",
-          "title": "[HIGH CVE] CVE-2026-115809 in Various Systems"
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
         },
         {
-          "id": "25ec347718a2c29742927b762f52f9e1",
-          "title": "[HIGH CVE] CVE-2026-107628 in Various Systems"
+          "id": "7fd920e7c3399fd5ad8214c24bc5ab7c",
+          "title": "[HIGH CVE] CVE-2026-119082 in Various Systems"
         }
       ]
     },
     {
-      "id": "d4eb7670f0da2b2a6bbe1b2bc2ec3c66",
-      "title": "[MEDIUM CVE] CVE-2026-111741 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-111741",
+      "id": "cef4055c1a959621cfaa0da230e7eaa3",
+      "title": "[MEDIUM CVE] CVE-2026-115254 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115254",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
-      "published": "2026-12-10T07:17:57Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "The MASS Users Password Reset plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'metakey (chooses which meta column is read; the stored value is the taint)' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping.",
+      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
+      "published": "2026-12-11T06:18:11Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The RD Station WordPress plugin through 5.7.4 does not properly restrict access to one of its credential-returning AJAX actions, allowing any user with Contributor-level access or above to retrieve the site's stored RD Station OAuth access token, the server-side credential used to authenticate to the RD Station Marketing API.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1205,184 +911,270 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "a4e165ea4ce5c07ac184a64952f970bd",
-          "title": "[MEDIUM CVE] CVE-2026-115872 in Various Systems"
+          "id": "ce2fbc24ba23700ad410e219c41faf72",
+          "title": "[MEDIUM CVE] CVE-2026-120480 in Various Systems"
         },
         {
-          "id": "1d31abdfc722921cb86893795a532805",
-          "title": "[MEDIUM CVE] CVE-2026-113747 in Various Systems"
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
         }
       ]
     },
     {
-      "id": "0e7faba47d633695e8cb3c091e788c0f",
-      "title": "[HIGH CVE] CVE-2026-100165 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-100165",
+      "id": "e09bf80af613da67253d428431e09000",
+      "title": "[LOW CVE] CVE-2026-121845 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-121845",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
-      "published": "2026-12-10T07:17:56Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "The WPCargo Track & Trace plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 8.0.5 via the 'shipmentID' parameter due to missing validation on a user controlled key.",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
+      "published": "2026-12-11T06:18:11Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The WPForms Pro WordPress plugin before 2.0.5.1, WPForms WordPress plugin before 2.0.5.1 do not check that a post submitted to a dynamic choices field is visible to the visitor, only that it exists and has the expected post type, allowing unauthenticated users to obtain the titles of private, draft, pending, scheduled and trashed posts.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#low-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "deceb5fee36c5ec78788c25290f6c8f9",
-          "title": "[HIGH CVE] CVE-2026-115809 in Various Systems"
+          "id": "f63a208af0f8c31f4cd93cea99d8c086",
+          "title": "[LOW CVE] CVE-2026-121846 in Various Systems"
         },
         {
-          "id": "25ec347718a2c29742927b762f52f9e1",
-          "title": "[HIGH CVE] CVE-2026-107628 in Various Systems"
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
         }
       ]
     },
     {
-      "id": "539d135f3857c472bb228a04545dfacb",
-      "title": "[HIGH CVE] CVE-2026-104336 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104336",
+      "id": "f63a208af0f8c31f4cd93cea99d8c086",
+      "title": "[LOW CVE] CVE-2026-121846 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-121846",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
-      "published": "2026-12-10T07:17:56Z",
-      "published_fmt": "10 Dec 2026",
-      "plain_summary": "The Leaky Paywall plugin for WordPress is vulnerable to Stored Cross-Site Scripting in all versions up to, and including, 5.3.1 due to insufficient input sanitization and output escaping on registration parameters like 'first_name'.",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "published": "2026-12-11T06:18:11Z",
+      "published_fmt": "11 Dec 2026",
+      "plain_summary": "The WPForms Pro WordPress plugin before 2.0.5.1, WPForms WordPress plugin before 2.0.5.1 do not escape the location URLs they record for forms before outputting them in the admin forms list, allowing users with the Author role and above to inject arbitrary HTML into a page viewed by administrators.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#low-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "deceb5fee36c5ec78788c25290f6c8f9",
-          "title": "[HIGH CVE] CVE-2026-115809 in Various Systems"
+          "id": "e09bf80af613da67253d428431e09000",
+          "title": "[LOW CVE] CVE-2026-121845 in Various Systems"
         },
         {
-          "id": "25ec347718a2c29742927b762f52f9e1",
-          "title": "[HIGH CVE] CVE-2026-107628 in Various Systems"
+          "id": "a7b1787f0f624a962a749a4d7fa14316",
+          "title": "[HIGH CVE] CVE-2026-107766 in Various Systems"
         }
       ]
     },
     {
-      "id": "27bba2eb05c5c5374f0264d160ae5ce3",
-      "title": "Velociraptor Release 0.77.5",
-      "link": "https://github.com/Velocidex/velociraptor/releases/tag/v0.77.5",
-      "source": "Velociraptor Releases",
-      "source_icon": "📦",
-      "image": "https://avatars.githubusercontent.com/u/3856546?s=60&v=4",
-      "published": "2026-12-17T06:01:58Z",
+      "id": "6d96e811984b58f922e6c5118f652ca2",
+      "title": "InfoSec News Nuggets – 12/17/2026",
+      "link": "https://aboutdfir.com/infosec-news-nuggets-12-17-2026/",
+      "source": "AboutDFIR",
+      "source_icon": "📋",
+      "image": "images/cve_1.png",
+      "published": "2026-12-17T11:31:35Z",
       "published_fmt": "17 Dec 2026",
-      "plain_summary": "Bug fixes Remote datastore and minion file reads no longer fail on files larger than the gRPC transfer limit. Large reads are split and reassembled. ( #5166 , 2026-11-26) New notebook cells are no longer limited to 50 rows.",
+      "plain_summary": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls Cisco disclosed CVE-2026-131524, a CVSS 10.0 flaw in the VPN web server of Secure Firewall ASA and FTD software that lets an unauthenticated remote attacker run code as root or crash the device when remote-access VPN is enabled.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "fc3cadf8b7d62c957794f7f15eccc824",
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+        },
+        {
+          "id": "440f5302eacbc9762f5b50c68e29d104",
+          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
+        }
+      ]
+    },
+    {
+      "id": "fc3cadf8b7d62c957794f7f15eccc824",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+      "published": "2026-12-18T05:21:43Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "4f37e30981c331a119a611b81115431b",
+          "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+        },
+        {
+          "id": "440f5302eacbc9762f5b50c68e29d104",
+          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
+        }
+      ]
+    },
+    {
+      "id": "440f5302eacbc9762f5b50c68e29d104",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+      "published": "2026-12-18T05:21:26Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "fc3cadf8b7d62c957794f7f15eccc824",
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+        },
+        {
+          "id": "4f37e30981c331a119a611b81115431b",
+          "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+        }
+      ]
+    },
+    {
+      "id": "4f37e30981c331a119a611b81115431b",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+      "published": "2026-12-18T05:18:19Z",
+      "published_fmt": "18 Dec 2026",
+      "plain_summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "fc3cadf8b7d62c957794f7f15eccc824",
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+        },
+        {
+          "id": "440f5302eacbc9762f5b50c68e29d104",
+          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
+        }
+      ]
+    },
+    {
+      "id": "82746cbd4799e49463a91143a955515a",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+      "published": "2026-12-17T19:48:21Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
         "#github",
         "#release"
       ],
-      "read_time": "8 min read",
-      "forensic_score": 40,
-      "collected_date": "17 Dec 2026",
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "d4a6309a348be6517f73fefcd95b80ab",
-          "title": "[Tool Release] Velociraptor v0.77.5 published on GitHub"
+          "id": "7d5ec1676312d69a0161e98503cbcc64",
+          "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module"
         },
         {
-          "id": "acbf7edb303b7fe30207a6c3ef7a5538",
-          "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key"
+          "id": "529083e1cc23955ebd4a9a3889d1b7cc",
+          "title": "PHP fixes two critical RCE flaws in Apache mod_php"
         }
       ]
     },
     {
-      "id": "380af5375e4a82451d81465305d95578",
-      "title": "Research Paper: Micro-Saccadic Response Forensics: Separating Probing Dynamics from Connectome Wiring",
-      "link": "https://arxiv.org/abs/2612.26024v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_5.png",
-      "published": "2026-12-16T07:03:49Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Fly eyes are never still: small fixational movements keep shifting the image across the retina, and the optic lobe is wired to respond to these shifts. We use the same principle as a forensic measurement.",
+      "id": "913b19c7d1c9700a72ea1ec39b7dbb06",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/github_2.png",
+      "published": "2026-12-17T19:24:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
       "deep_lore": "",
-      "category_tag": "Research Papers",
+      "category_tag": "GitHub Releases",
       "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
+        "#github",
+        "#release"
       ],
-      "read_time": "2 min read",
-      "forensic_score": 30,
-      "collected_date": "17 Dec 2026",
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "e034632d8a0d159a849618bcc1565bd3",
-          "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation"
+          "id": "82746cbd4799e49463a91143a955515a",
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
         },
         {
-          "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-          "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection"
+          "id": "529083e1cc23955ebd4a9a3889d1b7cc",
+          "title": "PHP fixes two critical RCE flaws in Apache mod_php"
         }
       ]
     },
     {
-      "id": "dac3b76230810f9916b1451fe87f5647",
-      "title": "Research Paper: Rethinking Capture for Security-Oriented Provenance",
-      "link": "https://arxiv.org/abs/2612.23988v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_2.png",
-      "published": "2026-12-15T08:17:59Z",
-      "published_fmt": "15 Dec 2026",
-      "plain_summary": "Provenance supports security monitoring and forensics by capturing causal relationships between system objects and representing them as provenance graphs.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 30,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "e034632d8a0d159a849618bcc1565bd3",
-          "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation"
-        },
-        {
-          "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-          "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection"
-        }
-      ]
-    },
-    {
-      "id": "64bb06e8a579fc8dfe0fbc95c3234677",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
-      "published": "2026-12-16T15:16:11Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K.",
+      "id": "98b20acd212a1096bb10c7ba1ac629ba",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/malware_3.png",
+      "published": "2026-12-17T17:32:37Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
       "deep_lore": "",
       "category_tag": "Malware Intelligence",
       "tags": [
@@ -1390,153 +1182,149 @@
         "#malware-bazaar"
       ],
       "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "d8e79a7c1ce65c71619fa7cfa204cf0b",
-          "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself"
-        },
-        {
-          "id": "4cfba7b0c279c3cd0e878782f56712fa",
-          "title": "Chrome update fixes 236 security flaws, 22 of them critical - Malwarebytes"
-        }
-      ]
-    },
-    {
-      "id": "57ecc020e5987b26e6226afabc604e39",
-      "title": "Research Paper: Online Continual AI-Generated Image Detection via Residual Expert Adaptation",
-      "link": "https://arxiv.org/abs/2612.23897v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_1.png",
-      "published": "2026-12-15T07:14:39Z",
-      "published_fmt": "15 Dec 2026",
-      "plain_summary": "Continual learning is important for AI-generated image detectors as novel generators proliferate.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "e034632d8a0d159a849618bcc1565bd3",
-          "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation"
-        },
-        {
-          "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-          "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection"
-        }
-      ]
-    },
-    {
-      "id": "db91fd79ace030f20f1faf3604472ff0",
-      "title": "Research Paper: Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods",
-      "link": "https://arxiv.org/abs/2612.23199v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_1.png",
-      "published": "2026-12-14T19:12:28Z",
-      "published_fmt": "14 Dec 2026",
-      "plain_summary": "Bone age assessment from pediatric hand radiographs is widely used to evaluate skeletal maturity; yet, most deep learning methods provide only point estimates without indicating their reliability.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#machine-learning"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 10,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "e034632d8a0d159a849618bcc1565bd3",
-          "title": "Research Paper: EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation"
-        },
-        {
-          "id": "f1ab85f77fdd3fa7e081010216e33f2b",
-          "title": "Research Paper: ConFD: Concept-Driven Deepfake Detection"
-        }
-      ]
-    },
-    {
-      "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
-      "published": "2026-12-17T05:16:22Z",
-      "published_fmt": "17 Dec 2026",
-      "plain_summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "8515a99d3759f166512c6bd2d39de3f1",
-          "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
+          "id": "f6ca43abc91e177f9b733e0a6518ec55",
+          "title": "NemesIIS exploitation: From reconnaissance to ransomware"
         },
         {
-          "id": "5b38e5ff9f866e4a0e9332e39583a5b7",
-          "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
+          "id": "030079b636d46996eecd0356e07c19cf",
+          "title": "Threat landscape for industrial automation systems. Q3 2026"
         }
       ]
     },
     {
-      "id": "167d5ea55f62bdd117fa2fa59cf1a29e",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "id": "529083e1cc23955ebd4a9a3889d1b7cc",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
-      "image": "images/cve_4.png",
-      "published": "2026-12-17T01:34:34Z",
+      "image": "images/github_3.png",
+      "published": "2026-12-17T16:38:25Z",
       "published_fmt": "17 Dec 2026",
-      "plain_summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "plain_summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
       "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
+      "category_tag": "GitHub Releases",
       "tags": [
-        "#cve",
-        "#vulnerability"
+        "#github",
+        "#release"
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
+          "id": "7d5ec1676312d69a0161e98503cbcc64",
+          "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module"
         },
         {
-          "id": "c4881e5011e07a2d7e3bf83b5dd589da",
-          "title": "Luxury watchmaker OMEGA discloses data breach impacting customers"
+          "id": "82746cbd4799e49463a91143a955515a",
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
         }
       ]
     },
     {
-      "id": "c4881e5011e07a2d7e3bf83b5dd589da",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "id": "f6ca43abc91e177f9b733e0a6518ec55",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/malware_5.png",
+      "published": "2026-12-17T15:01:11Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service.",
+      "deep_lore": "",
+      "category_tag": "Malware Intelligence",
+      "tags": [
+        "#malware",
+        "#malware-bazaar"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "98b20acd212a1096bb10c7ba1ac629ba",
+          "title": "Germany sends Android device alerts to Keenadu malware victims"
+        },
+        {
+          "id": "030079b636d46996eecd0356e07c19cf",
+          "title": "Threat landscape for industrial automation systems. Q3 2026"
+        }
+      ]
+    },
+    {
+      "id": "7d5ec1676312d69a0161e98503cbcc64",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
+      "published": "2026-12-17T14:55:00Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.",
+      "deep_lore": "",
+      "category_tag": "GitHub Releases",
+      "tags": [
+        "#github",
+        "#release"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "529083e1cc23955ebd4a9a3889d1b7cc",
+          "title": "PHP fixes two critical RCE flaws in Apache mod_php"
+        },
+        {
+          "id": "82746cbd4799e49463a91143a955515a",
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
+        }
+      ]
+    },
+    {
+      "id": "030079b636d46996eecd0356e07c19cf",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "source": "Securelist",
+      "source_icon": "🦠",
+      "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/17101704/industrial-threat-report_3_securelist-featured_1200x600_x2.jpg",
+      "published": "2026-12-17T14:28:47Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "deep_lore": "",
+      "category_tag": "Malware Intelligence",
+      "tags": [
+        "#malware",
+        "#malware-bazaar"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "18 Dec 2026",
+      "related": [
+        {
+          "id": "98b20acd212a1096bb10c7ba1ac629ba",
+          "title": "Germany sends Android device alerts to Keenadu malware victims"
+        },
+        {
+          "id": "f6ca43abc91e177f9b733e0a6518ec55",
+          "title": "NemesIIS exploitation: From reconnaissance to ransomware"
+        }
+      ]
+    },
+    {
+      "id": "7714911277839a6eb1d86114c93a9b08",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/cve_1.png",
-      "published": "2026-12-16T22:32:21Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "published": "2026-12-17T14:27:54Z",
+      "published_fmt": "17 Dec 2026",
+      "plain_summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1545,315 +1333,15 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
+      "collected_date": "18 Dec 2026",
       "related": [
         {
-          "id": "881a4ab44bd2b3fcf6bc5613f6e6473f",
-          "title": "Hostelworld data breach exposes guest bookings, contact details"
+          "id": "fc3cadf8b7d62c957794f7f15eccc824",
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
         },
         {
-          "id": "b7cd9ba1914b9a3927b178f61a2f1e40",
-          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
-        }
-      ]
-    },
-    {
-      "id": "881a4ab44bd2b3fcf6bc5613f6e6473f",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_3.png",
-      "published": "2026-12-16T21:37:40Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "c4881e5011e07a2d7e3bf83b5dd589da",
-          "title": "Luxury watchmaker OMEGA discloses data breach impacting customers"
-        },
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        }
-      ]
-    },
-    {
-      "id": "8515a99d3759f166512c6bd2d39de3f1",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_5.png",
-      "published": "2026-12-16T20:42:34Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        },
-        {
-          "id": "5b38e5ff9f866e4a0e9332e39583a5b7",
-          "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
-        }
-      ]
-    },
-    {
-      "id": "12a18e46da8426287be0c953c5acdefc",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
-      "published": "2026-12-16T19:26:51Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        },
-        {
-          "id": "8515a99d3759f166512c6bd2d39de3f1",
-          "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
-        }
-      ]
-    },
-    {
-      "id": "96f9faac73d6793a96e32e9e3b79a922",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_5.png",
-      "published": "2026-12-16T19:04:36Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "b7cd9ba1914b9a3927b178f61a2f1e40",
-          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
-        },
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        }
-      ]
-    },
-    {
-      "id": "b7cd9ba1914b9a3927b178f61a2f1e40",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-      "published": "2026-12-16T18:49:03Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "96f9faac73d6793a96e32e9e3b79a922",
-          "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks"
-        },
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        }
-      ]
-    },
-    {
-      "id": "5b38e5ff9f866e4a0e9332e39583a5b7",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_5.png",
-      "published": "2026-12-16T18:15:05Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        },
-        {
-          "id": "8515a99d3759f166512c6bd2d39de3f1",
-          "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
-        }
-      ]
-    },
-    {
-      "id": "7711e4990be34a15e0707eeca6fbbdb6",
-      "title": "NVD-CVE-2026-131524 - National Institute of Standards and Technology (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkX0JpSjF1M1g5Yk1teXVkRTNuYklzU25kNjZGMTVNSGdlZVo0WDdZODFXXzBIdjFWOGItOTlZRmJBMGEtUU5jbldzaUtGYU8tdmNMMGppN1NaNzQ4?oc=5",
-      "source": "NIST Cybersecurity",
-      "source_icon": "🏢",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-12-16T17:39:56Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "NVD-CVE-2026-131524 National Institute of Standards and Technology (.gov)",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "7b42b0b49ce3d66d3792661f6fc45ba8",
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-        },
-        {
-          "id": "167d5ea55f62bdd117fa2fa59cf1a29e",
-          "title": "US Justice Department confirms cyberattack amid AI hacking wave"
-        }
-      ]
-    },
-    {
-      "id": "d8e79a7c1ce65c71619fa7cfa204cf0b",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
-      "published": "2026-12-16T17:00:55Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.",
-      "deep_lore": "",
-      "category_tag": "Malware Intelligence",
-      "tags": [
-        "#malware",
-        "#malware-bazaar"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "64bb06e8a579fc8dfe0fbc95c3234677",
-          "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
-        },
-        {
-          "id": "4cfba7b0c279c3cd0e878782f56712fa",
-          "title": "Chrome update fixes 236 security flaws, 22 of them critical - Malwarebytes"
-        }
-      ]
-    },
-    {
-      "id": "acbf7edb303b7fe30207a6c3ef7a5538",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
-      "published": "2026-12-16T12:54:08Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.",
-      "deep_lore": "",
-      "category_tag": "GitHub Releases",
-      "tags": [
-        "#github",
-        "#release"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "d4a6309a348be6517f73fefcd95b80ab",
-          "title": "[Tool Release] Velociraptor v0.77.5 published on GitHub"
-        },
-        {
-          "id": "27bba2eb05c5c5374f0264d160ae5ce3",
-          "title": "Velociraptor Release 0.77.5"
-        }
-      ]
-    },
-    {
-      "id": "4cfba7b0c279c3cd0e878782f56712fa",
-      "title": "Chrome update fixes 236 security flaws, 22 of them critical - Malwarebytes",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHNvZEhybnI0TVlPTzYwdWIzbzJlOUwycng4U0RaQWExamNSUF91cDhhMTNBbXY4Tm1RZVluRnh3Z3JOdWUxQm9CU0tGV2paRW92STZQd1c5VC1DV0p6WHpLNkNvTDEzQ2tWbHBMZ3J2ME91Q09nRS0zeVUxZUV6MW5TY1BEaEo4Z0VVZkN2cE41N2F3eHVYVjY5RmhTbDYxbEM2UjU4REU?oc=5",
-      "source": "Malwarebytes Labs",
-      "source_icon": "🦠",
-      "image": "images/malware_5.png",
-      "published": "2026-12-16T12:17:41Z",
-      "published_fmt": "16 Dec 2026",
-      "plain_summary": "Chrome update fixes 236 security flaws, 22 of them critical Malwarebytes",
-      "deep_lore": "",
-      "category_tag": "Malware Intelligence",
-      "tags": [
-        "#malware",
-        "#malware-bazaar"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "17 Dec 2026",
-      "related": [
-        {
-          "id": "d8e79a7c1ce65c71619fa7cfa204cf0b",
-          "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself"
-        },
-        {
-          "id": "64bb06e8a579fc8dfe0fbc95c3234677",
-          "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
+          "id": "6d96e811984b58f922e6c5118f652ca2",
+          "title": "InfoSec News Nuggets – 12/17/2026"
         }
       ]
     }

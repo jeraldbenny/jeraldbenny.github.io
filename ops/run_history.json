@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-09-08T04:58:25.955332+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 74,
-    "sources_failed": 0,
-    "new_articles_count": 51,
-    "total_articles": 11942,
-    "runtime": "3 min 21 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": []
-  },
-  {
     "timestamp": "2026-09-09T04:57:43.115959+00:00",
     "sources_checked": 62,
     "sources_healthy": 74,
@@ -2442,6 +2424,29 @@
     "sources_failed": 1,
     "new_articles_count": 63,
     "total_articles": 16427,
+    "runtime": "1 min 4 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:1: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-18T05:42:34.021578+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 73,
+    "sources_failed": 1,
+    "new_articles_count": 50,
+    "total_articles": 16471,
     "runtime": "1 min 4 sec",
     "api_status": {
       "NVD": "✔",
