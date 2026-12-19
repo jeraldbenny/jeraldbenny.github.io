@@ -1,11 +1,11 @@
 {
-  "last_update": "18 Dec 2026, 11:12 IST",
-  "sources_healthy": 73,
-  "sources_failed": 1,
-  "articles_today": 44,
-  "duplicates_discarded": 6,
-  "articles_total": 16471,
-  "runtime": "1 min 4 sec",
+  "last_update": "19 Dec 2026, 11:01 IST",
+  "sources_healthy": 68,
+  "sources_failed": 6,
+  "articles_today": 51,
+  "duplicates_discarded": 3,
+  "articles_total": 16522,
+  "runtime": "57 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -16,8 +16,28 @@
   },
   "errors_list": [
     {
+      "name": "Forensic Focus",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:forensicfocus.com&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "DFRWS",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22DFRWS%22+forensics&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Malwarebytes Labs",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:malwarebytes.com/blog&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
       "name": "CrowdStrike Blog",
-      "error": "<unknown>:2:1: not well-formed (invalid token)"
+      "error": "<unknown>:2:0: not well-formed (invalid token)"
+    },
+    {
+      "name": "Howard Oakley",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:eclecticlight.co&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Forensic Toxicology",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Forensic+Toxicology%22+journal&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }
