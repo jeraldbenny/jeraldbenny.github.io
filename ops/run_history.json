@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-09-10T04:59:32.423985+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 74,
-    "sources_failed": 0,
-    "new_articles_count": 73,
-    "total_articles": 12075,
-    "runtime": "1 min 26 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": []
-  },
-  {
     "timestamp": "2026-09-10T17:13:23.300274+00:00",
     "sources_checked": 62,
     "sources_healthy": 74,
@@ -2485,6 +2467,29 @@
       {
         "name": "Forensic Toxicology",
         "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Forensic+Toxicology%22+journal&hl=en-US&gl=US&ceid=US:en"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-20T05:26:51.249378+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 73,
+    "sources_failed": 1,
+    "new_articles_count": 31,
+    "total_articles": 16548,
+    "runtime": "54 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
       }
     ]
   }
