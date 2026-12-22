@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-09-10T18:18:51.624865+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 74,
-    "sources_failed": 0,
-    "new_articles_count": 33,
-    "total_articles": 12160,
-    "runtime": "54 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": []
-  },
-  {
     "timestamp": "2026-09-11T04:56:16.708451+00:00",
     "sources_checked": 62,
     "sources_healthy": 74,
@@ -2499,6 +2481,33 @@
       {
         "name": "Mandiant Blog",
         "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mandiant%22+cybersecurity&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-22T06:54:27.258066+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 72,
+    "sources_failed": 2,
+    "new_articles_count": 48,
+    "total_articles": 16621,
+    "runtime": "1 min 3 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "AboutDFIR",
+        "error": "<unknown>:94:2: mismatched tag"
       },
       {
         "name": "CrowdStrike Blog",

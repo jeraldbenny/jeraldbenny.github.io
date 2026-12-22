@@ -1,11 +1,11 @@
 {
-  "last_update": "21 Dec 2026, 11:30 IST",
-  "sources_healthy": 71,
-  "sources_failed": 3,
-  "articles_today": 26,
-  "duplicates_discarded": 2,
-  "articles_total": 16574,
-  "runtime": "1 min 38 sec",
+  "last_update": "22 Dec 2026, 12:24 IST",
+  "sources_healthy": 72,
+  "sources_failed": 2,
+  "articles_today": 47,
+  "duplicates_discarded": 1,
+  "articles_total": 16621,
+  "runtime": "1 min 3 sec",
   "api_status": {
     "NVD": "✔",
     "CISA": "✔",
@@ -17,11 +17,7 @@
   "errors_list": [
     {
       "name": "AboutDFIR",
-      "error": "'NoneType' object has no attribute 'status_code'"
-    },
-    {
-      "name": "Mandiant Blog",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Mandiant%22+cybersecurity&hl=en-US&gl=US&ceid=US:en"
+      "error": "<unknown>:94:2: mismatched tag"
     },
     {
       "name": "CrowdStrike Blog",
