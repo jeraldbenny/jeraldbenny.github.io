@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-09-11T04:56:16.708451+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 74,
-    "sources_failed": 0,
-    "new_articles_count": 47,
-    "total_articles": 12193,
-    "runtime": "53 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": []
-  },
-  {
     "timestamp": "2026-09-12T04:48:59.609391+00:00",
     "sources_checked": 62,
     "sources_healthy": 73,
@@ -2509,6 +2491,29 @@
         "name": "AboutDFIR",
         "error": "<unknown>:94:2: mismatched tag"
       },
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T06:22:56.151213+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 73,
+    "sources_failed": 1,
+    "new_articles_count": 56,
+    "total_articles": 16676,
+    "runtime": "2 min 11 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
       {
         "name": "CrowdStrike Blog",
         "error": "<unknown>:2:0: not well-formed (invalid token)"
