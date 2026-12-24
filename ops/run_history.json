@@ -1,28 +1,5 @@
 [
   {
-    "timestamp": "2026-09-12T04:48:59.609391+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 73,
-    "sources_failed": 1,
-    "new_articles_count": 66,
-    "total_articles": 12246,
-    "runtime": "1 min 2 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": [
-      {
-        "name": "AboutDFIR",
-        "error": "<unknown>:94:2: mismatched tag"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-13T05:04:13.963947+00:00",
     "sources_checked": 62,
     "sources_healthy": 74,
@@ -2505,6 +2482,29 @@
     "new_articles_count": 56,
     "total_articles": 16676,
     "runtime": "2 min 11 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T06:30:50.299677+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 73,
+    "sources_failed": 1,
+    "new_articles_count": 67,
+    "total_articles": 16740,
+    "runtime": "1 min 7 sec",
     "api_status": {
       "NVD": "✔",
       "CISA": "✔",
