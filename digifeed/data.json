@@ -1,167 +1,17 @@
 {
-  "last_updated": "25 December 2026, 12:08 IST",
-  "total": 40,
+  "last_updated": "26 December 2026, 11:52 IST",
+  "total": 32,
   "articles": [
     {
-      "id": "25a1a6db7c409df6fa9c7d50998124a7",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-      "published": "2026-12-25T06:09:38Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "489923062486fca9f4f64a8de123509c",
-          "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
-        },
-        {
-          "id": "35dd9afa886de3c1a70301f74f5b83c0",
-          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
-        }
-      ]
-    },
-    {
-      "id": "31b29ef5288ed46c8e7a689229e41407",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_3.png",
-      "published": "2026-12-24T20:35:45Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "46a41029fad94c290d33ab77fe2bcc1d",
-          "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
-        },
-        {
-          "id": "25a1a6db7c409df6fa9c7d50998124a7",
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
-        }
-      ]
-    },
-    {
-      "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
-      "published": "2026-12-24T16:02:30Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "8d5a99c6af3d4607acaca8a74a43645e",
-          "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
-        },
-        {
-          "id": "41727338b679db0221b251760679286b",
-          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
-        }
-      ]
-    },
-    {
-      "id": "7893c863bd9e80f2fadaea80a302c8b9",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
-      "published": "2026-12-24T14:09:37Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "25a1a6db7c409df6fa9c7d50998124a7",
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
-        },
-        {
-          "id": "31b29ef5288ed46c8e7a689229e41407",
-          "title": "Singapore healthcare data breach impacts 1.1 million people"
-        }
-      ]
-    },
-    {
-      "id": "489923062486fca9f4f64a8de123509c",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
-      "published": "2026-12-24T14:06:20Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too.",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "25a1a6db7c409df6fa9c7d50998124a7",
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
-        },
-        {
-          "id": "35dd9afa886de3c1a70301f74f5b83c0",
-          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
-        }
-      ]
-    },
-    {
-      "id": "46a41029fad94c290d33ab77fe2bcc1d",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
+      "id": "f2461bd3a54f506b152d1ff6b0cef182",
+      "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup",
+      "link": "https://aboutdfir.com/search-lookup-new-artifact-cards/",
+      "source": "AboutDFIR",
+      "source_icon": "📋",
       "image": "images/dfir_2.png",
-      "published": "2026-12-24T14:00:43Z",
+      "published": "2026-12-24T15:00:00Z",
       "published_fmt": "24 Dec 2026",
-      "plain_summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "plain_summary": "Follow an Rclone command from PowerShell history to a destination write using AboutDFIR’s 123 new artifact cards and 108 expanded entries.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -169,89 +19,29 @@
         "#analysis"
       ],
       "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "forensic_score": 30,
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "31b29ef5288ed46c8e7a689229e41407",
-          "title": "Singapore healthcare data breach impacts 1.1 million people"
+          "id": "85ef2fcf0e5823f64291de72f3389461",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
         },
         {
-          "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
-          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+          "id": "eebd3e4ceaf55308da0384f32cf34730",
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
         }
       ]
     },
     {
-      "id": "8d5a99c6af3d4607acaca8a74a43645e",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_5.png",
-      "published": "2026-12-24T13:02:50Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
-          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
-        },
-        {
-          "id": "35dd9afa886de3c1a70301f74f5b83c0",
-          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
-        }
-      ]
-    },
-    {
-      "id": "b97b8512c15e3c79a89834700fcb21bf",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/dfir_1.png",
-      "published": "2026-12-24T10:50:25Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "deep_lore": "",
-      "category_tag": "DFIR Articles",
-      "tags": [
-        "#dfir",
-        "#analysis"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "41727338b679db0221b251760679286b",
-          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
-        },
-        {
-          "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
-          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
-        }
-      ]
-    },
-    {
-      "id": "35dd9afa886de3c1a70301f74f5b83c0",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "id": "eebd3e4ceaf55308da0384f32cf34730",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
-      "published": "2026-12-24T09:24:19Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+      "published": "2026-12-25T22:10:54Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -260,28 +50,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "25a1a6db7c409df6fa9c7d50998124a7",
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+          "id": "f2461bd3a54f506b152d1ff6b0cef182",
+          "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup"
         },
         {
-          "id": "489923062486fca9f4f64a8de123509c",
-          "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+          "id": "85ef2fcf0e5823f64291de72f3389461",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
         }
       ]
     },
     {
-      "id": "41727338b679db0221b251760679286b",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "id": "85ef2fcf0e5823f64291de72f3389461",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
-      "published": "2026-12-24T06:32:03Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+      "published": "2026-12-25T18:28:52Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -290,28 +80,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "b97b8512c15e3c79a89834700fcb21bf",
-          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw"
+          "id": "f2461bd3a54f506b152d1ff6b0cef182",
+          "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup"
         },
         {
-          "id": "fee3f48e39a2ac2faf8e7ef713dcfc92",
-          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+          "id": "eebd3e4ceaf55308da0384f32cf34730",
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
         }
       ]
     },
     {
-      "id": "1e0c936ce0fc9d4ea28524d2b0dc58ba",
-      "title": "A NIST Carol - National Institute of Standards and Technology (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QSVNJR1pVazBubnA1cHhYb3JCY181MzgtVS1yTVE5WWtVQmdMb3BjRWVhV2dHa0JoNm00ZnlkR1RFNEhzMGJIVlF5OHRoQnNFRngyNlNkOHBQMzR6dHhYRUVn?oc=5",
-      "source": "NIST Cybersecurity",
-      "source_icon": "🏢",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-12-22T12:00:00Z",
-      "published_fmt": "22 Dec 2026",
-      "plain_summary": "A NIST Carol National Institute of Standards and Technology (.gov)",
+      "id": "72d25f67027f44a49385b13dba57de41",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+      "published": "2026-12-25T17:19:21Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -320,28 +110,118 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "25a1a6db7c409df6fa9c7d50998124a7",
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+          "id": "f2461bd3a54f506b152d1ff6b0cef182",
+          "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup"
         },
         {
-          "id": "31b29ef5288ed46c8e7a689229e41407",
-          "title": "Singapore healthcare data breach impacts 1.1 million people"
+          "id": "eebd3e4ceaf55308da0384f32cf34730",
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
         }
       ]
     },
     {
-      "id": "11e270e0c9070da2b816fdcb6cd2118d",
-      "title": "Could advances in forensic science finally solve JonBenét Ramsey’s murder? | CUOMO Full Show - NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS2ludkxkLU8wOHhxQVJmMnlEdDU5NWZEem83eTJTN01iXzRUN0xNTkh5VlR1TEV3WHI4UEppc3VKQl9xaldNVTRhSFRpbW1zXzBtUFFHSFNENm5WRExocW5tMVhiN0JKZG9XdGdEdDBnMUNhcTQ0U09MM1dYZ2RTZ1NkV3hqanY5aUVpUW9yemxnVkhYUWNoaXZ3MWFDbGVXdHZ4aHlmS3dwQXdtbUxvaWRETDlzMDFQSDc4b18wQVRjVnF5aUlsN3Rza09KOUQybkpwbmVvbUhLSWZS0gHiAUFVX3lxTE1kcEdCZ29kSV84cDAxNXUyZ1Jnak1IX0RXSkgxai15Vksxc09ja0UxWnd0Xy01anlqODFBNFBFX3A3MlhUXzZ4LUw3NkE1Mk9BbGp6QmZFOWtKa2JxYWYtajRTd1lIb2lySV9PUTdOQWttMWZCNmZsWnRpbEZtQUhONnU4eFZtMC03R2hwMjB0ZFBfc0d0R2d1QVpkci12LTVfQlpsSmZHaGFZNW1GZU9DYTVpcVlrMnNwSTVoOUg1NDY0UEJ5V1lIOE40UGZBYlpNRy1YVE5EOXhKbUt5SkZGMkE?oc=5",
-      "source": "Google News: Forensic Science",
-      "source_icon": "🔬",
+      "id": "ac4ccf6bfcc9ba832ca35df83874a9b7",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_4.png",
+      "published": "2026-12-25T15:21:32Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "9eabc044e1f2976556fea8d3695c0317",
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
+        },
+        {
+          "id": "f2461bd3a54f506b152d1ff6b0cef182",
+          "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup"
+        }
+      ]
+    },
+    {
+      "id": "f327cc72103ce0888a8f7c1e252f3417",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+      "published": "2026-12-25T10:01:01Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "f2461bd3a54f506b152d1ff6b0cef182",
+          "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup"
+        },
+        {
+          "id": "eebd3e4ceaf55308da0384f32cf34730",
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+        }
+      ]
+    },
+    {
+      "id": "9eabc044e1f2976556fea8d3695c0317",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+      "published": "2026-12-25T09:15:38Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "ac4ccf6bfcc9ba832ca35df83874a9b7",
+          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
+        },
+        {
+          "id": "f2461bd3a54f506b152d1ff6b0cef182",
+          "title": "What Did That Command Prove? 123 New Artifact Cards and 108 Updates in Search & Lookup"
+        }
+      ]
+    },
+    {
+      "id": "bc9afa07e49fa817bc227227f57322ea",
+      "title": "CSFS AGM The Chartered Society of Forensic Sciences will undertake to hold the AGM as a virtual event during any year where no i - The Chartered Society of Forensic Sciences",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWx3bmNXaGtaNmg1WC0zaEUtdFpxbVU2QmxHMUNYZmVKUkN4SENDVlhueHE3MFd3Y1dFVWFTSVRYRk0xaVdCN09fQjMzYkdCUlBsY3gtMVBoNGp3UVVkcWRnRkMyUGN1T3N2bXdISHJCeWgzOGpZdkRMaU5jUHJWNGkzNmdDejQwNkNJ?oc=5",
+      "source": "The Forensic Science Society",
+      "source_icon": "🎓",
       "image": "images/forensics_2.png",
-      "published": "2026-12-24T17:38:39Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Could advances in forensic science finally solve JonBenét Ramsey’s murder? | CUOMO Full Show NewsNation",
+      "published": "2026-12-25T08:15:56Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "CSFS AGM The Chartered Society of Forensic Sciences will undertake to hold the AGM as a virtual event during any year where no i The Chartered Society of Forensic Sciences",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -349,29 +229,59 @@
         "#science"
       ],
       "read_time": "1 min read",
-      "forensic_score": 20,
-      "collected_date": "25 Dec 2026",
+      "forensic_score": 40,
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "4a9b447b0c2e815954e5c898e58223e4",
-          "title": "Bengal mine blast: DNA profiling confirms identities of 34 workers, remains handed over, says minister - The New Indian Express"
+          "id": "06f834f9d3560b95a675fcd4c6bc2a99",
+          "title": "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine - Goa Chronicle"
         },
         {
-          "id": "972318e47e885e1cb440989c0ee0c9dc",
-          "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling - The Hindu"
+          "id": "0b1d1875a2e2c08d855d98a15c833c25",
+          "title": "Mine blast: DNA profiling identifies all 36 bodies out of 42 spotted - MillenniumPost"
         }
       ]
     },
     {
-      "id": "4a9b447b0c2e815954e5c898e58223e4",
-      "title": "Bengal mine blast: DNA profiling confirms identities of 34 workers, remains handed over, says minister - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONFZwb2FEWHNFTVlVYW1pZXFKM0FLYVVZQjVVeHV5ZEtLS05FY1FyankwMnNuMzYyc2ZxX29PVGw0LW43V1d2ZFUxZEo2dE5RaldvbVRLNzdmRGlqZ0xENG1mMUdqLVVHWmJRNUlkX2l4elptOEZMc0VkTjlIVEpreXBwMjRCSHVqbkk5TDdtd0RQNUlraklOeHVhVjVrNFByUWhFa1BuTnl0cWN6Q0l5TFNvamxfOW5aTG9FX3VrcnREazNlZmZoOFhtLWlRWmtxaHlqRWtpVFUwVUNUcnAwbWRyMzNjOHdtdURiSGVMWm1GU241X0HSAYMCQVVfeXFMUHQ2QTNHQTBsamswREZwVTk2dHowWDFLYmNwVTVpdThqbjM5elpCLV8zNk1pS0VENjFPbGJzTjhpaUYzMlkxd1FfaUM0WmNSdHR0ZzhwRFVtdWpkZW5Ld3F1MXVhRzgweU1TbVlhbzZTMWgzVzg0N3N6T1FSMUVVcGszYS1ka0tQTjdJQjByZC1BN3FNTkZvdTRnUnpxU0d3UllZQVVWNDRUSlo0RkJjblpsUUdxNFB1WXFTbEpnSTV6UnBVcG55MmNmbDJDUzJOT0ZCQlE5cGhYd3dqRlVWWkJzSHBvcXZzTFhuVFFmenJLRzBNYXZ6NXVvZ2hWNHp4SS1fVQ?oc=5",
+      "id": "06f834f9d3560b95a675fcd4c6bc2a99",
+      "title": "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine - Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVY3elpRY2dYZU1mOC1QanVCeFVQT0dLQXoxZmtTd0lNbVl1Ri1NSk5mbUh0ZE5GS3lMTEZDQ2NRcmdJY2g0eUtqc0VyZ3VrdWVKVnRUWlBwU0pSck80R0lnVFNKWnQwVXN4TGRaTlZ1Q2E4NXZMVllQSVR6d09fWkZIZlBia0lRSFU5bUx2bHE3MUxCUlk4cw?oc=5",
+      "source": "Google News: DNA Profiling",
+      "source_icon": "🧬",
+      "image": "images/forensics_1.png",
+      "published": "2026-12-26T04:47:42Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine Goa Chronicle",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "260f4202cbf4097208708f12cf08c4e2",
+          "title": "Bengal Mine Blast: DNA Tests Identify All 36 Severely Decomposed Bodies, Remains Handed Over To Families - Outlook India"
+        },
+        {
+          "id": "96c38cf369160357824bee416d237c53",
+          "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling - ET EnergyWorld"
+        }
+      ]
+    },
+    {
+      "id": "0b1d1875a2e2c08d855d98a15c833c25",
+      "title": "Mine blast: DNA profiling identifies all 36 bodies out of 42 spotted - MillenniumPost",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnlZVlBWcDdHNXRyek1BVkRvdTFTbnZ0WTEtd0tPM3V0cHdyM1pybkFZN1J5eE9CVEFxT3h3bENhX3ZyeWI2UVU1NVN0aThsVnFhQnREdy1tSHRJVl9lQUY1ZTB6YWRBMnlMTWtQTmMtU1UtRlM2TGY2TjlES0o2Z0RyaGJySVJoR0pJdHFkdTBZVG01cVFCRVFrT3NlX3lnZVNmal9OT2lwUVpVZlNhdNIBtgFBVV95cUxQcExwOEg4RmJ4MkZwYmdCSk1IV1NTbDJPcXNyTFZfQzJUQndnSnpwVTEtZFdpUi1hY3FjQU1DdllnVnFBc0ZIRWZIZVBMWUJnQWJneFJEY05HS2lHOVdPdzF5T3RMb3NHbEdwZkowWGJCZHk3dHFPdGdqSWk2RGhhd2dHN3pVZlAwQXJMZWpOSUVHa0c4RDdiVzZ0dVVtZUNmSnlqLUNOWlBBalo2VnRUeTVrNkt4Zw?oc=5",
       "source": "Google News: DNA Profiling",
       "source_icon": "🧬",
       "image": "images/forensics_2.png",
-      "published": "2026-12-25T05:52:17Z",
+      "published": "2026-12-25T19:32:50Z",
       "published_fmt": "25 Dec 2026",
-      "plain_summary": "Bengal mine blast: DNA profiling confirms identities of 34 workers, remains handed over, says minister The New Indian Express",
+      "plain_summary": "Mine blast: DNA profiling identifies all 36 bodies out of 42 spotted MillenniumPost",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -380,28 +290,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "972318e47e885e1cb440989c0ee0c9dc",
-          "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling - The Hindu"
+          "id": "260f4202cbf4097208708f12cf08c4e2",
+          "title": "Bengal Mine Blast: DNA Tests Identify All 36 Severely Decomposed Bodies, Remains Handed Over To Families - Outlook India"
         },
         {
-          "id": "fdcd72f58fe27a528b680848ddb51b03",
-          "title": "Fake Baeksuo, Gochujang Gulbi, Human Flesh Capsules: The Truth DNA Revealed - 뉴스1"
+          "id": "96c38cf369160357824bee416d237c53",
+          "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling - ET EnergyWorld"
         }
       ]
     },
     {
-      "id": "972318e47e885e1cb440989c0ee0c9dc",
-      "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkFpMWhPZTBwZE01TzEwWm8yMUh1cXpfV1h2ekpybFM4SVZEd0FIM0ZoUVk1MkNuTGJkQnJ1NS1ZaHcyamh5QmwtVjlIRm1rZkpDV0NLUkdHQTd1bU1Ecmd4aktNbXk4Wlc5ZS1LcEN0bG9PWmVQQzBJSjVKZGNjRFg5UFRmaWF0R3M4YzBZVUlfTGtCN2VrZ0VCdHFCWEJ0NnZTT1IxMWRXM29mc2p0UdIBtwFBVV95cUxNT1h0Z2Q1NXlZOEQ2SzFuSTR0RGVPSHAtTm53V2h2SEl1TVlUT0ZraWhUdEpkSXJmVDBJT3hpMHdCN1puaUt1N3laaDl0Yi11aDFqRDBpSk9ZanNndE5ROC1FTzJHWUhOTmdhRlBhX2x4QlNOd1AtYzhOYnNRbTNlbld2a1FBUVdWeU5OZDhEb2tqaFhueC1wV1RkR2ZJOFQ2T3ZMa1dHQS1TUm5vNDFSM05fNWhwTjQ?oc=5",
+      "id": "260f4202cbf4097208708f12cf08c4e2",
+      "title": "Bengal Mine Blast: DNA Tests Identify All 36 Severely Decomposed Bodies, Remains Handed Over To Families - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQnh0ZDB2cUZudmJtendSQlEyVTY5dWs5Um1XRjh0V1lmTmVjYXdSUmVnTmVleU1pTk8taEFQOWRTUlpfWFFsZDhPS1NsdVFvZ1RlSldDeUhTZUxPT0JQZTkxa1V1WkxhS19CbWd0S1lBaXpRbTJmMW1iOWxKb3h1YkIwc05uc0V1NUhQeVh1NXYwc0pNQXBrM25IQW1KbTVLWXNUeUR6T0JGcjREajZiRHdCaHBuQmdudGNlUC12WlNvRkFjcE01c1VyaXNLbDFkX1dfOV9CY9IB5AFBVV95cUxPUjU5ZmFXYmRtQ1E5VDlxTG5EQmFPdG9vSkEtMWhzeUNoUXVhZHB2VW13QWhFX201bVZVUzBudDZqaVV3NXhzWUNDbkxkcHE5Y2ZCNFdGTGM2MjZpZjNOX29IcDFFb1BCeHdSSWw3ZUJlbHpmTVdLMlptTjVDVzhFeGNiWktiQVV0b1lTQmJZOEt3cjhuVmgtam9jd2hWWnhMWDJ1YXFDVVRLQVVBaVdTaFJMZDFxX1FtZjdwb3BOTndNX2htdC1yc3RwMUU2N0M3QkZjaTkzYzZWajNVMTc4YV8yd04?oc=5",
       "source": "Google News: DNA Profiling",
       "source_icon": "🧬",
-      "image": "images/forensics_3.png",
-      "published": "2026-12-25T04:17:05Z",
+      "image": "images/forensics_4.png",
+      "published": "2026-12-25T14:18:28Z",
       "published_fmt": "25 Dec 2026",
-      "plain_summary": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling The Hindu",
+      "plain_summary": "Bengal Mine Blast: DNA Tests Identify All 36 Severely Decomposed Bodies, Remains Handed Over To Families Outlook India",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -410,28 +320,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "4a9b447b0c2e815954e5c898e58223e4",
-          "title": "Bengal mine blast: DNA profiling confirms identities of 34 workers, remains handed over, says minister - The New Indian Express"
+          "id": "0b1d1875a2e2c08d855d98a15c833c25",
+          "title": "Mine blast: DNA profiling identifies all 36 bodies out of 42 spotted - MillenniumPost"
         },
         {
-          "id": "fdcd72f58fe27a528b680848ddb51b03",
-          "title": "Fake Baeksuo, Gochujang Gulbi, Human Flesh Capsules: The Truth DNA Revealed - 뉴스1"
+          "id": "96c38cf369160357824bee416d237c53",
+          "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling - ET EnergyWorld"
         }
       ]
     },
     {
-      "id": "fdcd72f58fe27a528b680848ddb51b03",
-      "title": "Fake Baeksuo, Gochujang Gulbi, Human Flesh Capsules: The Truth DNA Revealed - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oLWFLRjVRa2hZdl9UTWxZaDhibXB1MlpJeXhVSndTaWVRck1rZ25hd0NOQjJZRWs3Y1FSRVpsLXZWQ2FyVm50TkFRSzN5M3VQSE43cll3?oc=5",
-      "source": "Google News: Forensic Biology",
+      "id": "96c38cf369160357824bee416d237c53",
+      "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling - ET EnergyWorld",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT3FKT24ySzBGYmZ5NmU4SGJpLTdBUURKb3RQRktpRDJ6Vm9Bd3BBZFJtUjlIeWRjdzRhaXJ4TFdfQ2dIMWhuWDJ3a2F0R3hNR0JaOUxZdDNDblhuRVlTeDhHaTF5WS16VUk0VzFNV203cGdrZWNMdEpIX2RyMHdEYmQxWFJWZHdjdkkxRVBKdHZqQVlzRjdSMV9KOHh0SlI2YWZ2UEpYVDY2cUo5cnZUQXdtSHVDeEJWRnJyMEVhRE52eE4xYmRLT1BtU2VNVlQzMkVGbDdQONIB3AFBVV95cUxNWDkydVQ4azhwNl9VUmMwZkNiX256Ri1SUnRSV25JX2FIeDlLOUc1cjNNa245cnRBdW9RUmtIMTNFQnFKWGl4S0pqeHJXU0NNckxIRXlJNXU2S1N1b2Y5dU5MVlJ4cVE5d05GMElNY3ZnUjJPRU9rVXRteHBFVXVYR0VSdTRKV2ZlSWV4LXdCbjNxdThUYmZwNXVQTjZKQXpSc1EwZkZxM1Z5X2V6TEhxX1BmMmEwLTJES2kzN3BkS3NmREZNUktwNmRnOHhtTkthazJWYjhEcEJfTGtl?oc=5",
+      "source": "Google News: DNA Profiling",
       "source_icon": "🧬",
-      "image": "images/forensics_5.png",
-      "published": "2026-12-24T21:39:29Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Fake Baeksuo, Gochujang Gulbi, Human Flesh Capsules: The Truth DNA Revealed 뉴스1",
+      "image": "images/forensics_1.png",
+      "published": "2026-12-25T09:57:43Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling ET EnergyWorld",
       "deep_lore": "",
       "category_tag": "Forensics",
       "tags": [
@@ -440,124 +350,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "4a9b447b0c2e815954e5c898e58223e4",
-          "title": "Bengal mine blast: DNA profiling confirms identities of 34 workers, remains handed over, says minister - The New Indian Express"
+          "id": "260f4202cbf4097208708f12cf08c4e2",
+          "title": "Bengal Mine Blast: DNA Tests Identify All 36 Severely Decomposed Bodies, Remains Handed Over To Families - Outlook India"
         },
         {
-          "id": "972318e47e885e1cb440989c0ee0c9dc",
-          "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling - The Hindu"
+          "id": "06f834f9d3560b95a675fcd4c6bc2a99",
+          "title": "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine - Goa Chronicle"
         }
       ]
     },
     {
-      "id": "166f5e4cbc121ede56b71fb67af719ab",
-      "title": "Research Paper: TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
-      "link": "https://arxiv.org/abs/2612.40402v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_2.png",
-      "published": "2026-12-24T06:21:22Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 90,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "33e0acacce3bfab2fea9c7705db6fd73",
-          "title": "Research Paper: Evidence-Driven AI Decision-Making Under Uncertainty"
-        },
-        {
-          "id": "3c701ee64b3464652c038fb2756ceef3",
-          "title": "Research Paper: With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay"
-        }
-      ]
-    },
-    {
-      "id": "3c701ee64b3464652c038fb2756ceef3",
-      "title": "Research Paper: With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
-      "link": "https://arxiv.org/abs/2612.39364v2",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_5.png",
-      "published": "2026-12-23T15:38:14Z",
-      "published_fmt": "23 Dec 2026",
-      "plain_summary": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting.",
-      "deep_lore": "",
-      "category_tag": "Research Papers",
-      "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#machine-learning"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 85,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "166f5e4cbc121ede56b71fb67af719ab",
-          "title": "Research Paper: TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report"
-        },
-        {
-          "id": "33e0acacce3bfab2fea9c7705db6fd73",
-          "title": "Research Paper: Evidence-Driven AI Decision-Making Under Uncertainty"
-        }
-      ]
-    },
-    {
-      "id": "a784790010f12d3e05840a2fda53391a",
-      "title": "[Threat IOC] Lumma Stealer ip:port: 79.124.40.98:443",
-      "link": "https://threatfox.abuse.ch/ioc/2120009/",
+      "id": "af8f4a17d25b9c99662e46d909639d6f",
+      "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787",
+      "link": "https://threatfox.abuse.ch/ioc/2121580/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_5.png",
-      "published": "2026-12-25T06:37:04Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Lumma Stealer. Type: ip:port. Threat Category: botnet_cc. Reporter: Wuller.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#lummastealer"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "5fb92875fa1414c02fe1b207b6d6f072",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8081"
-        },
-        {
-          "id": "bc942e98493e84a96034c2d0a78c9531",
-          "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8081"
-        }
-      ]
-    },
-    {
-      "id": "624dfcec53e1ad7c8bf8ce4a076a8e4d",
-      "title": "[Threat IOC] Unknown malware url: http://138.252.75.128:44374/i",
-      "link": "https://threatfox.abuse.ch/ioc/2120008/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-25T06:35:27Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: url. Threat Category: payload_delivery. Reporter: kistensteinabuse.",
+      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+      "published": "2026-12-26T06:21:55Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
@@ -568,375 +382,279 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "5fb92875fa1414c02fe1b207b6d6f072",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8081"
+          "id": "1464f6386dfb6a72f0f5c772a3744f00",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.205:80"
         },
         {
-          "id": "bc942e98493e84a96034c2d0a78c9531",
-          "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8081"
+          "id": "4bd7551533f8cb75e37a1d3f74de0503",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.45:80"
         }
       ]
     },
     {
-      "id": "5fb92875fa1414c02fe1b207b6d6f072",
-      "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8081",
-      "link": "https://threatfox.abuse.ch/ioc/2120007/",
+      "id": "4ef5a80ec9f3abd8ff19680974b5e351",
+      "title": "[Threat IOC] Unknown malware url: https://mparivahan-chal1an.duckdns.org/testm/Test_mParivahan.apk",
+      "link": "https://threatfox.abuse.ch/ioc/2121579/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-12-25T06:34:30Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: ip:port. Threat Category: botnet_cc. Reporter: Rony.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
+      "published": "2026-12-26T06:21:53Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: url. Threat Category: payload_delivery. Reporter: tajapps.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#unknownloader"
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "bc942e98493e84a96034c2d0a78c9531",
-          "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8081"
+          "id": "eec3549ed86ec33a43f9f58c64836c20",
+          "title": "[Threat IOC] Unknown malware url: https://mparivahan-chal1an.duckdns.org/testm/"
         },
         {
-          "id": "7344a8acd62ab080b74e61723e213468",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8000"
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
         }
       ]
     },
     {
-      "id": "bc942e98493e84a96034c2d0a78c9531",
-      "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8081",
-      "link": "https://threatfox.abuse.ch/ioc/2120005/",
+      "id": "eec3549ed86ec33a43f9f58c64836c20",
+      "title": "[Threat IOC] Unknown malware url: https://mparivahan-chal1an.duckdns.org/testm/",
+      "link": "https://threatfox.abuse.ch/ioc/2121578/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_4.png",
-      "published": "2026-12-25T06:34:29Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: ip:port. Threat Category: botnet_cc. Reporter: Rony.",
+      "image": "images/malware_2.png",
+      "published": "2026-12-26T06:21:50Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: url. Threat Category: payload_delivery. Reporter: tajapps.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#unknownloader"
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "5fb92875fa1414c02fe1b207b6d6f072",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8081"
+          "id": "4ef5a80ec9f3abd8ff19680974b5e351",
+          "title": "[Threat IOC] Unknown malware url: https://mparivahan-chal1an.duckdns.org/testm/Test_mParivahan.apk"
         },
         {
-          "id": "7344a8acd62ab080b74e61723e213468",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8000"
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
         }
       ]
     },
     {
-      "id": "7344a8acd62ab080b74e61723e213468",
-      "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8000",
-      "link": "https://threatfox.abuse.ch/ioc/2120006/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_1.png",
-      "published": "2026-12-25T06:34:29Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: ip:port. Threat Category: botnet_cc. Reporter: Rony.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownloader"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "5fb92875fa1414c02fe1b207b6d6f072",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8081"
-        },
-        {
-          "id": "bc942e98493e84a96034c2d0a78c9531",
-          "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8081"
-        }
-      ]
-    },
-    {
-      "id": "eae91be256a58b98300a741368df8163",
-      "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8000",
-      "link": "https://threatfox.abuse.ch/ioc/2120004/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_3.png",
-      "published": "2026-12-25T06:34:28Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: ip:port. Threat Category: botnet_cc. Reporter: Rony.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownloader"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "5fb92875fa1414c02fe1b207b6d6f072",
-          "title": "[Threat IOC] Unknown Loader ip:port: 149.245.192.203:8081"
-        },
-        {
-          "id": "bc942e98493e84a96034c2d0a78c9531",
-          "title": "[Threat IOC] Unknown Loader ip:port: 130.12.182.177:8081"
-        }
-      ]
-    },
-    {
-      "id": "6063e60e2173628a8d7e0fae8c66e2a2",
-      "title": "[Threat IOC] Mirai sha256_hash: 99abc4873c069796ed3b233008f0cd2931025cd933221949b03c5129b2bbad1c",
-      "link": "https://threatfox.abuse.ch/ioc/2120003/",
+      "id": "1464f6386dfb6a72f0f5c772a3744f00",
+      "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.205:80",
+      "link": "https://threatfox.abuse.ch/ioc/2121577/",
       "source": "ThreatFox",
       "source_icon": "📡",
       "image": "images/malware_5.png",
-      "published": "2026-12-25T06:34:26Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: sha256_hash. Threat Category: payload. Reporter: Darkfibr.",
+      "published": "2026-12-26T06:21:47Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#mirai"
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "05058a0cd37f363cdbbcacd9a041fa82",
-          "title": "[Threat IOC] Mirai sha256_hash: f610733c8c47e51de2230ae3e3556a4c54d2de12e7b78797bd19bec659f3670d"
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
         },
         {
-          "id": "a784790010f12d3e05840a2fda53391a",
-          "title": "[Threat IOC] Lumma Stealer ip:port: 79.124.40.98:443"
+          "id": "4bd7551533f8cb75e37a1d3f74de0503",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.45:80"
         }
       ]
     },
     {
-      "id": "05058a0cd37f363cdbbcacd9a041fa82",
-      "title": "[Threat IOC] Mirai sha256_hash: f610733c8c47e51de2230ae3e3556a4c54d2de12e7b78797bd19bec659f3670d",
-      "link": "https://threatfox.abuse.ch/ioc/2120001/",
+      "id": "4bd7551533f8cb75e37a1d3f74de0503",
+      "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.45:80",
+      "link": "https://threatfox.abuse.ch/ioc/2121576/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "images/malware_3.png",
-      "published": "2026-12-25T06:34:25Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: sha256_hash. Threat Category: payload. Reporter: Darkfibr.",
+      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
+      "published": "2026-12-26T06:21:47Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
       "tags": [
         "#ioc",
         "#threat-intel",
         "#threatfox",
-        "#mirai"
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "6063e60e2173628a8d7e0fae8c66e2a2",
-          "title": "[Threat IOC] Mirai sha256_hash: 99abc4873c069796ed3b233008f0cd2931025cd933221949b03c5129b2bbad1c"
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
         },
         {
-          "id": "a784790010f12d3e05840a2fda53391a",
-          "title": "[Threat IOC] Lumma Stealer ip:port: 79.124.40.98:443"
+          "id": "1464f6386dfb6a72f0f5c772a3744f00",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.205:80"
         }
       ]
     },
     {
-      "id": "8e5034f61036bc2d50ce36b6a387ff70",
-      "title": "[HIGH CVE] CVE-2026-112841 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-112841",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-12-18T08:17:42Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WebFactory Bulk Delete bulk-delete allows Reflected XSS.This issue affects Bulk Delete : from n/a through 6.12.",
+      "id": "a683d0422b3374856e350bc698f62e57",
+      "title": "[Threat IOC] Unknown malware ip:port: 207.226.138.250:80",
+      "link": "https://threatfox.abuse.ch/ioc/2121575/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_1.png",
+      "published": "2026-12-26T06:21:45Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
       "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
+      "category_tag": "IOC Feed",
       "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
       ],
       "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
+      "forensic_score": 80,
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "6236e08e0cd90350bceb28e521987fb4",
-          "title": "[HIGH CVE] CVE-2026-95803 in Various Systems"
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
         },
         {
-          "id": "952dfdba5bca79b40358b727bd05d5d3",
-          "title": "[HIGH CVE] CVE-2026-95802 in Various Systems"
+          "id": "1464f6386dfb6a72f0f5c772a3744f00",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.205:80"
         }
       ]
     },
     {
-      "id": "6236e08e0cd90350bceb28e521987fb4",
-      "title": "[HIGH CVE] CVE-2026-95803 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-95803",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
-      "published": "2026-12-18T07:17:50Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "A heap-based buffer overflow vulnerability in HPE NonStop SQL Compiler Agent on Windows may cause a man-in-the-middle attack.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
-        },
-        {
-          "id": "952dfdba5bca79b40358b727bd05d5d3",
-          "title": "[HIGH CVE] CVE-2026-95802 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "85f0d3c7c2a2272c6ba2b03a4f3f5b36",
-      "title": "[CRITICAL CVE] CVE-2026-155217 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155217",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_5.png",
-      "published": "2026-12-18T07:17:49Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#critical-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
-        },
-        {
-          "id": "6236e08e0cd90350bceb28e521987fb4",
-          "title": "[HIGH CVE] CVE-2026-95803 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "952dfdba5bca79b40358b727bd05d5d3",
-      "title": "[HIGH CVE] CVE-2026-95802 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-95802",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
-      "published": "2026-12-18T07:17:49Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "A buffer overflow vulnerability in HPE NonStop SQL/MP Comp Agent T0246 could cause a man-in-the-middle attack.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
-        },
-        {
-          "id": "6236e08e0cd90350bceb28e521987fb4",
-          "title": "[HIGH CVE] CVE-2026-95803 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "23613cceabcb41b60cb59e6ecdbc781e",
-      "title": "[LOW CVE] CVE-2026-155214 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155214",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
-      "published": "2026-12-18T07:17:48Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "A vulnerability was identified in deepseek-ai deepseek-harness up to 0.3.0-rc.3. This affects an unknown part of the file packages/sandbox/sandbox-local/src/profiles.ts. Such manipulation leads to link following.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#low-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "4e9c3f357f6a2075a9c7dddba5af3956",
-          "title": "[LOW CVE] CVE-2026-155216 in Various Systems"
-        },
-        {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "4e9c3f357f6a2075a9c7dddba5af3956",
-      "title": "[LOW CVE] CVE-2026-155216 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155216",
-      "source": "NVD API",
-      "source_icon": "🛡️",
+      "id": "c74a5e39cc674fa86543dfcc863b2036",
+      "title": "[Threat IOC] Unknown malware ip:port: 213.35.114.71:443",
+      "link": "https://threatfox.abuse.ch/ioc/2121574/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
       "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
-      "published": "2026-12-18T07:17:48Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "A weakness has been identified in itsourcecode Ticket Reservation System 1.0. The impacted element is an unknown function of the file checkout_ticket.php. Executing a manipulation of the argument prefSeat_id can lead to sql injection.",
+      "published": "2026-12-26T06:21:37Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
+        },
+        {
+          "id": "1464f6386dfb6a72f0f5c772a3744f00",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.205:80"
+        }
+      ]
+    },
+    {
+      "id": "3250a13389d2c3fb4b65d34e1687db10",
+      "title": "[Threat IOC] Unknown malware ip:port: 217.217.251.251:8787",
+      "link": "https://threatfox.abuse.ch/ioc/2121573/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_2.png",
+      "published": "2026-12-26T06:21:34Z",
+      "published_fmt": "26 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: ip:port. Threat Category: botnet_cc. Reporter: abuse_ch.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "af8f4a17d25b9c99662e46d909639d6f",
+          "title": "[Threat IOC] Unknown malware ip:port: 195.72.187.30:8787"
+        },
+        {
+          "id": "1464f6386dfb6a72f0f5c772a3744f00",
+          "title": "[Threat IOC] Unknown malware ip:port: 207.226.137.205:80"
+        }
+      ]
+    },
+    {
+      "id": "0c2f6d84293064c542f87a77cbee1814",
+      "title": "[Tool Release] Hayabusa v4.6.0 published on GitHub",
+      "link": "https://github.com/Yamato-Security/hayabusa/releases/latest",
+      "source": "GitHub API",
+      "source_icon": "⌨",
+      "image": "images/github_5.png",
+      "published": "2026-12-25T00:00:00Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "New GitHub release of Hayabusa (v4.6.0). Highlights: Released 2026/12/25., > [!WARNING], > Antivirus and EDR products may flag Hayabusa files when you download or extract them. For live response on Windows, use the `live-response` package for your machine’s architecture to reduce the chance of a false positive..",
+      "deep_lore": "",
+      "category_tag": "GitHub Releases",
+      "tags": [
+        "#github",
+        "#release",
+        "#hayabusa"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "bfae15680a52a08f488e79da432aad40",
+          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
+        }
+      ]
+    },
+    {
+      "id": "d7dfd90434237f4b07e65d0846a9e71d",
+      "title": "[LOW CVE] CVE-2025-15704 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15704",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "images/cve_3.png",
+      "published": "2026-12-20T18:54:16Z",
+      "published_fmt": "20 Dec 2026",
+      "plain_summary": "The Countdown Timer & CountUp, Sales Countdown for WooCommerce WordPress plugin before 3.1.0 does not sanitise and escape some of its widget settings, which could allow high privilege users such as administrators to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability is disallowed, for example in a multisite setup.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -946,28 +664,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "23613cceabcb41b60cb59e6ecdbc781e",
-          "title": "[LOW CVE] CVE-2026-155214 in Various Systems"
+          "id": "13690fe5db29bf44efafa46e4bca8324",
+          "title": "[MEDIUM CVE] CVE-2026-155940 in Various Systems"
         },
         {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
+          "id": "ef95f4b37a82521ac73e393546fe5d35",
+          "title": "[HIGH CVE] CVE-2026-155714 in Various Systems"
         }
       ]
     },
     {
-      "id": "a92ad307e093e0fbe421113f4fa64a58",
-      "title": "[MEDIUM CVE] CVE-2026-155213 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155213",
+      "id": "13690fe5db29bf44efafa46e4bca8324",
+      "title": "[MEDIUM CVE] CVE-2026-155940 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155940",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
-      "published": "2026-12-18T07:17:47Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "A vulnerability was detected in DarkMatter-999 college-management-system up to ad939821801b51a27cbcf7cf105c1346b62bbd2e. This affects an unknown function of the component Server Configuration.",
+      "image": "images/cve_2.png",
+      "published": "2026-12-19T06:41:38Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "### Summary Starlette's router accepted request paths with a trailing newline (`%0A`), allowing a request such as `/admin%0A` to match the `/admin` route.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -977,28 +695,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
+          "id": "7991d9cee1aafcce7d801d9290667370",
+          "title": "[MEDIUM CVE] CVE-2026-155713 in Various Systems"
         },
         {
-          "id": "6236e08e0cd90350bceb28e521987fb4",
-          "title": "[HIGH CVE] CVE-2026-95803 in Various Systems"
+          "id": "eca9eb56a1c0acdb69ef77d289b120b7",
+          "title": "[MEDIUM CVE] CVE-2026-150281 in Various Systems"
         }
       ]
     },
     {
-      "id": "e93aa189897343ef3bc710e7af42278a",
-      "title": "[HIGH CVE] CVE-2026-105075 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105075",
+      "id": "ef95f4b37a82521ac73e393546fe5d35",
+      "title": "[HIGH CVE] CVE-2026-155714 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155714",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
-      "published": "2026-12-18T07:17:45Z",
-      "published_fmt": "18 Dec 2026",
-      "plain_summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Webnus Inc.",
+      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
+      "published": "2026-12-19T06:41:31Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) SSH configuration access controls may allow to potentially execute code with elevated permissions.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1008,90 +726,183 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "8e5034f61036bc2d50ce36b6a387ff70",
-          "title": "[HIGH CVE] CVE-2026-112841 in Various Systems"
+          "id": "a30dd63632d955db1121c8c11618be94",
+          "title": "[HIGH CVE] CVE-2026-155715 in Various Systems"
         },
         {
-          "id": "6236e08e0cd90350bceb28e521987fb4",
-          "title": "[HIGH CVE] CVE-2026-95803 in Various Systems"
+          "id": "25730198d0538f6b6aed3e6a1e33e597",
+          "title": "[HIGH CVE] CVE-2026-155716 in Various Systems"
         }
       ]
     },
     {
-      "id": "33e0acacce3bfab2fea9c7705db6fd73",
-      "title": "Research Paper: Evidence-Driven AI Decision-Making Under Uncertainty",
-      "link": "https://arxiv.org/abs/2612.40569v1",
-      "source": "arXiv",
-      "source_icon": "🏆",
-      "image": "images/research_3.png",
-      "published": "2026-12-24T08:26:53Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "AI systems that act on delayed, incomplete observations must trade timely decisions against the cost of unsupported actions.",
+      "id": "a30dd63632d955db1121c8c11618be94",
+      "title": "[HIGH CVE] CVE-2026-155715 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155715",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
+      "published": "2026-12-19T06:41:31Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) in webserver privilege management may allow to potentially execute code with elevated permissions.",
       "deep_lore": "",
-      "category_tag": "Research Papers",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#research",
-        "#arxiv",
-        "#ai",
-        "#digital-forensics"
+        "#cve",
+        "#nvd",
+        "#high-severity"
       ],
-      "read_time": "1 min read",
-      "forensic_score": 20,
-      "collected_date": "25 Dec 2026",
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "166f5e4cbc121ede56b71fb67af719ab",
-          "title": "Research Paper: TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report"
+          "id": "ef95f4b37a82521ac73e393546fe5d35",
+          "title": "[HIGH CVE] CVE-2026-155714 in Various Systems"
         },
         {
-          "id": "3c701ee64b3464652c038fb2756ceef3",
-          "title": "Research Paper: With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay"
+          "id": "25730198d0538f6b6aed3e6a1e33e597",
+          "title": "[HIGH CVE] CVE-2026-155716 in Various Systems"
         }
       ]
     },
     {
-      "id": "296d48051b7da628c530c4a451b64f1a",
-      "title": "Hayabusa v4.6.0: Merge pull request #2015 from Yamato-Security/release/4.6.0-christmas",
-      "link": "https://github.com/Yamato-Security/hayabusa/releases/tag/v4.6.0",
-      "source": "Hayabusa Releases",
-      "source_icon": "📦",
-      "image": "https://avatars.githubusercontent.com/u/71482215?s=60&v=4",
-      "published": "2026-12-25T06:27:16Z",
-      "published_fmt": "25 Dec 2026",
-      "plain_summary": "Prepare Hayabusa 4.6.0 Christmas Release",
+      "id": "25730198d0538f6b6aed3e6a1e33e597",
+      "title": "[HIGH CVE] CVE-2026-155716 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "images/cve_5.png",
+      "published": "2026-12-19T06:41:31Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of service through a specially crafted firmware package.",
       "deep_lore": "",
-      "category_tag": "GitHub Releases",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#github",
-        "#release"
+        "#cve",
+        "#nvd",
+        "#high-severity"
       ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "6a6dfd8fe971d0e69dad0d0b9581e799",
-          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
+          "id": "ef95f4b37a82521ac73e393546fe5d35",
+          "title": "[HIGH CVE] CVE-2026-155714 in Various Systems"
         },
         {
-          "id": "3dde20b2329f32660b2b52d4c6556294",
-          "title": "Chainsaw v2.18.3"
+          "id": "a30dd63632d955db1121c8c11618be94",
+          "title": "[HIGH CVE] CVE-2026-155715 in Various Systems"
         }
       ]
     },
     {
-      "id": "6a6dfd8fe971d0e69dad0d0b9581e799",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "id": "7991d9cee1aafcce7d801d9290667370",
+      "title": "[MEDIUM CVE] CVE-2026-155713 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155713",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
+      "published": "2026-12-19T06:41:30Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) may allow an unauthorized access to protected firmware contents.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "13690fe5db29bf44efafa46e4bca8324",
+          "title": "[MEDIUM CVE] CVE-2026-155940 in Various Systems"
+        },
+        {
+          "id": "eca9eb56a1c0acdb69ef77d289b120b7",
+          "title": "[MEDIUM CVE] CVE-2026-150281 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "e9f23e55d8a539371ba4bffbb082383b",
+      "title": "[CRITICAL CVE] CVE-2026-152009 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
+      "published": "2026-12-19T06:38:47Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "Budibase is an open-source low-code platform.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#critical-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "d7dfd90434237f4b07e65d0846a9e71d",
+          "title": "[LOW CVE] CVE-2025-15704 in Various Systems"
+        },
+        {
+          "id": "13690fe5db29bf44efafa46e4bca8324",
+          "title": "[MEDIUM CVE] CVE-2026-155940 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "eca9eb56a1c0acdb69ef77d289b120b7",
+      "title": "[MEDIUM CVE] CVE-2026-150281 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150281",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+      "published": "2026-12-19T06:36:42Z",
+      "published_fmt": "19 Dec 2026",
+      "plain_summary": "a-template.js is a JavaScript template engine.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "26 Dec 2026",
+      "related": [
+        {
+          "id": "13690fe5db29bf44efafa46e4bca8324",
+          "title": "[MEDIUM CVE] CVE-2026-155940 in Various Systems"
+        },
+        {
+          "id": "7991d9cee1aafcce7d801d9290667370",
+          "title": "[MEDIUM CVE] CVE-2026-155713 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "bfae15680a52a08f488e79da432aad40",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
-      "published": "2026-12-25T05:46:28Z",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+      "published": "2026-12-25T15:53:47Z",
       "published_fmt": "25 Dec 2026",
-      "plain_summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.",
+      "plain_summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code.",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
@@ -1100,88 +911,28 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "296d48051b7da628c530c4a451b64f1a",
-          "title": "Hayabusa v4.6.0: Merge pull request #2015 from Yamato-Security/release/4.6.0-christmas"
+          "id": "0c2f6d84293064c542f87a77cbee1814",
+          "title": "[Tool Release] Hayabusa v4.6.0 published on GitHub"
         },
         {
-          "id": "3dde20b2329f32660b2b52d4c6556294",
-          "title": "Chainsaw v2.18.3"
+          "id": "ac79277a2c63e2f83af1adce4b3bfd0e",
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
         }
       ]
     },
     {
-      "id": "3dde20b2329f32660b2b52d4c6556294",
-      "title": "Chainsaw v2.18.3",
-      "link": "https://github.com/WithSecureOpenSource/chainsaw/releases/tag/v2.18.3",
-      "source": "Chainsaw Releases",
-      "source_icon": "📦",
-      "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-      "published": "2026-12-24T11:38:06Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "This release contains the following changes of note: More Sigma parsing edge cases, this time in exact matching ( #255 , #256 )",
-      "deep_lore": "",
-      "category_tag": "GitHub Releases",
-      "tags": [
-        "#github",
-        "#release"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "296d48051b7da628c530c4a451b64f1a",
-          "title": "Hayabusa v4.6.0: Merge pull request #2015 from Yamato-Security/release/4.6.0-christmas"
-        },
-        {
-          "id": "6a6dfd8fe971d0e69dad0d0b9581e799",
-          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
-        }
-      ]
-    },
-    {
-      "id": "3bf68644731f633c333389c22522ece1",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "source_icon": "🚨",
-      "image": "images/cve_3.png",
-      "published": "2026-12-24T09:49:51Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "9175e6d99cc1b601c777e1b740ff9f02",
-          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
-        },
-        {
-          "id": "2da847b7c684eac8bd2bebb18b6f24ec",
-          "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM"
-        }
-      ]
-    },
-    {
-      "id": "9175e6d99cc1b601c777e1b740ff9f02",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "id": "ac79277a2c63e2f83af1adce4b3bfd0e",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
-      "published": "2026-12-24T09:24:16Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+      "published": "2026-12-25T06:53:34Z",
+      "published_fmt": "25 Dec 2026",
+      "plain_summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -1190,47 +941,38 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
+      "collected_date": "26 Dec 2026",
       "related": [
         {
-          "id": "3bf68644731f633c333389c22522ece1",
-          "title": "MongoDB warns of critical flaw enabling admin password resets"
+          "id": "d7dfd90434237f4b07e65d0846a9e71d",
+          "title": "[LOW CVE] CVE-2025-15704 in Various Systems"
         },
         {
-          "id": "2da847b7c684eac8bd2bebb18b6f24ec",
-          "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM"
+          "id": "13690fe5db29bf44efafa46e4bca8324",
+          "title": "[MEDIUM CVE] CVE-2026-155940 in Various Systems"
         }
       ]
     },
     {
-      "id": "2da847b7c684eac8bd2bebb18b6f24ec",
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "source": "Securelist",
-      "source_icon": "🦠",
-      "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/21183015/os-vulnerability-management_1_securelist-featured_1200x600_x2.jpg",
-      "published": "2026-12-24T08:00:08Z",
+      "id": "4930bc246caed590b80c36df263a5932",
+      "title": "Before the Ransomware Hit, Which Files Left the Network?",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-6-worked-examples/",
+      "source": "AboutDFIR",
+      "source_icon": "📋",
+      "image": "images/malware_3.png",
+      "published": "2026-12-24T16:35:00Z",
       "published_fmt": "24 Dec 2026",
-      "plain_summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "plain_summary": "An extortion demand names a payroll share. Follow a VPN session across two hosts and compare a recovered archive with the copy held by an external provider.",
       "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
+      "category_tag": "Malware Intelligence",
       "tags": [
-        "#cve",
-        "#vulnerability"
+        "#malware",
+        "#malware-bazaar"
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "25 Dec 2026",
-      "related": [
-        {
-          "id": "3bf68644731f633c333389c22522ece1",
-          "title": "MongoDB warns of critical flaw enabling admin password resets"
-        },
-        {
-          "id": "9175e6d99cc1b601c777e1b740ff9f02",
-          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
-        }
-      ]
+      "collected_date": "26 Dec 2026",
+      "related": []
     }
   ]
 }
