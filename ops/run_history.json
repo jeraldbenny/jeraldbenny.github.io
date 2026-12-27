@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-09-15T05:08:25.095010+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 74,
-    "sources_failed": 0,
-    "new_articles_count": 57,
-    "total_articles": 12340,
-    "runtime": "3 min 6 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": []
-  },
-  {
     "timestamp": "2026-09-16T05:02:20.447238+00:00",
     "sources_checked": 62,
     "sources_healthy": 74,
@@ -2528,6 +2510,41 @@
       "MalwareBazaar": "✔"
     },
     "errors": [
+      {
+        "name": "CrowdStrike Blog",
+        "error": "<unknown>:2:0: not well-formed (invalid token)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-27T06:11:44.402591+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 70,
+    "sources_failed": 4,
+    "new_articles_count": 28,
+    "total_articles": 16838,
+    "runtime": "36 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": [
+      {
+        "name": "AboutDFIR",
+        "error": "<unknown>:94:2: mismatched tag"
+      },
+      {
+        "name": "Didier Stevens",
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Didier+Stevens%22+malware&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "MSAB Blog",
+        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:msab.com&hl=en-US&gl=US&ceid=US:en"
+      },
       {
         "name": "CrowdStrike Blog",
         "error": "<unknown>:2:0: not well-formed (invalid token)"
