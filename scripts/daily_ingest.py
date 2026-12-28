@@ -28,7 +28,7 @@ def build_today_briefing(articles, current_date_str, now_sync_str=""):
         summary = a.get("plain_summary") or a.get("deep_lore") or ""
         raw_date = a.get("published_fmt") or current_date_str
         date_short = raw_date.replace("2026", "26").replace("2025", "25").replace("2024", "24")
-        link = a.get("link") or a.get("url") or "https://jeraldbenny.github.io/digifeed/"
+        link = a.get("link") or a.get("url") or "https://jeraldbenny.qd.je/digifeed/"
         
         if not title:
             continue

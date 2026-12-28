@@ -1,9 +1,7 @@
 name: Daily DigiFeed RAG Ingestion
 
 on:
-  schedule:
-    - cron: '0 1 * * *' # Runs daily at 01:00 UTC (after daily fetch-news sync)
-  workflow_dispatch: # Allows manual trigger from GitHub UI
+  workflow_dispatch: # Manual trigger from GitHub UI (daily cron already runs in fetch-news.yml)
 
 permissions:
   contents: read
@@ -14,7 +12,7 @@ jobs:
     
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4
 
     - name: Set up Python 3.11
       uses: actions/setup-python@v5

@@ -174,15 +174,15 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;b
 
 /* ── NAV ── */
 nav{position:fixed;top:0;left:0;right:0;z-index:500;background:#080b18;border-bottom:3px solid #7a3b12;height:54px;backdrop-filter:blur(8px);}
-.nav-container{max-width:1140px;width:100%;margin:0 auto;padding:0 44px;display:flex;align-items:center;height:100%;gap:14px;}
+.nav-container{max-width:1240px;width:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;height:100%;gap:12px;}
 .nav-logo{font-family:'Press Start 2P',monospace;font-size:8.5px;color:#f5d888;padding:5px 11px;white-space:nowrap;background:linear-gradient(180deg,#b05830 0%,#6a2808 100%);border:2px solid #c06030;border-bottom-color:#3a1400;border-radius:3px;box-shadow:2px 3px 0 #2a0e00;}
 .nav-logo span{color:#ffe878;}
-.nav-links{display:flex;gap:12px;margin-left:auto;list-style:none;}
-.nav-links a{font-family:'Press Start 2P',monospace;font-size:5.5px;color:#3a4a6a;text-decoration:none;transition:color 0.15s;padding:2px 0;}
+.nav-links{display:flex;gap:10px;margin-left:auto;list-style:none;align-items:center;}
+.nav-links a{font-family:'Press Start 2P',monospace;font-size:6px;color:#5a6a8a;text-decoration:none;transition:color 0.15s;padding:2px 0;white-space:nowrap;}
 .nav-links a:hover,.nav-links a.active{color:#f0c040;}
 .nav-links a.active::before,.nav-links a:hover::before{content:'▶ ';}
 .nav-socials{display:flex;gap:6px;}
-.nav-s{font-family:'Press Start 2P',monospace;font-size:5.5px;padding:4px 7px;text-decoration:none;color:#3a4a6a;border:1px solid #3a4a6a;transition:all 0.15s;border-radius:2px;}
+.nav-s{font-family:'Press Start 2P',monospace;font-size:6px;padding:4px 7px;text-decoration:none;color:#5a6a8a;border:1px solid #3a4a6a;transition:all 0.15s;border-radius:2px;}
 .nav-s:hover{color:#f0c040;border-color:#f0c040;}
 
 
@@ -237,8 +237,8 @@ section{padding:24px 0;}
 .hero-desc{font-size:20px;color:#b8c8e0;max-width:510px;margin-bottom:28px;line-height:1.75;}
 .blink{display:inline-block;width:10px;height:14px;background:#f0c040;animation:blink 1s step-end infinite;vertical-align:middle;margin-left:2px;}
 @keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
-/* Buttons row — all 5 in one line on desktop */
-.hero-btns{display:flex;gap:8px;flex-wrap:nowrap;align-items:center;}
+/* Buttons row — wrap cleanly across desktop and smaller viewports */
+.hero-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
 
 
 /* ── AVATAR CARD ── */
@@ -376,7 +376,7 @@ section{padding:24px 0;}
   user-select: none;
   touch-action: pan-y;
   background: #080b18;
-  z-index: 10000;
+  z-index: 1;
 }
 .sc-viewport {
   width: 100%;
@@ -406,7 +406,7 @@ section{padding:24px 0;}
   box-shadow: 0 6px 20px rgba(0,0,0,0.4);
   cursor: pointer;
   position: relative;
-  z-index: 10001;
+  z-index: 2;
   opacity: 0.42;
   filter: brightness(0.7);
 }
@@ -439,7 +439,7 @@ section{padding:24px 0;}
   overflow: hidden;
   background: #080b18;
   cursor: zoom-in;
-  z-index: 10001;
+  z-index: 2;
 }
 .sc-card-img {
   width: 100%;
@@ -552,7 +552,7 @@ section{padding:24px 0;}
 .sc-lightbox {
   position: fixed;
   inset: 0;
-  z-index: 10001;
+  z-index: 10002;
   background: rgba(4, 6, 12, 0.94);
   backdrop-filter: blur(5px);
   display: none;
@@ -621,7 +621,7 @@ section{padding:24px 0;}
 .cl-val{font-size:12px;color:#b8c8e0;}
 
 /* ── FOOTER ── */
-footer{border-top:3px solid #7a3b12;padding:24px 44px;text-align:center;font-family:'Press Start 2P',monospace;font-size:6px;color:#3a4a6a;}
+footer{border-top:3px solid #7a3b12;padding:24px 72px 68px;text-align:center;font-family:'Press Start 2P',monospace;font-size:6px;color:#3a4a6a;line-height:1.8;}
 footer em{color:#f0c040;font-style:normal;}
 
 /* ── BACK TO TOP ── */
@@ -1390,7 +1390,7 @@ function initShowcaseCarousel() {
       html += `
         <div class="sc-card-item" data-vidx="${vIdx}" data-realidx="${idx}" onclick="scSelectCard(${vIdx})">
           <div class="sc-card-img-wrap" onclick="scCardImgClick(event, '${slide.image}')" title="Click to view full image">
-            <img src="${slide.image}" alt="${slide.title}" class="sc-card-img" style="${slide.imgPos ? `object-position: ${slide.imgPos} !important;` : ''}" loading="lazy">
+            <img src="${slide.image}" alt="${slide.title}" class="sc-card-img" style="${slide.imgPos ? `object-position: ${slide.imgPos} !important;` : ''}">
           </div>
           <div class="sc-card-body">
             <div class="sc-card-meta">${slide.sub}</div>

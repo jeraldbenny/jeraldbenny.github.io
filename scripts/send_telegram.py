@@ -32,7 +32,7 @@ def send_telegram_message(token, chat_id, text_html):
 def build_daily_briefing(base_dir):
     data_path = os.path.join(base_dir, "digifeed", "data.json")
     status_path = os.path.join(base_dir, "digifeed", "digibot_status.json")
-    ops_path = os.path.join(base_dir, "ops", "ops_status.json")
+    ops_path = os.path.join(base_dir, "digifeed", "ops_status.json")
 
     # 1. Load DigiBot status
     bot_status = {}

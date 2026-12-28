@@ -92,21 +92,29 @@ def cat_color(tag):
     return CATEGORY_COLORS.get(tag, "#3cc8c0")
 
 
+def defang_ioc_text(text):
+    if not text:
+        return text
+    return re.sub(r'https?://', lambda m: 'hxxps://' if m.group(0).lower().startswith('https') else 'hxxp://', text, flags=re.I)
+
+
 def card_html(article):
     aid    = article.get("id", "")
     img    = article.get("image") or FALLBACK_IMG
     raw_title = article.get("title", "Untitled")
     # Strip bracketed prefixes like [Threat IOC], [Malware Intel], [CRITICAL CVE], [HIGH CVE], [KEV Active Exploit]
-    import re as _re
-    clean_title = _re.sub(r'^\[[^\]]+\]\s*', '', raw_title)
+    clean_title = re.sub(r'^\[[^\]]+\]\s*', '', raw_title)
+    cat    = article.get("category_tag", "News")
+    if cat == "IOC Feed":
+        clean_title = defang_ioc_text(clean_title)
     title  = clean_title.replace("<", "&lt;").replace(">", "&gt;")
     source = article.get("source", "")
     icon   = article.get("source_icon", "📰")
     date   = article.get("published_fmt", "")
     link   = article.get("link", "#")
-    summ   = article.get("plain_summary", "").replace("<", "&lt;").replace(">", "&gt;")
+    summ_raw = defang_ioc_text(article.get("plain_summary", "")) if cat == "IOC Feed" else article.get("plain_summary", "")
+    summ   = summ_raw.replace("<", "&lt;").replace(">", "&gt;")
     lore   = article.get("deep_lore", "").replace("<", "&lt;").replace(">", "&gt;")
-    cat    = article.get("category_tag", "News")
     read   = article.get("read_time", "2 min read")
     tags   = article.get("tags", [])
     related = article.get("related", [])
@@ -966,9 +974,12 @@ def generate():
             
             for a in articles_list:
                 link = a.get("link", "#")
-                title = a.get("title", "Untitled").replace('"', '&quot;')
-                tags = " ".join(a.get("tags", [])).lower()
                 cat = a.get("category_tag", "").lower()
+                raw_t = a.get("title", "Untitled")
+                if cat == "ioc feed":
+                    raw_t = defang_ioc_text(raw_t)
+                title = raw_t.replace('"', '&quot;')
+                tags = " ".join(a.get("tags", [])).lower()
                 
                 archive_explorer_html += f"""
                                 <li class="archive-article-item" data-search="{title.lower()} {tags} {cat}" style="margin-bottom: 8px; position: relative;">
@@ -1501,7 +1512,7 @@ nav{{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(8,11,24,0.9
   letter-spacing:4px;margin-bottom:8px;}}
 .hub-title{{font-family:'Press Start 2P',monospace;font-size:clamp(14px,3vw,24px);
   color:var(--gold);line-height:1.3;margin-bottom:8px;text-shadow:3px 3px 0 rgba(160,120,32,0.3);}}
-.hub-sub{{font-family:'VT323',monospace;font-size:clamp(8px, 1.7vw, 19px);color:var(--text);margin-bottom:16px;line-height:1.1;white-space:nowrap;}}
+.hub-sub{{font-family:'VT323',monospace;font-size:clamp(15px, 2.2vw, 20px);color:var(--text);max-width:720px;margin:0 auto 16px;line-height:1.35;}}
 .sync-badge{{display:inline-flex;align-items:center;gap:8px;background:#111626;
   border:1px solid #a07820;color:#a07820;font-family:'Inter',sans-serif;font-weight:600;
   font-size:10px;padding:5px 12px;border-radius:2px;margin-bottom:16px;}}
@@ -5810,6 +5821,24 @@ async function opsViewLog(filename, btn) {{
         with open("ops/index.html", "w", encoding="utf-8") as f:
             f.write(ops_html)
         print("[Done] Generated ops/index.html operational dashboard panel successfully.")
+
+    if os.path.exists("sitemap.xml"):
+        try:
+            from datetime import datetime as _dt, timezone as _tz
+            today_iso = _dt.now(_tz.utc).strftime("%Y-%m-%d")
+            with open("sitemap.xml", "r", encoding="utf-8") as smf:
+                sm_txt = smf.read()
+            sm_new = re.sub(
+                r'(<loc>https://jeraldbenny\.qd\.je/digifeed/</loc>\s*<lastmod>)\d{4}-\d{2}-\d{2}(</lastmod>)',
+                rf'\g<1>{today_iso}\g<2>',
+                sm_txt
+            )
+            if sm_new != sm_txt:
+                with open("sitemap.xml", "w", encoding="utf-8") as smf:
+                    smf.write(sm_new)
+                print(f"[Done] Updated sitemap.xml digifeed lastmod to {today_iso}.")
+        except Exception as sme:
+            print(f"[Warn] Could not update sitemap.xml: {sme}")
 
 
 

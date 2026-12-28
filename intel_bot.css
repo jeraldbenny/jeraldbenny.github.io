@@ -76,6 +76,12 @@
     transform: translateY(0);
 }
 
+#jb-intel-bot-toggle.active .jb-tooltip {
+    display: none !important;
+    opacity: 0 !important;
+    pointer-events: none;
+}
+
 #jb-intel-bot-toggle.active {
     transform: scale(0.9);
 }

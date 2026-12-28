@@ -43,9 +43,9 @@ async function sendTelegram(botToken, chatId, text) {
 
 // Helper: clean and shorten URLs before giving to LLM to prevent base64 token loops
 function cleanArticleUrl(url) {
-  if (!url || typeof url !== "string") return "https://jeraldbenny.github.io/digifeed/";
+  if (!url || typeof url !== "string") return "https://jeraldbenny.qd.je/digifeed/";
   if (url.includes("news.google.com/rss/articles/")) {
-    return "https://jeraldbenny.github.io/digifeed/";
+    return "https://jeraldbenny.qd.je/digifeed/";
   }
   return url;
 }
@@ -56,12 +56,12 @@ function sanitizeBotReply(text) {
   // 1. Cut off severe repetition loops (e.g. 5+ repeats of identical token/word sequence)
   text = text.replace(/(.{4,35}?)\1{5,}/gs, "$1");
   // 2. Fix broken markdown links where [Title] and (URL) are separated by spaces or newlines
-  text = text.replace(/\[([^\]\r\n]+)\][\s\r\n]*\(((?:https?:\/\/|mailto:)[^\s)]+)\)/g, "[$1]($2)");
-  // 3. Fix nested brackets [[Tag] Title](URL) -> [Tag: Title](URL)
-  text = text.replace(/\[\[([^\]]+)\]\s*([^\]]+)\][\s\r\n]*\(((?:https?:\/\/|mailto:)[^\s)]+)\)/g, "[$1: $2]($3)");
-  text = text.replace(/\[([^\]\n]+)\]\s*([^\]\n]+)\][\s\r\n]*\(((?:https?:\/\/|mailto:)[^\s)]+)\)/g, "[$1: $2]($3)");
+  text = text.replace(/\[([^\]\r\n]+)\][\s\r\n]*\(((?:https?:\/\/|mailto:)[^\s)"']+)\)/g, "[$1]($2)");
+  // 3. Fix nested brackets [[Tag] Title](URL) -> [Tag: Title](URL) without crossing adjacent links
+  text = text.replace(/\[\[([^\]\[\n(]+)\]\s*([^\]\[\n(]+)\][\s\r\n]*\(((?:https?:\/\/|mailto:)[^\s)"']+)\)/g, "[$1: $2]($3)");
+  text = text.replace(/\[([^\]\[\n(]+)\]\s+([^\]\[\n(]+)\][\s\r\n]*\(((?:https?:\/\/|mailto:)[^\s)"']+)\)/g, "[$1: $2]($3)");
   // 4. Sanitize any remaining Google News base64 tracking redirect URLs into clean DigiFeed URLs
-  text = text.replace(/https:\/\/news\.google\.com\/rss\/articles\/[A-Za-z0-9_\-\+]+(?:\?[^\s\)]+)?/g, "https://jeraldbenny.github.io/digifeed/");
+  text = text.replace(/https:\/\/news\.google\.com\/rss\/articles\/[A-Za-z0-9_\-\+]+(?:\?[^\s\)"']+)?/g, "https://jeraldbenny.qd.je/digifeed/");
   return text.trim();
 }
 
@@ -282,7 +282,7 @@ ${content}`);
 
   let liveStatusInfo = "";
   if (isUpdateQuery || isTodayNewsQuery) {
-    const sData = await fetchCachedJson("https://jeraldbenny.github.io/digifeed/digibot_status.json", ctx, 300);
+    const sData = await fetchCachedJson("https://jeraldbenny.qd.je/digifeed/digibot_status.json", ctx, 300);
     if (sData) {
       const syncTimestamp = sData.last_sync_utc || sData.last_sync || todayUTCStr;
       liveStatusInfo = `\n[VERIFIED LIVE SYSTEM STATUS]
@@ -297,7 +297,7 @@ ${content}`);
   }
 
   // Always fetch feedData from edge cache (0ms overhead)
-  const feedData = await fetchCachedJson("https://jeraldbenny.github.io/digifeed/data.json", ctx, 300);
+  const feedData = await fetchCachedJson("https://jeraldbenny.qd.je/digifeed/data.json", ctx, 300);
   let candidateArticles = [];
   if (feedData) {
     candidateArticles = feedData.articles || [];
@@ -368,9 +368,9 @@ ${liveArticlesList.join("\n\n")}`);
   const systemPrompt = `You are DIGIBOT, the digital forensics & cybersecurity AI assistant for DigiFeed intelligence archive.
 
 ECOSYSTEM & PLATFORM KNOWLEDGE:
-- DigiFeed (https://jeraldbenny.github.io/digifeed/): Jerald Benny's automated threat intelligence hub, tracking daily DFIR articles, research papers, tool releases, malware intelligence, IOC feeds, and CVEs.
-- DigiLab (https://jeraldbenny.github.io/digilab/): Jerald Benny's browser-based digital forensics workstation featuring multi-hash verification (MD5, SHA-1, SHA-256, SHA-512), EXIF metadata & GPS extraction, email header analyzer, and network OSINT.
-- DigiPlay (https://jeraldbenny.github.io/digiplay/): Jerald Benny's interactive 3D digital forensics playground and gamified CTF arena. Features 3D crime scene evidence examination (Three.js WebGL simulation), cyber forensic quiz battles, and investigative puzzle solving. (Note: DigiBot does not appear inside DigiPlay to keep the 3D gaming screen unobstructed, but DigiBot is fully aware of DigiPlay and can answer user questions about it).
+- DigiFeed (https://jeraldbenny.qd.je/digifeed/): Jerald Benny's automated threat intelligence hub, tracking daily DFIR articles, research papers, tool releases, malware intelligence, IOC feeds, and CVEs.
+- DigiLab (https://jeraldbenny.qd.je/digilab/): Jerald Benny's browser-based digital forensics workstation featuring multi-hash verification (MD5, SHA-1, SHA-256, SHA-512), EXIF metadata & GPS extraction, email header analyzer, and network OSINT.
+- DigiPlay (https://jeraldbenny.qd.je/digiplay/): Jerald Benny's interactive 3D digital forensics playground and gamified CTF arena. Features 3D crime scene evidence examination (Three.js WebGL simulation), cyber forensic quiz battles, and investigative puzzle solving. (Note: DigiBot does not appear inside DigiPlay to keep the 3D gaming screen unobstructed, but DigiBot is fully aware of DigiPlay and can answer user questions about it).
 
 CONVERSATION MEMORY & MULTI-TURN RULES:
 - When the user asks a follow-up question or references prior conversation turns (e.g., asking "what was the exact number mentioned?", "who wrote that?", "explain that flaw", "why?", or referencing entities, names, or counts discussed previously), ALWAYS consult the prior conversation turns in the chat history.
@@ -553,18 +553,18 @@ function generateSmartFallback(cleanMsg, history, contextArticles, todayUTCStr, 
 
   // 2. Questions about Jerald Benny
   if (lowerMsg.includes("jerald") || lowerMsg.includes("who are you") || lowerMsg.includes("creator") || lowerMsg.includes("author") || lowerMsg.includes("who made")) {
-    return `👤 **JERALD BENNY** — *Digital Forensics & Cyber Analyst*\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n• **Specialization**: Digital Forensics, DFIR, Volatile Memory & Disk Acquisition, Explainable AI for Deepfake Detection.\n• **Academics**: M.Sc. Forensic Science (GPA: 8.41/10) · B.Sc. Forensic Science (GPA: 7.86/10).\n• **Certifications**: Certified in Cybersecurity (CC by ISC2), CEFR C1 Advanced English.\n• **Recent Publication**: *File Integrity Verifier (FIV): A Cryptographic Hash-Based Approach* in Academic Journal IASR (Oct 2026).\n• **Ecosystem Platforms**:\n  • [DigiFeed](https://jeraldbenny.github.io/digifeed/): Automated threat intelligence & research aggregator.\n  • [DigiLab](https://jeraldbenny.github.io/digilab/): Browser workstation for cryptographic hashing, EXIF forensics, and email headers.\n  • [DigiPlay](https://jeraldbenny.github.io/digiplay/): 3D gamified cyber forensics investigation arena.`;
+    return `👤 **JERALD BENNY** — *Digital Forensics & Cyber Analyst*\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n• **Specialization**: Digital Forensics, DFIR, Volatile Memory & Disk Acquisition, Explainable AI for Deepfake Detection.\n• **Academics**: M.Sc. Forensic Science (GPA: 8.41/10) · B.Sc. Forensic Science (GPA: 7.86/10).\n• **Certifications**: Certified in Cybersecurity (CC by ISC2), CEFR C1 Advanced English.\n• **Recent Publication**: *File Integrity Verifier (FIV): A Cryptographic Hash-Based Approach* in Academic Journal IASR (Oct 2026).\n• **Ecosystem Platforms**:\n  • [DigiFeed](https://jeraldbenny.qd.je/digifeed/): Automated threat intelligence & research aggregator.\n  • [DigiLab](https://jeraldbenny.qd.je/digilab/): Browser workstation for cryptographic hashing, EXIF forensics, and email headers.\n  • [DigiPlay](https://jeraldbenny.qd.je/digiplay/): 3D gamified cyber forensics investigation arena.`;
   }
 
   // 3. Questions about DigiLab / DigiPlay / DigiFeed
   if (lowerMsg.includes("digilab")) {
-    return `🔬 **DIGILAB FORENSIC WORKSTATION**\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n[DigiLab](https://jeraldbenny.github.io/digilab/) is a browser-based forensic investigation suite built by Jerald Benny featuring:\n• Multi-hash cryptographic verification (MD5, SHA-1, SHA-256, SHA-512)\n• EXIF metadata extraction & GPS coordinate mapping\n• Email header analyzer for SPF, DKIM, and spoofing detection\n• Network OSINT and threat indicator triaging.`;
+    return `🔬 **DIGILAB FORENSIC WORKSTATION**\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n[DigiLab](https://jeraldbenny.qd.je/digilab/) is a browser-based forensic investigation suite built by Jerald Benny featuring:\n• Multi-hash cryptographic verification (MD5, SHA-1, SHA-256, SHA-512)\n• EXIF metadata extraction & GPS coordinate mapping\n• Email header analyzer for SPF, DKIM, and spoofing detection\n• Network OSINT and threat indicator triaging.`;
   }
   if (lowerMsg.includes("digiplay")) {
-    return `🎮 **DIGIPLAY 3D FORENSICS ARENA**\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n[DigiPlay](https://jeraldbenny.github.io/digiplay/) is an interactive WebGL 3D forensic investigation arena featuring interactive 3D crime scene examination, cyber forensic quiz battles, and investigative CTF challenges.`;
+    return `🎮 **DIGIPLAY 3D FORENSICS ARENA**\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n[DigiPlay](https://jeraldbenny.qd.je/digiplay/) is an interactive WebGL 3D forensic investigation arena featuring interactive 3D crime scene examination, cyber forensic quiz battles, and investigative CTF challenges.`;
   }
   if (lowerMsg.includes("digifeed")) {
-    return `📡 **DIGIFEED INTELLIGENCE ARCHIVE**\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n[DigiFeed](https://jeraldbenny.github.io/digifeed/) is an automated intelligence hub tracking daily DFIR articles, research papers, tool releases, malware intelligence, IOC feeds, and CVEs across verified global cybersecurity sources.`;
+    return `📡 **DIGIFEED INTELLIGENCE ARCHIVE**\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n[DigiFeed](https://jeraldbenny.qd.je/digifeed/) is an automated intelligence hub tracking daily DFIR articles, research papers, tool releases, malware intelligence, IOC feeds, and CVEs across verified global cybersecurity sources.`;
   }
 
   // 4. Intelligence and News queries
