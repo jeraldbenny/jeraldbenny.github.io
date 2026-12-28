@@ -442,7 +442,6 @@ ${contextText || "No matching articles found in index."}
   // 6. Multi-Tier Language Model & Resilient Fallback Execution
   // Tier 1: Cloudflare Workers AI (Fast, Free Native Inference, 0 Hugging Face Credits)
   const CF_AI_MODELS = [
-    "@cf/meta/llama-3.2-3b-instruct",
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/meta/llama-3.2-1b-instruct"
   ];
@@ -698,6 +697,13 @@ _Or send ANY question directly to query the RAG database!_`;
       }
 
       if (cleanMsg.toLowerCase() === "debug-ai") {
+        const debugKey = request.headers.get("X-Debug-Key");
+        if (!env.DEBUG_SECRET || debugKey !== env.DEBUG_SECRET) {
+          return new Response(JSON.stringify({ error: "Forbidden" }), {
+            status: 403,
+            headers: { "Access-Control-Allow-Origin": "*", "Content-Type": "application/json" }
+          });
+        }
         let embedStatus = "not run", chatStatus = "not run";
         try {
           if (!env.AI) {
@@ -713,7 +719,7 @@ _Or send ANY question directly to query the RAG database!_`;
           if (!env.AI) {
             chatStatus = "env.AI is undefined";
           } else {
-            const cRes = await env.AI.run("@cf/meta/llama-3.2-3b-instruct", { prompt: "Say hello in 5 words" });
+            const cRes = await env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", { prompt: "Say hello in 5 words" });
             chatStatus = cRes ? `ok (response: ${cRes.response})` : "empty response";
           }
         } catch (e) {
