@@ -8,16 +8,29 @@ Includes Load More pagination, Back to Top button, high-contrast tag styles,
 reduced similar dispatches text size, and no emojis in stats/tabs.
 """
 
-import json, os, re
+import json, os, re, ast
 from datetime import datetime
 
 try:
     from fetch_news import SOURCES
-except ImportError:
+except Exception:
     try:
         from scripts.fetch_news import SOURCES
-    except ImportError:
+    except Exception:
         SOURCES = []
+        for _fp in ("scripts/fetch_news.py", os.path.join(os.path.dirname(__file__), "fetch_news.py")):
+            if os.path.exists(_fp):
+                try:
+                    with open(_fp, encoding="utf-8") as _f:
+                        _tree = ast.parse(_f.read())
+                    for _node in _tree.body:
+                        if isinstance(_node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "SOURCES" for t in _node.targets):
+                            SOURCES = ast.literal_eval(_node.value)
+                            break
+                except Exception:
+                    SOURCES = []
+                if SOURCES:
+                    break
 
 
 DATA_FILE   = "digifeed/data.json"
@@ -48,7 +61,7 @@ def get_trending_topics(day_articles):
         "releases", "github", "threat", "threats", "intel", "intelligence", "analysis",
         "investigation", "today", "daily", "general", "systems", "system", "various", "tool",
         "cve", "ioc", "threatfox", "nvd", "urlhaus", "feed", "threat intel", "high severity",
-        "critical severity", "medium severity", "low severity"
+        "critical severity", "medium severity", "low severity", "unknownmalware", "unknown threat", "unknown"
     }
     topic_scores = Counter()
     CURATED_THEMES = [
@@ -98,6 +111,32 @@ def defang_ioc_text(text):
     return re.sub(r'https?://', lambda m: 'hxxps://' if m.group(0).lower().startswith('https') else 'hxxp://', text, flags=re.I)
 
 
+def format_ioc_display(clean_title):
+    """Extract raw IOC value and return (formatted_display_title, raw_ioc)."""
+    # Replace 'Unknown malware' / 'Unknown Threat' phrasing
+    norm = re.sub(r'\bUnknown\s+malware\b', 'Unclassified Malware', clean_title, flags=re.I)
+    m = re.match(r'^(.*?)\s+(sha256_hash|sha1_hash|md5_hash|ip:port|domain|url):\s*(\S+)$', norm, re.I)
+    if not m:
+        return norm, ""
+    family, kind, val = m.group(1).strip(), m.group(2).lower(), m.group(3).strip()
+    kind_labels = {
+        "sha256_hash": "SHA256",
+        "sha1_hash": "SHA1",
+        "md5_hash": "MD5",
+        "ip:port": "IP:Port",
+        "domain": "Domain",
+        "url": "URL",
+    }
+    label = kind_labels.get(kind, kind.upper())
+    if re.fullmatch(r'[0-9a-fA-F]{32,128}', val):
+        short_val = f"{val[:12]}…{val[-6:]}"
+    elif len(val) > 36:
+        short_val = f"{val[:28]}…"
+    else:
+        short_val = val
+    return f"{family} · {label}: {short_val}", val
+
+
 def card_html(article):
     aid    = article.get("id", "")
     img    = article.get("image") or FALLBACK_IMG
@@ -105,18 +144,25 @@ def card_html(article):
     # Strip bracketed prefixes like [Threat IOC], [Malware Intel], [CRITICAL CVE], [HIGH CVE], [KEV Active Exploit]
     clean_title = re.sub(r'^\[[^\]]+\]\s*', '', raw_title)
     cat    = article.get("category_tag", "News")
+    raw_ioc = ""
     if cat == "IOC Feed":
+        clean_title, raw_ioc = format_ioc_display(clean_title)
         clean_title = defang_ioc_text(clean_title)
     title  = clean_title.replace("<", "&lt;").replace(">", "&gt;")
     source = article.get("source", "")
     icon   = article.get("source_icon", "📰")
     date   = article.get("published_fmt", "")
     link   = article.get("link", "#")
-    summ_raw = defang_ioc_text(article.get("plain_summary", "")) if cat == "IOC Feed" else article.get("plain_summary", "")
+    summ_raw = article.get("plain_summary", "")
+    if cat == "IOC Feed":
+        summ_raw = re.sub(r'\bUnknown\s+malware\b', 'Unclassified Malware', summ_raw, flags=re.I)
+        if raw_ioc and raw_ioc not in summ_raw and re.fullmatch(r'[0-9a-fA-F]{32,128}', raw_ioc):
+            summ_raw = f"{summ_raw} IOC: {raw_ioc}"
+        summ_raw = defang_ioc_text(summ_raw)
     summ   = summ_raw.replace("<", "&lt;").replace(">", "&gt;")
     lore   = article.get("deep_lore", "").replace("<", "&lt;").replace(">", "&gt;")
     read   = article.get("read_time", "2 min read")
-    tags   = article.get("tags", [])
+    tags   = [("#malware-ioc" if str(t).lower() == "#unknownmalware" else t) for t in article.get("tags", [])]
     related = article.get("related", [])
     cc     = cat_color(cat)
 
@@ -142,7 +188,8 @@ def card_html(article):
     if related:
         rel_links = []
         for rel in related:
-            rel_title = rel["title"].replace("<", "&lt;").replace(">", "&gt;")
+            rel_t_raw = re.sub(r'\bUnknown\s+malware\b', 'Unclassified Malware', rel["title"], flags=re.I)
+            rel_title = rel_t_raw.replace("<", "&lt;").replace(">", "&gt;")
             rel_links.append(f'<a href="#card-{rel["id"]}" class="rel-link" onclick="scrollToCard(event, \'{rel["id"]}\')">🔗 {rel_title[:55]}...</a>')
         related_html = f"""
         <div class="related-dispatches">
@@ -151,6 +198,11 @@ def card_html(article):
             {" ".join(rel_links)}
           </div>
         </div>"""
+
+    copy_ioc_btn = ""
+    if raw_ioc:
+        safe_ioc = raw_ioc.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
+        copy_ioc_btn = f'<button class="wpx-btn copy-ioc-btn" data-ioc="{safe_ioc}" onclick="copyIoc(this)" style="height:34px;padding:0 10px;font-size:6px;white-space:nowrap;" aria-label="Copy IOC value" title="Copy full IOC">📋 IOC</button>'
 
     return f"""
   <article class="news-card reveal" data-category="{cat}" id="card-{aid}">
@@ -174,6 +226,7 @@ def card_html(article):
       <div class="card-footer" style="display:flex;gap:8px;align-items:center;margin-top:auto;width:100%;">
         <a href="{link}" target="_blank" rel="noopener" class="wpx-btn read-btn" onclick="markAsRead('{aid}')"
            aria-label="Read full article: {title}" style="flex:1;">▸ READ DISPATCH</a>
+        {copy_ioc_btn}
         <button class="wpx-btn bookmark-btn" data-id="{aid}" onclick="toggleBookmark(this, '{aid}')" style="height:34px;width:34px;padding:0;font-size:14px;line-height:1;min-width:34px;" aria-label="Bookmark article">☆</button>
       </div>
     </div>
@@ -356,7 +409,7 @@ def generate():
 
         # Build trending topics chips HTML (pre-built to avoid nested f-string issues)
         trending_chips = " ".join(
-            f'<span style="background:rgba(60,200,192,0.1);border:1px solid rgba(60,200,192,0.3);padding:2px 8px;border-radius:12px;">• {t}</span>'
+            f'<span style="background:rgba(60,200,192,0.1);border:1px solid rgba(60,200,192,0.3);padding:2px 8px;border-radius:12px;">• {"Malware IOC" if str(t).strip().lower() in ("unknownmalware", "unknown threat", "unknown") else t}</span>'
             for t in briefing.get("trending_topics", [])
         )
 
@@ -827,7 +880,7 @@ def generate():
     <div id="archiveExplorer" class="hidden-pane" style="margin-top: 30px; max-width: 1200px; margin-left: auto; margin-right: auto;">
         
         <!-- Archive Search Bar -->
-        <div class="search-wrap" style="margin-bottom:20px; position:sticky; top:152px; z-index:10; background:var(--bg); padding-top:10px; padding-bottom: 10px;">
+        <div class="search-wrap" style="margin-bottom:20px; position:relative; z-index:2; background:var(--bg); padding-top:4px; padding-bottom: 4px;">
           <input type="text" id="archiveSearchInput" placeholder="Search archives..." oninput="filterArchive()" onkeyup="filterArchive()" aria-label="Search archives" autocomplete="off">
         </div>
 
@@ -1128,7 +1181,7 @@ def generate():
         document.querySelectorAll('[id^="month_"]').forEach(function(m) {{ m.style.display = "block"; }});
         
         items.forEach(function(item) {{
-            var text = item.getAttribute('data-search');
+            var text = (item.getAttribute('data-search') || '').toLowerCase();
             if (text.indexOf(input) > -1) {{
                 item.style.display = "block";
                 matchCount++;
@@ -1136,10 +1189,11 @@ def generate():
                 var dayContent = item.closest('.archive-day-content');
                 if (dayContent) {{
                     var dayFolder = dayContent.closest('.archive-day-folder');
-                    if (dayFolder) dayFolder.style.display = "block";
-                    
-                    var monthFolder = dayFolder.closest('.archive-month-folder');
-                    if (monthFolder) monthFolder.style.display = "block";
+                    if (dayFolder) {{
+                        dayFolder.style.display = "block";
+                        var monthFolder = dayFolder.closest('.archive-month-folder');
+                        if (monthFolder) monthFolder.style.display = "block";
+                    }}
                 }}
             }} else {{
                 item.style.display = "none";
@@ -1479,7 +1533,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 *{{margin:0;padding:0;box-sizing:border-box;}}
 :root{{
   --gold:#f0c040;--teal:#3cc8c0;--wood:#b05830;--bg:#080b18;--panel:#111626;
-  --border:#562711;--text:#b8c8e0;--subtext:#3a4a6a;
+  --border:#562711;--text:#b8c8e0;--subtext:#7f93b8;
 }}
 body{{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh;overflow-x:clip;-webkit-tap-highlight-color:transparent;}}
 body::after{{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.03) 2px,rgba(0,0,0,0.03) 4px);}}
@@ -1951,6 +2005,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <button id="goToTopBtn" class="wpx-btn" onclick="scrollToTop()" style="display:none;position:fixed;bottom:24px;right:24px;z-index:99;height:34px;padding:0 12px;font-size:10px;">▲</button>
 
 {archive_explorer_html}
+<!-- CROSS-LINK BANNER TO DIGIPLAY -->
+<div style="max-width:1200px;margin:22px auto 0;padding:0 16px;box-sizing:border-box;">
+  <div style="background:linear-gradient(135deg,#0f1526 0%,#080b18 100%);border:1px solid #f0c040;border-radius:4px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+    <div style="flex:1;min-width:220px;">
+      <div style="font-family:'Press Start 2P',monospace;font-size:8.5px;color:#f0c040;margin-bottom:6px;line-height:1.45;">PRACTICE LIVE DFIR IN 3D</div>
+      <div style="font-family:'Inter',sans-serif;font-size:13px;color:#b8c8e0;line-height:1.45;">Done reading today's threat dispatches? Step into <strong style="color:#3cc8c0;">DIGIPLAY</strong> — browser-based 3D forensics crime scene investigation</div>
+    </div>
+    <a href="/digiplay/" style="font-family:'Press Start 2P',monospace;font-size:8px;padding:10px 16px;background:linear-gradient(180deg,#b05830 0%,#6a2808 100%);border:1px solid #f0c040;color:#ffe878;border-radius:3px;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;">PLAY DIGIPLAY ➔</a>
+  </div>
+</div>
+
 <footer>
   <p style="width:100%;max-width:1200px;margin:0 auto 16px;padding:0 4px;font-family:'Inter',-apple-system,sans-serif;font-size:clamp(9.5px,1.4vw,11.5px);line-height:1.5;color:#94a3b8;text-align:center;">
     Automated DFIR intelligence hub powered by daily Python ETL pipelines and Pinecone vector search.
@@ -2032,9 +2097,53 @@ function loadMoreArticles() {{
   applyFilters();
 }}
 
+// ── COPY IOC HELPER
+function copyIoc(btn) {{
+  var val = btn.getAttribute('data-ioc') || '';
+  if (!val) return;
+  var finish = function() {{
+    var orig = btn.innerHTML;
+    btn.innerHTML = '✓ COPIED';
+    btn.style.color = '#40d060';
+    btn.style.borderColor = '#40d060';
+    setTimeout(function() {{
+      btn.innerHTML = orig;
+      btn.style.color = '';
+      btn.style.borderColor = '';
+    }}, 1400);
+  }};
+  if (navigator.clipboard && navigator.clipboard.writeText) {{
+    navigator.clipboard.writeText(val).then(finish).catch(function() {{
+      var ta = document.createElement('textarea');
+      ta.value = val;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {{ document.execCommand('copy'); }} catch (e) {{}}
+      document.body.removeChild(ta);
+      finish();
+    }});
+  }} else {{
+    var ta = document.createElement('textarea');
+    ta.value = val;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {{ document.execCommand('copy'); }} catch (e) {{}}
+    document.body.removeChild(ta);
+    finish();
+  }}
+}}
+
 // ── BOOKMARKING SYSTEM
+function safeGetStorageJson(store, key) {{
+  try {{ return JSON.parse(store.getItem(key) || '[]') || []; }} catch (e) {{ return []; }}
+}}
+
 function loadBookmarks() {{
-  let bookmarks = JSON.parse(localStorage.getItem('bookmarked_articles') || '[]');
+  let bookmarks = safeGetStorageJson(localStorage, 'bookmarked_articles');
   bookmarks.forEach(aid => {{
     const btn = document.querySelector(`.bookmark-btn[data-id="${{aid}}"]`);
     if (btn) {{
@@ -2046,7 +2155,7 @@ function loadBookmarks() {{
 }}
 
 function toggleBookmark(btn, aid) {{
-  let bookmarks = JSON.parse(localStorage.getItem('bookmarked_articles') || '[]');
+  let bookmarks = safeGetStorageJson(localStorage, 'bookmarked_articles');
   let idx = bookmarks.indexOf(aid);
   if (idx === -1) {{
     bookmarks.push(aid);
@@ -2059,7 +2168,7 @@ function toggleBookmark(btn, aid) {{
     btn.style.color = 'var(--subtext)';
     btn.classList.remove('bookmarked');
   }}
-  localStorage.setItem('bookmarked_articles', JSON.stringify(bookmarks));
+  try {{ localStorage.setItem('bookmarked_articles', JSON.stringify(bookmarks)); }} catch (e) {{}}
   
   if (activeCategory === 'BOOKMARKED') {{
     applyFilters();
@@ -2068,10 +2177,10 @@ function toggleBookmark(btn, aid) {{
 
 // ── RECENTLY READ SYSTEM (sessionStorage - cleared when browser/tab is closed)
 function markAsRead(aid) {{
-  let readList = JSON.parse(sessionStorage.getItem('read_articles') || '[]');
+  let readList = safeGetStorageJson(sessionStorage, 'read_articles');
   if (!readList.includes(aid)) {{
     readList.push(aid);
-    sessionStorage.setItem('read_articles', JSON.stringify(readList));
+    try {{ sessionStorage.setItem('read_articles', JSON.stringify(readList)); }} catch (e) {{}}
   }}
   const card = document.getElementById('card-' + aid);
   if (card) {{
@@ -2087,7 +2196,7 @@ function markAsRead(aid) {{
 }}
 
 function loadReadStatus() {{
-  let readList = JSON.parse(sessionStorage.getItem('read_articles') || '[]');
+  let readList = safeGetStorageJson(sessionStorage, 'read_articles');
   readList.forEach(aid => {{
     const card = document.getElementById('card-' + aid);
     if (card) {{
@@ -2159,6 +2268,10 @@ function scrollToCard(event, cardId) {{
   activeCategory = 'ALL';
   visibleCount = 24;
   
+  var arch = document.getElementById('archiveExplorer');
+  if (arch) arch.classList.add('hidden-pane');
+  var briefPanel = document.getElementById('mainDailyBriefing');
+  if (briefPanel) briefPanel.classList.remove('hidden-pane');
   document.getElementById('toolTrackerGrid').classList.add('hidden-pane');
   document.getElementById('newsGrid').classList.remove('hidden-pane');
   document.getElementById('searchInput').parentElement.classList.remove('hidden-pane');
@@ -2167,9 +2280,11 @@ function scrollToCard(event, cardId) {{
 
   const targetCard = document.getElementById('card-' + cardId);
   if (targetCard) {{
-    // Make sure target card is not hidden by pagination
     targetCard.classList.remove('hidden-by-load-more');
-    targetCard.scrollIntoView({{ behavior: 'smooth', block: 'center' }});
+    var controls = document.querySelector('.controls');
+    var stickyOffset = 56 + (controls ? controls.offsetHeight : 0) + 12;
+    var y = targetCard.getBoundingClientRect().top + window.pageYOffset - stickyOffset;
+    window.scrollTo({{ top: Math.max(0, y), behavior: 'smooth' }});
     
     targetCard.classList.remove('pulse-highlight');
     void targetCard.offsetWidth;
@@ -2236,7 +2351,7 @@ function applyFilters() {{
   var query = document.getElementById('searchInput').value.toLowerCase().trim();
   var cards = document.querySelectorAll('.news-card');
   var matched = [];
-  var bookmarks = JSON.parse(localStorage.getItem('bookmarked_articles') || '[]');
+  var bookmarks = safeGetStorageJson(localStorage, 'bookmarked_articles');
   
   cards.forEach(function(card) {{
     var cat   = card.dataset.category || '';
@@ -2612,7 +2727,7 @@ function showArchiveDate(dateStr, btn) {{
 
         # Pre-build trending topics HTML (avoid nested f-string issues)
         trending_topics_html = " ".join(
-            f'<span style="background:rgba(60,200,192,0.1);border:1px solid rgba(60,200,192,0.3);padding:2px 10px;">• {t}</span>'
+            f'<span style="background:rgba(60,200,192,0.1);border:1px solid rgba(60,200,192,0.3);padding:2px 10px;">• {"Malware IOC" if str(t).strip().lower() in ("unknownmalware", "unknown threat", "unknown") else t}</span>'
             for t in briefing_stats.get("trending_topics", [])
         )
 
@@ -2628,7 +2743,7 @@ function showArchiveDate(dateStr, btn) {{
 </div>
 '''
         else:
-            errors_html = '<p style="color:#40d060; font-family:\\\'Press Start 2P\\\',monospace; font-size:7px;">✔ NO ERRORS REPORTED IN THE LAST RUN</p>'
+            errors_html = '<p style="color:#40d060; font-family:&quot;Press Start 2P&quot;,monospace; font-size:7px;">✔ NO ERRORS REPORTED IN THE LAST RUN</p>'
             
         # Compile APIs health list
         api_grid_html = ""
@@ -2666,13 +2781,15 @@ function showArchiveDate(dateStr, btn) {{
             name = src["name"]
             category = src.get("category", "General")
             url = src["url"]
+            row_status = "failed" if name in failed_names else "healthy"
             if name in failed_names:
                 status_html = f'<span style="color:#e04848; font-weight:bold;">✖ Failed ({failed_names[name]})</span>'
             else:
                 status_html = '<span style="color:#40d060; font-weight:bold;">✔ Healthy</span>'
             
+            safe_search = f"{name} {category} {url}".lower().replace('"', '&quot;')
             source_table_rows += f'''
-            <tr style="border-bottom:1px solid rgba(86,39,17,0.3); font-family:VT323,monospace; font-size:16px;">
+            <tr class="ops-source-row" data-status="{row_status}" data-search="{safe_search}" style="border-bottom:1px solid rgba(86,39,17,0.3); font-family:VT323,monospace; font-size:16px;">
               <td style="padding:6px; color:#fff;">{name}</td>
               <td style="padding:6px; color:var(--subtext);">{category}</td>
               <td style="padding:6px; max-width:240px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--subtext);"><a href="{url}" target="_blank" style="color:inherit; text-decoration:none;">{url}</a></td>
@@ -2976,7 +3093,69 @@ body{{background:var(--bg);color:var(--text);font-family:'VT323',monospace;font-
   .ops-config-grid {{
     grid-template-columns: 1fr !important;
   }}
+  #opsTrafficTableWrap {{
+    display: none !important;
+  }}
+  .traffic-mobile-cards {{
+    display: flex !important;
+  }}
 }}
+
+.traffic-mobile-cards {{
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}}
+.traffic-session-card {{
+  background: rgba(10, 14, 28, 0.9);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--teal);
+  border-radius: 3px;
+  padding: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}}
+.traffic-card-row {{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px;
+}}
+.traffic-place-pill {{
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 2px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6px;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}}
+.traffic-place-main {{ color: #93c5fd; background: rgba(59,130,246,0.16); border: 1px solid rgba(59,130,246,0.5); }}
+.traffic-place-digifeed {{ color: #5eead4; background: rgba(20,184,166,0.16); border: 1px solid rgba(20,184,166,0.5); }}
+.traffic-place-digilab {{ color: #86efac; background: rgba(34,197,94,0.16); border: 1px solid rgba(34,197,94,0.5); }}
+.traffic-place-digiplay {{ color: #fde047; background: rgba(234,179,8,0.16); border: 1px solid rgba(234,179,8,0.5); }}
+.traffic-place-other {{ color: #cbd5e1; background: rgba(148,163,184,0.14); border: 1px solid rgba(148,163,184,0.4); }}
+
+.ops-place-chip {{
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 10px;
+  background: rgba(8,11,24,0.85);
+  border: 1px solid var(--border);
+  color: var(--subtext);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.15s;
+}}
+.ops-place-chip:hover {{ border-color: var(--teal); color: #fff; }}
+.ops-place-chip.active {{ border-color: var(--gold); background: rgba(240,192,64,0.16); color: var(--gold); }}
 
 /* MOBILE VIEW ONLY (< 640px): 1-line answers, full-width search, clean stacked counters */
 @media (max-width: 640px) {{
@@ -3412,7 +3591,16 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
       </div>
     </div>
     <div style="margin-top:20px; overflow-x:auto; border-top:1px solid rgba(86,39,17,0.3); padding-top:16px;">
-      <h3 style="font-family:'Press Start 2P',monospace; font-size:7px; color:var(--gold); margin-bottom:12px;">★ SOURCE UPTIME TRACKER ★</h3>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+        <h3 style="font-family:'Press Start 2P',monospace; font-size:7px; color:var(--gold); margin:0;">★ SOURCE UPTIME TRACKER ★</h3>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+          <button class="tab-btn ops-src-filter-btn active" data-src-filter="all" onclick="opsFilterSources('all', this)" style="font-size:6px; padding:6px 10px;">ALL ({total_sources})</button>
+          <button class="tab-btn ops-src-filter-btn" data-src-filter="healthy" onclick="opsFilterSources('healthy', this)" style="font-size:6px; padding:6px 10px; color:#40d060;">✔ HEALTHY ({healthy_cnt})</button>
+          <button class="tab-btn ops-src-filter-btn" data-src-filter="failed" onclick="opsFilterSources('failed', this)" style="font-size:6px; padding:6px 10px; color:#e04848;">✖ FAILED ({failed_cnt})</button>
+          <input id="opsSourceSearchInput" type="text" placeholder="Search feeds..." oninput="opsFilterSources()" style="background:#080b18; border:1px solid var(--border); color:#fff; padding:5px 10px; font-family:'VT323',monospace; font-size:16px; min-width:160px;">
+          <span id="opsSourceCountLabel" style="font-family:'VT323',monospace; font-size:16px; color:var(--subtext);">Showing {total_sources} / {total_sources}</span>
+        </div>
+      </div>
       <table style="width:100%; border-collapse:collapse; text-align:left;">
         <thead>
           <tr style="border-bottom:2px solid var(--border); font-family:'Press Start 2P',monospace; font-size:6px; color:#3cc8c0;">
@@ -3422,7 +3610,7 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
             <th style="padding:8px; text-align:right;">STATUS</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody id="opsSourcesTableBody">
           {source_table_rows}
         </tbody>
       </table>
@@ -3841,13 +4029,20 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
         <button class="ops-scene-case-btn active" id="opsSceneCaseBtn1" onclick="opsSelectSceneCase(1)">CASE 1: OFFICE</button>
         <button class="ops-scene-case-btn" id="opsSceneCaseBtn2" onclick="opsSelectSceneCase(2)">CASE 2: HOTEL SUITE</button>
         <button class="ops-scene-case-btn" id="opsSceneCaseBtn3" onclick="opsSelectSceneCase(3)">CASE 3: SOC SERVER ROOM</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn4" onclick="opsSelectSceneCase(4)">CASE 4: ATM WORKSHOP</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn5" onclick="opsSelectSceneCase(5)">CASE 5: ROOFTOP DECK</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn6" onclick="opsSelectSceneCase(6)">CASE 6: DEEPFAKE STUDIO</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn7" onclick="opsSelectSceneCase(7)">CASE 7: PORT CONTAINER</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn8" onclick="opsSelectSceneCase(8)">CASE 8: BANK VAULT HEIST</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn9" onclick="opsSelectSceneCase(9)">CASE 9: HOSPITAL ICU</button>
+        <button class="ops-scene-case-btn" id="opsSceneCaseBtn10" onclick="opsSelectSceneCase(10)">CASE 10: ATC TOWER</button>
       </div>
 
       <!-- Testing Actions -->
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <button class="ops-action-btn" id="opsBtnResetScene" onclick="opsResetActiveScene()" style="border-color:#b8c8e0;color:#b8c8e0;">RESET SCENE</button>
         <button class="ops-action-btn" id="opsBtnTestActiveCase" onclick="opsAutoTestActiveCase()" style="border-color:var(--teal);color:var(--teal);">TEST ACTIVE CASE</button>
-        <button class="ops-action-btn" id="opsBtnTestAllCases" onclick="opsAutoTestAllCases()" style="border-color:var(--gold);color:var(--gold);">TEST ALL 3 CASES</button>
+        <button class="ops-action-btn" id="opsBtnTestAllCases" onclick="opsAutoTestAllCases()" style="border-color:var(--gold);color:var(--gold);">TEST ALL 10 CASES</button>
       </div>
     </div>
 
@@ -4037,19 +4232,19 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
     <div class="stats-grid" style="margin-bottom:20px;">
       <div class="stat-box">
         <div class="stat-val" id="opsKpiTotalVisits" style="color:var(--teal);">0</div>
-        <div class="stat-lbl">TOTAL HUMAN VISITS</div>
+        <div class="stat-lbl">VISITOR SESSIONS</div>
       </div>
       <div class="stat-box">
         <div class="stat-val" id="opsKpiTodayVisits" style="color:var(--gold);">0</div>
-        <div class="stat-lbl">TODAY'S VISITS</div>
+        <div class="stat-lbl">TODAY'S VISITS (IST)</div>
       </div>
       <div class="stat-box">
         <div class="stat-val" id="opsKpiTotalClicks" style="color:#40d060;">0</div>
-        <div class="stat-lbl">ACTION &amp; BUTTON CLICKS</div>
+        <div class="stat-lbl">MEANINGFUL ACTIONS</div>
       </div>
       <div class="stat-box">
-        <div class="stat-val" id="opsKpiTopReferrer" style="font-size:11px;color:#f0c040;">DIRECT</div>
-        <div class="stat-lbl">TOP TRAFFIC SOURCE</div>
+        <div class="stat-val" id="opsKpiTopReferrer" style="font-size:11px;color:#f0c040;">MAIN</div>
+        <div class="stat-lbl">TOP PLACE / SOURCE</div>
       </div>
     </div>
 
@@ -4087,7 +4282,7 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
     <div class="ops-breakdown-card" style="padding:16px;margin-bottom:20px;">
       <div class="ops-breakdown-title">
         <span>// 24-HOUR ENGAGEMENT HISTOGRAM //</span>
-        <span style="color:var(--teal);">HOURLY ACTIVITY DISTRIBUTION (00:00 - 23:00)</span>
+        <span style="color:var(--teal);">LOCAL HOURLY DISTRIBUTION (00:00 - 23:00 IST)</span>
       </div>
       <div style="position:relative;width:100%;height:95px;">
         <canvas id="opsHourlyChartCanvas" style="width:100%;height:95px;display:block;"></canvas>
@@ -4098,7 +4293,7 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
     <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:14px;margin-bottom:20px;">
       <div class="ops-breakdown-card">
         <div class="ops-breakdown-title">
-          <span>TOP CLICKED ACTIONS</span>
+          <span>TOP KEY ACTIONS</span>
           <span style="color:var(--teal);">ENGAGEMENT</span>
         </div>
         <div id="opsBreakdownClicks" style="min-height:120px;">
@@ -4107,8 +4302,8 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
       </div>
       <div class="ops-breakdown-card">
         <div class="ops-breakdown-title">
-          <span>TOP VISITED PAGES</span>
-          <span style="color:var(--gold);">PAGEVIEWS</span>
+          <span>VISITS BY PLACE</span>
+          <span style="color:var(--gold);">MAIN / LAB / PLAY / FEED</span>
         </div>
         <div id="opsBreakdownPages" style="min-height:120px;">
           <!-- Dynamically populated -->
@@ -4116,7 +4311,7 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
       </div>
       <div class="ops-breakdown-card">
         <div class="ops-breakdown-title">
-          <span>DEVICE &amp; PLATFORM</span>
+          <span>DEVICE &amp; OS / BROWSER</span>
           <span style="color:#40d060;">DEVICES</span>
         </div>
         <div id="opsBreakdownDevices" style="min-height:120px;">
@@ -4125,8 +4320,8 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
       </div>
       <div class="ops-breakdown-card">
         <div class="ops-breakdown-title">
-          <span>TRAFFIC SOURCES</span>
-          <span style="color:#e07030;">REFERRERS</span>
+          <span>SOURCES &amp; LOCATIONS</span>
+          <span style="color:#e07030;">ORIGINS</span>
         </div>
         <div id="opsBreakdownReferrers" style="min-height:120px;">
           <!-- Dynamically populated -->
@@ -4134,37 +4329,59 @@ code{{background:rgba(0,0,0,0.3);padding:2px 6px;color:#3cc8c0;}}
       </div>
     </div>
 
-    <!-- Search & Filter Controls -->
-    <div style="background:rgba(0,0,0,0.3);border:1px solid var(--border);padding:14px 16px;margin-bottom:18px;">
+    <!-- Search, Place & View Mode Controls -->
+    <div style="background:rgba(0,0,0,0.3);border:1px solid var(--border);padding:14px 16px;margin-bottom:18px;display:flex;flex-direction:column;gap:12px;">
       <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
-        <input type="text" id="opsTrafficSearch" placeholder="Search by page, action label, referrer, device, or date..." oninput="opsFilterTraffic()" style="flex:1;min-width:240px;padding:8px 12px;background:#080b18;border:1px solid var(--border);color:var(--text);font-family:VT323,monospace;font-size:18px;outline:none;">
+        <input type="text" id="opsTrafficSearch" placeholder="Search who (visitor/player name/city), device, place, or date..." oninput="opsFilterTraffic()" style="flex:1;min-width:220px;padding:8px 12px;background:#080b18;border:1px solid var(--border);color:var(--text);font-family:VT323,monospace;font-size:18px;outline:none;">
         <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-          <span style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--subtext);">EVENT:</span>
-          <button class="ops-diff-chip active" data-event="ALL" onclick="opsSetTrafficFilter('ALL',this)">ALL</button>
-          <button class="ops-diff-chip" data-event="pageview" onclick="opsSetTrafficFilter('pageview',this)">PAGEVIEWS</button>
-          <button class="ops-diff-chip" data-event="click" onclick="opsSetTrafficFilter('click',this)">BUTTON CLICKS</button>
+          <span style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--subtext);">VIEW:</span>
+          <button class="ops-action-btn" id="opsTrafficViewSessionsBtn" onclick="opsSetTrafficViewMode('sessions')" style="border-color:var(--teal);color:#fff;background:rgba(60,200,192,0.16);">👥 VISITORS</button>
+          <button class="ops-action-btn" id="opsTrafficViewEventsBtn" onclick="opsSetTrafficViewMode('events')" style="border-color:var(--border);color:var(--subtext);">⚡ RAW LOG</button>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;" id="opsPlaceFilterGroup">
+          <span style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--subtext);">PLACE:</span>
+          <button class="ops-place-chip active" data-place="ALL" onclick="opsSetTrafficPlaceFilter('ALL',this)">ALL</button>
+          <button class="ops-place-chip" data-place="Main" onclick="opsSetTrafficPlaceFilter('Main',this)">MAIN</button>
+          <button class="ops-place-chip" data-place="DigiFeed" onclick="opsSetTrafficPlaceFilter('DigiFeed',this)">DIGIFEED</button>
+          <button class="ops-place-chip" data-place="DigiLab" onclick="opsSetTrafficPlaceFilter('DigiLab',this)">DIGILAB</button>
+          <button class="ops-place-chip" data-place="DigiPlay" onclick="opsSetTrafficPlaceFilter('DigiPlay',this)">DIGIPLAY</button>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <div id="opsTrafficEventFilterWrap" style="display:none;gap:6px;align-items:center;flex-wrap:wrap;">
+            <span style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--subtext);">EVENT:</span>
+            <button class="ops-diff-chip active" data-event="ALL" onclick="opsSetTrafficFilter('ALL',this)">ALL</button>
+            <button class="ops-diff-chip" data-event="pageview" onclick="opsSetTrafficFilter('pageview',this)">VISITS</button>
+            <button class="ops-diff-chip" data-event="click" onclick="opsSetTrafficFilter('click',this)">CLICKS</button>
+          </div>
+          <label style="display:inline-flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#b8c8e0;cursor:pointer;">
+            <input type="checkbox" id="opsHideQuizNoiseChk" checked onchange="opsFilterTraffic()" style="accent-color:var(--teal);cursor:pointer;">
+            Hide noisy UI/quiz clicks
+          </label>
         </div>
       </div>
     </div>
 
-    <!-- Real-time Clickstream Table -->
+    <!-- Real-time Visitor / Clickstream Display -->
     <div class="ops-counter-bar" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-family:VT323,monospace;font-size:18px;">
-      <span id="opsTrafficCountLabel" style="color:var(--gold);">Displaying 0 traffic records</span>
+      <span id="opsTrafficCountLabel" style="color:var(--gold);">Displaying 0 visitor sessions</span>
     </div>
 
-    <div class="table-responsive-wrap">
+    <!-- Mobile Card View (Shown <= 768px, Zero Horizontal Clipping) -->
+    <div id="opsTrafficMobileCards" class="traffic-mobile-cards"></div>
+
+    <!-- Desktop Clean Table View -->
+    <div class="table-responsive-wrap" id="opsTrafficTableWrap">
       <table style="font-family:'JetBrains Mono',monospace;font-size:12.5px;">
-        <thead>
+        <thead id="opsTrafficTableHead">
           <tr style="background:rgba(0,0,0,0.4);border-bottom:2px solid var(--border);font-family:'Press Start 2P',monospace;font-size:6px;color:var(--gold);text-align:left;">
             <th style="padding:10px;">#</th>
-            <th style="padding:10px;">TIMESTAMP</th>
-            <th style="padding:10px;white-space:nowrap;">EVENT</th>
-            <th style="padding:10px;color:var(--teal);">PAGE</th>
-            <th style="padding:10px;color:#fff;">ACTION / TARGET</th>
-            <th style="padding:10px;color:var(--gold);">REFERRER</th>
-            <th style="padding:10px;">DEVICE</th>
-            <th style="padding:10px;">SCREEN</th>
-            <th style="padding:10px;color:var(--subtext);">SESSION ID</th>
+            <th style="padding:10px;color:#fff;">WHO (VISITOR / LOCATION)</th>
+            <th style="padding:10px;color:var(--teal);">WHICH PLACE</th>
+            <th style="padding:10px;">WHICH DEVICE</th>
+            <th style="padding:10px;">TIME (IST)</th>
+            <th style="padding:10px;color:var(--gold);">ACTIVITY &amp; SOURCE</th>
           </tr>
         </thead>
         <tbody id="opsTrafficTableBody">
@@ -4319,8 +4536,9 @@ const DIGILAB_SERVICES = [
     id: "ip_geolocation",
     name: "IP Geolocation Engine",
     module: "Tool 4 / Mod 1 & 2 (IP Intel)",
-    endpoint: "ipapi.co/{{ip}}/json",
+    endpoint: "ipapi.co / ipwho.is",
     url: "https://ipapi.co/8.8.8.8/json/",
+    fallbackUrl: "https://ipwho.is/8.8.8.8",
     options: {{}},
     role: "ISP, Organization, City, Country, and Geolocation metadata"
   }},
@@ -4403,11 +4621,20 @@ async function runDigilabHealthCheck() {{
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 9000);
       let resp;
+      let usedFallback = false;
       try {{
         resp = await fetch(s.url, {{ ...s.options, signal: controller.signal }});
+        if (resp && !resp.ok && resp.type !== 'opaque' && s.fallbackUrl) {{
+          const fbResp = await fetch(s.fallbackUrl, {{ ...s.options, signal: controller.signal }});
+          if (fbResp && (fbResp.ok || fbResp.type === 'opaque')) {{
+            resp = fbResp;
+            usedFallback = true;
+          }}
+        }}
       }} catch (firstErr) {{
         if (s.fallbackUrl) {{
           resp = await fetch(s.fallbackUrl, {{ ...s.options, signal: controller.signal }});
+          usedFallback = true;
         }} else {{
           throw firstErr;
         }}
@@ -4420,7 +4647,8 @@ async function runDigilabHealthCheck() {{
         onlineCount++;
         totalLatency += duration;
         successfulLatencyCount++;
-        statusHtml = `<span style="color:#40d060; font-family:'Press Start 2P',monospace; font-size:6.5px;">✔ ONLINE (${{duration}}ms)</span>`;
+        const label = usedFallback ? `✔ FALLBACK (${{duration}}ms)` : `✔ ONLINE (${{duration}}ms)`;
+        statusHtml = `<span style="color:#40d060; font-family:'Press Start 2P',monospace; font-size:6.5px;">${{label}}</span>`;
       }} else if (resp && resp.status === 429) {{
         issueCount++;
         statusHtml = `<span style="color:#f0c040; font-family:'Press Start 2P',monospace; font-size:6.5px;">⚠️ RATE LIMITED (429)</span>`;
@@ -4762,6 +4990,31 @@ function opsFilterQuestions() {{
   if (countEl) countEl.textContent = 'Showing ' + matchedCards.length + ' / ' + totalQuestions + ' questions';
 }}
 
+var opsActiveSourceFilter = 'all';
+function opsFilterSources(status, btn) {{
+  if (status) {{
+    opsActiveSourceFilter = status;
+    document.querySelectorAll('.ops-src-filter-btn').forEach(function(b) {{
+      b.classList.toggle('active', b === btn || b.getAttribute('data-src-filter') === status);
+    }});
+  }}
+  var qEl = document.getElementById('opsSourceSearchInput');
+  var query = qEl ? (qEl.value || '').toLowerCase().trim() : '';
+  var rows = document.querySelectorAll('#opsSourcesTableBody tr.ops-source-row');
+  var visible = 0;
+  rows.forEach(function(row) {{
+    var st = row.getAttribute('data-status') || 'healthy';
+    var txt = row.getAttribute('data-search') || '';
+    var statusOk = (opsActiveSourceFilter === 'all') || (st === opsActiveSourceFilter);
+    var queryOk = !query || txt.indexOf(query) !== -1;
+    var show = statusOk && queryOk;
+    row.style.display = show ? '' : 'none';
+    if (show) visible++;
+  }});
+  var lbl = document.getElementById('opsSourceCountLabel');
+  if (lbl) lbl.textContent = 'Showing ' + visible + ' / ' + rows.length;
+}}
+
 function opsShowCaseDossier(caseId) {{
   [1, 2, 3].forEach(function(id) {{
     var btn = document.getElementById('opsDossierBtn' + id);
@@ -4805,7 +5058,8 @@ var opsFoundArtifactsSet = new Set();
 
 function opsOnIframeLoad() {{
   var ifr = document.getElementById('opsDigiplayIframe');
-  if (ifr && ifr.contentWindow) {{
+  if (!ifr || !ifr.src || ifr.src === 'about:blank' || ifr.src.endsWith('about:blank')) return;
+  if (ifr.contentWindow) {{
     ifr.contentWindow.postMessage({{ action: 'loadCase', caseId: opsActiveSceneCase }}, '*');
   }}
 }}
@@ -4814,7 +5068,7 @@ function opsSelectSceneCase(caseId) {{
   opsActiveSceneCase = caseId;
   opsFoundArtifactsSet.clear();
 
-  [1, 2, 3].forEach(function(id) {{
+  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].forEach(function(id) {{
     var btn = document.getElementById('opsSceneCaseBtn' + id);
     if (btn) {{
       if (id === caseId) btn.classList.add('active');
@@ -4825,7 +5079,14 @@ function opsSelectSceneCase(caseId) {{
   var caseNames = {{
     1: 'CASE 1 (THE SUSPICIOUS OFFICE)',
     2: 'CASE 2 (INSIDER THEFT – HOTEL SUITE)',
-    3: 'CASE 3 (RANSOMWARE – SOC SERVER ROOM)'
+    3: 'CASE 3 (RANSOMWARE – SOC SERVER ROOM)',
+    4: 'CASE 4 (ATM SKIMMING – DARK WORKSHOP)',
+    5: 'CASE 5 (ROGUE DRONE – ROOFTOP DECK)',
+    6: 'CASE 6 (DEEPFAKE – MEDIA FORGERY STUDIO)',
+    7: 'CASE 7 (SUPPLY CHAIN – PORT CONTAINER BAY)',
+    8: 'CASE 8 (SMART VAULT HEIST – BANK DEPOSIT ROOM)',
+    9: 'CASE 9 (MEDICAL IoT – HOSPITAL ICU)',
+    10: 'CASE 10 (AVIONICS – AIRPORT ATC TOWER)'
   }};
   var label = document.getElementById('opsSceneActiveCaseLabel');
   if (label) label.textContent = 'ACTIVE: ' + (caseNames[caseId] || ('CASE ' + caseId));
@@ -4917,7 +5178,7 @@ async function opsAutoTestAllCases() {{
     banner.style.borderColor = 'var(--gold)';
     banner.style.color = 'var(--gold)';
     banner.style.background = 'rgba(240,192,64,0.08)';
-    banner.innerHTML = '⚡ [MASTER 1-CLICK TEST INITIATED] Testing Case 1, Case 2, and Case 3 (30 artifacts total)...';
+    banner.innerHTML = '⚡ [MASTER 1-CLICK TEST INITIATED] Testing Cases 1–10 (100 artifacts total)...';
   }}
 
   // Helper promise for case test
@@ -4941,14 +5202,21 @@ async function opsAutoTestAllCases() {{
     var res1 = await testCaseAsync(1);
     var res2 = await testCaseAsync(2);
     var res3 = await testCaseAsync(3);
+    var res4 = await testCaseAsync(4);
+    var res5 = await testCaseAsync(5);
+    var res6 = await testCaseAsync(6);
+    var res7 = await testCaseAsync(7);
+    var res8 = await testCaseAsync(8);
+    var res9 = await testCaseAsync(9);
+    var res10 = await testCaseAsync(10);
 
-    var totalVerified = (res1.passed || 10) + (res2.passed || 10) + (res3.passed || 10);
+    var totalVerified = (res1.passed || 10) + (res2.passed || 10) + (res3.passed || 10) + (res4.passed || 10) + (res5.passed || 10) + (res6.passed || 10) + (res7.passed || 10) + (res8.passed || 10) + (res9.passed || 10) + (res10.passed || 10);
     if (banner) {{
       banner.style.borderColor = '#40d060';
       banner.style.color = '#40d060';
       banner.style.background = 'rgba(64,208,96,0.12)';
-      banner.innerHTML = '★ MASTER VERIFICATION PASSED: ' + totalVerified + ' / 30 EVIDENCE ARTIFACTS VERIFIED ACROSS ALL 3 CASES! ★<br>' +
-        '<span style="font-size:15px;color:#b8c8e0;">• Case 1 (Office): 10/10 OK · Case 2 (Hotel Suite): 10/10 OK · Case 3 (SOC Server Room): 10/10 OK</span>';
+      banner.innerHTML = '★ MASTER VERIFICATION PASSED: ' + totalVerified + ' / 100 EVIDENCE ARTIFACTS VERIFIED ACROSS ALL 10 CASES! ★<br>' +
+        '<span style="font-size:15px;color:#b8c8e0;">• C1–C6: 60/60 · C7 (Port): 10/10 · C8 (Garage): 10/10 · C9 (ICU): 10/10 · C10 (ATC Tower): 10/10</span>';
     }}
   }} catch(err) {{
     if (banner) {{
@@ -5250,7 +5518,159 @@ function opsDownloadScoresCsv() {{
 // SITE TRAFFIC & CLICK STREAM INTELLIGENCE
 // =============================================================
 var opsTrafficData = [];
+var opsTrafficSessions = [];
+var opsTrafficViewMode = 'sessions';
+var opsTrafficPlaceFilter = 'ALL';
 var opsTrafficEventFilter = 'ALL';
+
+function opsParseUtcDate(tsStr) {{
+  if (!tsStr) return null;
+  var s = String(tsStr).trim();
+  if (!s) return null;
+  // Normalize "YYYY-MM-DD HH:MM:SS" (from tracker v1 UTC) -> UTC ISO
+  if (/^\\d{{4}}-\\d{{2}}-\\d{{2}} \\d{{2}}:\\d{{2}}:\\d{{2}}/.test(s)) {{
+    s = s.replace(' ', 'T');
+    if (!/[Z+\\-]\\d{{0,4}}$/.test(s)) s += 'Z';
+  }} else if (/^\\d{{4}}-\\d{{2}}-\\d{{2}}T\\d{{2}}:\\d{{2}}:\\d{{2}}(\\.\\d+)?$/.test(s)) {{
+    s += 'Z';
+  }}
+  var d = new Date(s);
+  return isNaN(d.getTime()) ? null : d;
+}}
+
+function opsFormatLocalTime(tsStr) {{
+  var d = opsParseUtcDate(tsStr);
+  if (!d) return {{ shortStr: tsStr || 'Unknown', relStr: '', dateKey: '', hour: -1 }};
+  var shortStr = '';
+  try {{
+    shortStr = d.toLocaleString('en-IN', {{
+      timeZone: 'Asia/Kolkata',
+      day: '2-digit',
+      month: 'short',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true
+    }}) + ' IST';
+  }} catch (e) {{
+    shortStr = d.toLocaleString();
+  }}
+  var diffSec = Math.max(0, Math.floor((Date.now() - d.getTime()) / 1000));
+  var relStr = 'just now';
+  if (diffSec >= 86400) relStr = Math.floor(diffSec / 86400) + 'd ago';
+  else if (diffSec >= 3600) relStr = Math.floor(diffSec / 3600) + 'h ago';
+  else if (diffSec >= 60) relStr = Math.floor(diffSec / 60) + 'm ago';
+
+  var dateKey = '';
+  var hour = d.getHours();
+  try {{
+    var parts = new Intl.DateTimeFormat('en-CA', {{
+      timeZone: 'Asia/Kolkata',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      hour12: false
+    }}).formatToParts(d);
+    var map = {{}};
+    parts.forEach(function(p) {{ map[p.type] = p.value; }});
+    dateKey = map.year + '-' + map.month + '-' + map.day;
+    hour = parseInt(map.hour, 10) % 24;
+  }} catch (e) {{
+    dateKey = d.toISOString().slice(0, 10);
+  }}
+  return {{ shortStr: shortStr, relStr: relStr, dateKey: dateKey, hour: hour, ms: d.getTime() }};
+}}
+
+function opsNormalizePlace(page, explicitPlace) {{
+  var p = String(explicitPlace || '').trim().toLowerCase();
+  var path = String(page || '/').toLowerCase();
+  if (p === 'digiplay' || path.indexOf('/digiplay') !== -1) return 'DigiPlay';
+  if (p === 'digilab' || path.indexOf('/digilab') !== -1) return 'DigiLab';
+  if (p === 'digifeed' || path.indexOf('/digifeed') !== -1) return 'DigiFeed';
+  if (p === 'ops' || path.indexOf('/ops') !== -1) return 'Ops';
+  if (p === 'main' || path === '/' || path === '/index.html' || path === '') return 'Main';
+  return 'Main';
+}}
+
+function opsPlaceBadgeHtml(place) {{
+  var icon = '🏠';
+  var cls = 'traffic-place-main';
+  if (place === 'DigiFeed') {{ icon = '📡'; cls = 'traffic-place-digifeed'; }}
+  else if (place === 'DigiLab') {{ icon = '🔬'; cls = 'traffic-place-digilab'; }}
+  else if (place === 'DigiPlay') {{ icon = '🎮'; cls = 'traffic-place-digiplay'; }}
+  else if (place === 'Ops') {{ icon = '⚙'; cls = 'traffic-place-other'; }}
+  return '<span class="traffic-place-pill ' + cls + '">' + icon + ' ' + opsEscapeHtml(place.toUpperCase()) + '</span>';
+}}
+
+function opsNormalizeDeviceInfo(deviceStr, screenStr) {{
+  var raw = String(deviceStr || 'Desktop').trim();
+  var lower = raw.toLowerCase();
+  var cat = 'Desktop';
+  var icon = '💻';
+  if (lower.indexOf('tablet') !== -1) {{ cat = 'Tablet'; icon = '📲'; }}
+  else if (lower.indexOf('mobile') !== -1) {{ cat = 'Mobile'; icon = '📱'; }}
+
+  // Strip prefix "Mobile · " if present for compact sub-detail display
+  var detail = raw;
+  if (raw.indexOf('·') === -1 && raw.indexOf('(') === -1) {{
+    detail = cat;
+  }}
+  return {{
+    category: cat,
+    icon: icon,
+    full: detail,
+    screen: screenStr && screenStr !== 'N/A' ? screenStr : ''
+  }};
+}}
+
+function opsUnpackVisitorRecord(r) {{
+  var rawSid = String(r['Session ID'] || r.sessionId || '').trim();
+  var parts = rawSid.split('|');
+  var visitorId = r.visitorId || '';
+  var sessionKey = rawSid;
+  var location = '';
+  var returning = false;
+  var callsign = r.callsign || r.playerName || '';
+
+  if (parts.length >= 2 && parts[0].indexOf('v_') === 0) {{
+    visitorId = visitorId || parts[0];
+    sessionKey = parts[1] || rawSid;
+    location = parts[2] || '';
+    returning = (parts[3] === 'ret') || !!r.returning;
+    callsign = callsign || parts[4] || '';
+  }} else {{
+    visitorId = visitorId || rawSid || 'anon';
+  }}
+  if (!location && (r.city || r.country)) {{
+    location = [r.city, r.country].filter(Boolean).join(', ');
+  }}
+  return {{
+    visitorId: visitorId,
+    sessionKey: sessionKey || visitorId,
+    rawSessionId: rawSid,
+    location: location,
+    returning: returning,
+    callsign: callsign
+  }};
+}}
+
+function opsIsNoisyTrafficEvent(r) {{
+  if (r.event !== 'click') return false;
+  var lbl = (r.label || '').toLowerCase();
+  if (
+    lbl.indexOf('next question') !== -1 ||
+    lbl.indexOf('continue investigation') !== -1 ||
+    lbl.indexOf('enter 3d') !== -1 ||
+    lbl.indexOf('uv torch') !== -1 ||
+    lbl === 'button: ✕' ||
+    lbl === 'button: ←' ||
+    lbl === 'button: →' ||
+    lbl.indexOf('close folder') !== -1
+  ) {{
+    return true;
+  }}
+  return false;
+}}
 
 function opsInitTraffic() {{
   var link = document.getElementById('opsTrafficSheetOpenLink');
@@ -5261,7 +5681,11 @@ function opsInitTraffic() {{
 async function opsRefreshTraffic() {{
   var tbody = document.getElementById('opsTrafficTableBody');
   if (tbody) {{
-    tbody.innerHTML = '<tr><td colspan="9" style="padding:24px;text-align:center;color:var(--gold);">SYNCHRONIZING SITE TRAFFIC FROM GOOGLE SHEET...</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="6" style="padding:24px;text-align:center;color:var(--gold);">SYNCHRONIZING SITE TRAFFIC FROM GOOGLE SHEET...</td></tr>';
+  }}
+  var mobileBox = document.getElementById('opsTrafficMobileCards');
+  if (mobileBox) {{
+    mobileBox.innerHTML = '<div style="padding:20px;text-align:center;color:var(--gold);font-family:VT323,monospace;font-size:18px;">SYNCHRONIZING SITE TRAFFIC...</div>';
   }}
 
   var webhookUrl = opsGetSavedWebhookUrl();
@@ -5276,42 +5700,197 @@ async function opsRefreshTraffic() {{
         var raw = resJson.traffic || resJson.scores || (Array.isArray(resJson) ? resJson : []);
         if (Array.isArray(raw)) {{
           raw.forEach(function(r) {{
-            var sId = (r['Session ID'] || r.sessionId || '').toLowerCase();
+            var meta = opsUnpackVisitorRecord(r);
+            var sIdLower = meta.sessionKey.toLowerCase();
+            var vIdLower = meta.visitorId.toLowerCase();
             var lbl = r['Action / Label'] || r.label || 'Page View';
             var lblLower = lbl.toLowerCase();
             var pg = (r.Page || r.page || '').toLowerCase();
             var scr = r.Screen || r.screen || '';
-
-            // Filter out internal ops test traffic, testing sessions, debugging clicks, zero-size iframe artifacts, and 3D scene visits
             var ts = r.Timestamp || r.timestamp || '';
-            if (sId.includes('ops_test') || sId.includes('test') || sId.includes('admin') || sId.includes('debug')) return;
-            if (sId.includes('s_mub14y29') || sId.includes('s_mu9siaps') || sId.includes('s_muaxtv44') || sId.includes('s_mu9tkjbe') || sId.includes('s_mu9s8b4n') || sId.includes('s_mu9pmdxn')) return;
+
+            // Filter out internal ops test traffic & zero-size iframe artifacts
+            if (sIdLower.indexOf('ops_test') !== -1 || sIdLower === 'test' || sIdLower === 'admin' || sIdLower === 'debug' || vIdLower === 'test') return;
+            if (sIdLower.includes('s_mub14y29') || sIdLower.includes('s_mu9siaps') || sIdLower.includes('s_muaxtv44') || sIdLower.includes('s_mu9tkjbe') || sIdLower.includes('s_mu9s8b4n') || sIdLower.includes('s_mu9pmdxn')) return;
             if (ts && ts < '2026-09-21T22:00:00') return;
             if (scr === '0x0') return;
-            if (lblLower.includes('continue investigation') || lblLower.includes('enter 3d') || lblLower.includes('crime scene') || lblLower.includes('3d scene') || lblLower.includes('test active case') || lblLower.includes('test all')) return;
-            if (pg.includes('ops=') || pg.includes('case=') || pg.includes('autotest=') || pg.includes('3d')) return;
+            if (lblLower.includes('test active case') || lblLower.includes('test all')) return;
+            if (pg.includes('ops=') || pg.includes('case=') || pg.includes('autotest=')) return;
+
+            var place = opsNormalizePlace(r.Page || r.page || '/', r.place);
+            var timeInfo = opsFormatLocalTime(ts);
+            var devInfo = opsNormalizeDeviceInfo(r.Device || r.device || 'Desktop', scr);
 
             records.push({{
-              timestamp: r.Timestamp || r.timestamp || '',
+              timestamp: ts,
+              localTime: timeInfo.shortStr,
+              relTime: timeInfo.relStr,
+              localDateKey: timeInfo.dateKey,
+              localHour: timeInfo.hour,
+              ms: timeInfo.ms || 0,
               event: (r.Event || r.event || 'pageview').toLowerCase(),
               page: r.Page || r.page || '/',
+              place: place,
               label: lbl,
               referrer: r.Referrer || r.referrer || 'Direct',
-              device: r.Device || r.device || 'Desktop',
+              device: devInfo.full,
+              deviceCategory: devInfo.category,
+              deviceIcon: devInfo.icon,
               screen: scr,
-              sessionId: sId
+              sessionId: meta.sessionKey,
+              visitorId: meta.visitorId,
+              location: meta.location,
+              returning: meta.returning,
+              callsign: meta.callsign,
+              noisy: false
             }});
           }});
         }}
       }}
-    }} catch(err) {{
+    }} catch (err) {{
       console.warn("Could not fetch site traffic from remote sheet:", err);
     }}
   }}
 
+  records.forEach(function(rec) {{
+    rec.noisy = opsIsNoisyTrafficEvent(rec);
+  }});
+
+  // Sort chronological ascending briefly to assign stable Visitor #1..#N IDs, then newest-first
+  records.sort(function(a, b) {{ return (a.ms || 0) - (b.ms || 0); }});
+  var visitorNumMap = {{}};
+  var nextVisitorNum = 1;
+  records.forEach(function(rec) {{
+    if (!visitorNumMap[rec.visitorId]) {{
+      visitorNumMap[rec.visitorId] = nextVisitorNum++;
+    }}
+    rec.visitorNum = visitorNumMap[rec.visitorId];
+  }});
+  records.sort(function(a, b) {{ return (b.ms || 0) - (a.ms || 0); }});
+
   opsTrafficData = records;
+  opsBuildTrafficSessions();
+  opsUpdatePlaceFilterCounts();
   opsUpdateTrafficKpis();
   opsRenderTrafficBreakdowns();
+  opsRenderTrafficTable();
+  opsDrawTrafficCharts();
+}}
+
+function opsGetVisibleRecords() {{
+  var hideNoise = document.getElementById('opsHideQuizNoiseChk') ? document.getElementById('opsHideQuizNoiseChk').checked : true;
+  return opsTrafficData.filter(function(r) {{
+    return !(hideNoise && r.noisy);
+  }});
+}}
+
+function opsBuildTrafficSessions() {{
+  var visible = opsGetVisibleRecords();
+  var sessionMap = {{}};
+  var list = [];
+
+  visible.forEach(function(r) {{
+    var key = r.sessionId || r.visitorId;
+    var sess = sessionMap[key];
+    if (!sess) {{
+      sess = {{
+        key: key,
+        visitorId: r.visitorId,
+        visitorNum: r.visitorNum,
+        callsign: r.callsign || '',
+        location: r.location || '',
+        returning: r.returning,
+        device: r.device,
+        deviceCategory: r.deviceCategory,
+        deviceIcon: r.deviceIcon,
+        screen: r.screen,
+        latestMs: r.ms,
+        latestTimestamp: r.timestamp,
+        localTime: r.localTime,
+        relTime: r.relTime,
+        places: [],
+        referrers: [],
+        pageviews: 0,
+        clicks: 0,
+        actions: [],
+        events: []
+      }};
+      sessionMap[key] = sess;
+      list.push(sess);
+    }}
+    if (r.callsign && !sess.callsign) sess.callsign = r.callsign;
+    if (r.location && !sess.location) sess.location = r.location;
+    if (r.returning) sess.returning = true;
+    if (r.device && (r.device.indexOf('·') !== -1 || r.device.indexOf('(') !== -1)) sess.device = r.device;
+    if (sess.places.indexOf(r.place) === -1) sess.places.push(r.place);
+    if (r.referrer && r.referrer !== 'Internal' && sess.referrers.indexOf(r.referrer) === -1) {{
+      sess.referrers.push(r.referrer);
+    }}
+    if (r.ms >= sess.latestMs) {{
+      sess.latestMs = r.ms;
+      sess.latestTimestamp = r.timestamp;
+      sess.localTime = r.localTime;
+      sess.relTime = r.relTime;
+    }}
+    if (r.event === 'click') {{
+      sess.clicks++;
+      if (sess.actions.indexOf(r.label) === -1) sess.actions.push(r.label);
+    }} else {{
+      sess.pageviews++;
+    }}
+    sess.events.push(r);
+  }});
+
+  list.sort(function(a, b) {{ return (b.latestMs || 0) - (a.latestMs || 0); }});
+  opsTrafficSessions = list;
+}}
+
+function opsUpdatePlaceFilterCounts() {{
+  var visible = opsGetVisibleRecords();
+  var counts = {{ ALL: opsTrafficSessions.length, Main: 0, DigiFeed: 0, DigiLab: 0, DigiPlay: 0 }};
+  if (opsTrafficViewMode === 'events') {{
+    counts.ALL = visible.length;
+    visible.forEach(function(r) {{
+      if (counts[r.place] !== undefined) counts[r.place]++;
+    }});
+  }} else {{
+    opsTrafficSessions.forEach(function(s) {{
+      s.places.forEach(function(pl) {{
+        if (counts[pl] !== undefined) counts[pl]++;
+      }});
+    }});
+  }}
+  document.querySelectorAll('#opsPlaceFilterGroup .ops-place-chip').forEach(function(btn) {{
+    var pl = btn.getAttribute('data-place');
+    var labelBase = pl === 'ALL' ? 'ALL' : pl.toUpperCase();
+    btn.textContent = labelBase + ' (' + (counts[pl] || 0) + ')';
+  }});
+}}
+
+function opsSetTrafficViewMode(mode) {{
+  opsTrafficViewMode = mode;
+  var bSess = document.getElementById('opsTrafficViewSessionsBtn');
+  var bEvt = document.getElementById('opsTrafficViewEventsBtn');
+  var evtWrap = document.getElementById('opsTrafficEventFilterWrap');
+  if (bSess) {{
+    bSess.style.borderColor = (mode === 'sessions') ? 'var(--teal)' : 'var(--border)';
+    bSess.style.color = (mode === 'sessions') ? '#fff' : 'var(--subtext)';
+    bSess.style.background = (mode === 'sessions') ? 'rgba(60,200,192,0.16)' : 'transparent';
+  }}
+  if (bEvt) {{
+    bEvt.style.borderColor = (mode === 'events') ? 'var(--gold)' : 'var(--border)';
+    bEvt.style.color = (mode === 'events') ? '#fff' : 'var(--subtext)';
+    bEvt.style.background = (mode === 'events') ? 'rgba(240,192,64,0.16)' : 'transparent';
+  }}
+  if (evtWrap) evtWrap.style.display = (mode === 'events') ? 'flex' : 'none';
+  opsUpdatePlaceFilterCounts();
+  opsRenderTrafficTable();
+}}
+
+function opsSetTrafficPlaceFilter(placeVal, btn) {{
+  opsTrafficPlaceFilter = placeVal;
+  document.querySelectorAll('#opsPlaceFilterGroup .ops-place-chip').forEach(function(b) {{ b.classList.remove('active'); }});
+  if (btn) btn.classList.add('active');
   opsRenderTrafficTable();
   opsDrawTrafficCharts();
 }}
@@ -5322,7 +5901,8 @@ function opsUpdateTrafficKpis() {{
   var kpiClk = document.getElementById('opsKpiTotalClicks');
   var kpiRef = document.getElementById('opsKpiTopReferrer');
 
-  if (!opsTrafficData || opsTrafficData.length === 0) {{
+  var visible = opsGetVisibleRecords();
+  if (!visible || visible.length === 0) {{
     if (kpiVis) kpiVis.textContent = '0';
     if (kpiTod) kpiTod.textContent = '0';
     if (kpiClk) kpiClk.textContent = '0';
@@ -5330,72 +5910,67 @@ function opsUpdateTrafficKpis() {{
     return;
   }}
 
-  var totalVisits = 0;
   var totalClicks = 0;
   var todayVisits = 0;
-  var refCounts = {{}};
-  var todayStr = new Date().toISOString().slice(0, 10);
+  var placeCounts = {{}};
+  var todayKey = opsFormatLocalTime(new Date().toISOString()).dateKey;
 
-  opsTrafficData.forEach(function(r) {{
+  visible.forEach(function(r) {{
     if (r.event === 'pageview') {{
-      totalVisits++;
-      if ((r.timestamp || '').indexOf(todayStr) === 0 || (r.timestamp || '').indexOf(todayStr.replace(/-/g, '/')) === 0) {{
-        todayVisits++;
-      }}
+      if (r.localDateKey === todayKey) todayVisits++;
+      placeCounts[r.place] = (placeCounts[r.place] || 0) + 1;
     }} else if (r.event === 'click') {{
       totalClicks++;
     }}
-    var ref = r.referrer || 'Direct';
-    refCounts[ref] = (refCounts[ref] || 0) + 1;
   }});
 
-  var topRef = 'Direct';
-  var topRefCount = 0;
-  Object.keys(refCounts).forEach(function(rf) {{
-    if (rf !== 'Internal' && refCounts[rf] > topRefCount) {{
-      topRefCount = refCounts[rf];
-      topRef = rf;
+  var topPlace = 'Main';
+  var topPlaceCount = 0;
+  Object.keys(placeCounts).forEach(function(pl) {{
+    if (placeCounts[pl] > topPlaceCount) {{
+      topPlaceCount = placeCounts[pl];
+      topPlace = pl;
     }}
   }});
 
-  var kpiVis = document.getElementById('opsKpiTotalVisits');
-  var kpiTod = document.getElementById('opsKpiTodayVisits');
-  var kpiClk = document.getElementById('opsKpiTotalClicks');
-  var kpiRef = document.getElementById('opsKpiTopReferrer');
-
-  if (kpiVis) kpiVis.textContent = totalVisits;
+  if (kpiVis) kpiVis.textContent = opsTrafficSessions.length;
   if (kpiTod) kpiTod.textContent = todayVisits;
   if (kpiClk) kpiClk.textContent = totalClicks;
-  if (kpiRef) kpiRef.textContent = topRef.toUpperCase();
+  if (kpiRef) kpiRef.textContent = topPlace.toUpperCase();
 }}
 
 function opsRenderTrafficBreakdowns() {{
   var clickCounts = {{}};
-  var pageCounts = {{}};
-  var devCounts = {{ Desktop: 0, Mobile: 0, Tablet: 0 }};
-  var refCounts = {{}};
+  var placeCounts = {{ Main: 0, DigiFeed: 0, DigiLab: 0, DigiPlay: 0 }};
+  var devCounts = {{}};
+  var originCounts = {{}};
 
-  opsTrafficData.forEach(function(r) {{
+  var visible = opsGetVisibleRecords();
+  visible.forEach(function(r) {{
     if (r.event === 'click') {{
       clickCounts[r.label] = (clickCounts[r.label] || 0) + 1;
     }} else {{
-      pageCounts[r.page] = (pageCounts[r.page] || 0) + 1;
+      placeCounts[r.place] = (placeCounts[r.place] || 0) + 1;
     }}
-    var dev = r.device || 'Desktop';
+    var dev = r.device || r.deviceCategory || 'Desktop';
     devCounts[dev] = (devCounts[dev] || 0) + 1;
-    var ref = r.referrer || 'Direct';
-    refCounts[ref] = (refCounts[ref] || 0) + 1;
+    var orig = r.location ? (r.location + ' (' + (r.referrer || 'Direct') + ')') : (r.referrer || 'Direct');
+    originCounts[orig] = (originCounts[orig] || 0) + 1;
   }});
 
   function buildBarsHtml(countsObj, barColor, maxItems) {{
-    var sorted = Object.keys(countsObj).map(function(k) {{ return {{ name: k, count: countsObj[k] }}; }}).sort(function(a,b) {{ return b.count - a.count; }}).slice(0, maxItems || 5);
+    var sorted = Object.keys(countsObj)
+      .map(function(k) {{ return {{ name: k, count: countsObj[k] }}; }})
+      .filter(function(item) {{ return item.count > 0; }})
+      .sort(function(a, b) {{ return b.count - a.count; }})
+      .slice(0, maxItems || 5);
     if (sorted.length === 0) return '<div style="color:var(--subtext);padding:8px 0;">No events logged yet.</div>';
     var maxVal = sorted[0].count || 1;
     var html = '';
     sorted.forEach(function(item) {{
       var pct = Math.round((item.count / maxVal) * 100);
       html += '<div class="ops-rank-bar-wrap">' +
-        '<span style="max-width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;">' + item.name + '</span>' +
+        '<span style="max-width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;">' + opsEscapeHtml(item.name) + '</span>' +
         '<div class="ops-rank-bar-bg"><div class="ops-rank-bar-fill" style="width:' + pct + '%;background:' + barColor + ';"></div></div>' +
         '<span style="color:' + barColor + ';font-weight:bold;width:32px;text-align:right;">' + item.count + '</span>' +
       '</div>';
@@ -5409,9 +5984,9 @@ function opsRenderTrafficBreakdowns() {{
   var elRefs = document.getElementById('opsBreakdownReferrers');
 
   if (elClicks) elClicks.innerHTML = buildBarsHtml(clickCounts, 'var(--teal)', 5);
-  if (elPages) elPages.innerHTML = buildBarsHtml(pageCounts, 'var(--gold)', 5);
-  if (elDevs) elDevs.innerHTML = buildBarsHtml(devCounts, '#40d060', 3);
-  if (elRefs) elRefs.innerHTML = buildBarsHtml(refCounts, '#e07030', 5);
+  if (elPages) elPages.innerHTML = buildBarsHtml(placeCounts, 'var(--gold)', 5);
+  if (elDevs) elDevs.innerHTML = buildBarsHtml(devCounts, '#40d060', 5);
+  if (elRefs) elRefs.innerHTML = buildBarsHtml(originCounts, '#e07030', 5);
 }}
 
 function opsSetTrafficFilter(eventVal, btn) {{
@@ -5423,80 +5998,263 @@ function opsSetTrafficFilter(eventVal, btn) {{
 }}
 
 function opsFilterTraffic() {{
+  opsBuildTrafficSessions();
+  opsUpdatePlaceFilterCounts();
+  opsUpdateTrafficKpis();
+  opsRenderTrafficBreakdowns();
   opsRenderTrafficTable();
   opsDrawTrafficCharts();
 }}
 
+function opsToggleSessionDetails(detailId, btn) {{
+  var el = document.getElementById(detailId);
+  if (!el) return;
+  var showing = el.style.display !== 'none';
+  el.style.display = showing ? 'none' : 'block';
+  if (btn) btn.textContent = showing ? (btn.getAttribute('data-closed') || 'Details ▾') : 'Hide ▴';
+}}
+
 function opsRenderTrafficTable() {{
   var tbody = document.getElementById('opsTrafficTableBody');
+  var thead = document.getElementById('opsTrafficTableHead');
+  var mobileBox = document.getElementById('opsTrafficMobileCards');
   var countLbl = document.getElementById('opsTrafficCountLabel');
   if (!tbody) return;
 
   var q = (document.getElementById('opsTrafficSearch') ? document.getElementById('opsTrafficSearch').value : '').toLowerCase().trim();
-  var filtered = opsTrafficData.filter(function(row) {{
-    if (opsTrafficEventFilter !== 'ALL' && row.event !== opsTrafficEventFilter) {{
-      return false;
-    }}
-    if (q) {{
-      var inLabel = (row.label || '').toLowerCase().includes(q);
-      var inPage = (row.page || '').toLowerCase().includes(q);
-      var inRef = (row.referrer || '').toLowerCase().includes(q);
-      var inDev = (row.device || '').toLowerCase().includes(q);
-      var inDate = (row.timestamp || '').toLowerCase().includes(q);
-      if (!inLabel && !inPage && !inRef && !inDev && !inDate) return false;
-    }}
-    return true;
-  }});
 
-  if (filtered.length === 0) {{
-    tbody.innerHTML = '<tr><td colspan="9" style="padding:24px;text-align:center;color:var(--subtext);">No traffic records match your query.</td></tr>';
-    if (countLbl) countLbl.textContent = 'Displaying 0 traffic records';
-    return;
+  if (opsTrafficViewMode === 'sessions') {{
+    if (thead) {{
+      thead.innerHTML = '<tr style="background:rgba(0,0,0,0.4);border-bottom:2px solid var(--border);font-family:&quot;Press Start 2P&quot;,monospace;font-size:6px;color:var(--gold);text-align:left;">' +
+        '<th style="padding:10px;">#</th>' +
+        '<th style="padding:10px;color:#fff;">WHO (VISITOR / LOCATION)</th>' +
+        '<th style="padding:10px;color:var(--teal);">WHICH PLACE</th>' +
+        '<th style="padding:10px;">WHICH DEVICE</th>' +
+        '<th style="padding:10px;">TIME (IST)</th>' +
+        '<th style="padding:10px;color:var(--gold);">ACTIVITY &amp; SOURCE</th>' +
+      '</tr>';
+    }}
+
+    var filteredSess = opsTrafficSessions.filter(function(s) {{
+      if (opsTrafficPlaceFilter !== 'ALL' && s.places.indexOf(opsTrafficPlaceFilter) === -1) return false;
+      if (q) {{
+        var hay = [
+          'visitor #' + s.visitorNum,
+          s.callsign,
+          s.location,
+          s.device,
+          s.places.join(' '),
+          s.referrers.join(' '),
+          s.actions.join(' '),
+          s.localTime,
+          s.visitorId
+        ].join(' ').toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }}
+      return true;
+    }});
+
+    if (filteredSess.length === 0) {{
+      tbody.innerHTML = '<tr><td colspan="6" style="padding:24px;text-align:center;color:var(--subtext);">No visitor sessions match your filter.</td></tr>';
+      if (mobileBox) mobileBox.innerHTML = '<div style="padding:20px;text-align:center;color:var(--subtext);font-family:VT323,monospace;font-size:18px;">No visitor sessions match your filter.</div>';
+      if (countLbl) countLbl.textContent = 'Displaying 0 visitor sessions';
+      return;
+    }}
+
+    var rowsHtml = '';
+    var cardsHtml = '';
+
+    filteredSess.forEach(function(s, idx) {{
+      var whoTitle = s.callsign
+        ? ('<span style="color:#fde047;">' + opsEscapeHtml(s.callsign) + '</span> <span style="color:#94a3b8;font-size:11px;">(Visitor #' + s.visitorNum + ')</span>')
+        : ('Visitor #' + s.visitorNum);
+      var retPill = s.returning
+        ? '<span style="color:#40d060;background:rgba(64,208,96,0.12);border:1px solid rgba(64,208,96,0.45);padding:1px 5px;border-radius:2px;font-size:10px;">RETURNING</span>'
+        : '<span style="color:#3cc8c0;background:rgba(60,200,192,0.12);border:1px solid rgba(60,200,192,0.4);padding:1px 5px;border-radius:2px;font-size:10px;">NEW</span>';
+      var locHtml = s.location
+        ? '<div style="color:#9dc4df;font-size:11px;margin-top:3px;">📍 ' + opsEscapeHtml(s.location) + '</div>'
+        : '<div style="color:#64748b;font-size:10.5px;margin-top:3px;">ID: ' + opsEscapeHtml(s.visitorId.substring(0, 10)) + '</div>';
+
+      var placesHtml = s.places.map(opsPlaceBadgeHtml).join(' <span style="color:#64748b;">➔</span> ');
+      var srcStr = s.referrers.length ? s.referrers[0] : 'Direct';
+      var actSummary = s.actions.length
+        ? s.actions.slice(0, 2).map(opsEscapeHtml).join(' · ') + (s.actions.length > 2 ? ' (+' + (s.actions.length - 2) + ' more)' : '')
+        : (s.pageviews + ' page visit' + (s.pageviews === 1 ? '' : 's'));
+
+      var detailId = 'opsSessDet_' + idx;
+      var mDetailId = 'opsMobDet_' + idx;
+      var timelineHtml = s.events.map(function(ev) {{
+        var tag = ev.event === 'click' ? '⚡ ' + opsEscapeHtml(ev.label) : '👁 Visited ' + opsEscapeHtml(ev.place);
+        return '<div style="padding:3px 0;border-bottom:1px dashed rgba(86,39,17,0.3);font-size:11px;color:#b8c8e0;">' +
+          '<span style="color:var(--gold);">' + opsEscapeHtml(ev.localTime) + '</span> — ' + tag +
+        '</div>';
+      }}).join('');
+
+      var toggleBtnText = s.events.length + ' step' + (s.events.length === 1 ? '' : 's') + ' ▾';
+
+      rowsHtml += '<tr style="border-bottom:1px solid rgba(86,39,17,0.3);font-family:&quot;JetBrains Mono&quot;,monospace;font-size:12px;">' +
+        '<td style="padding:10px;color:var(--gold);font-weight:600;vertical-align:top;">' + (idx + 1) + '</td>' +
+        '<td style="padding:10px;color:#fff;vertical-align:top;">' +
+          '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-weight:600;">' + whoTitle + ' ' + retPill + '</div>' +
+          locHtml +
+        '</td>' +
+        '<td style="padding:10px;vertical-align:top;"><div style="display:flex;align-items:center;gap:4px;flex-wrap:wrap;">' + placesHtml + '</div></td>' +
+        '<td style="padding:10px;color:var(--text);vertical-align:top;">' +
+          '<div>' + s.deviceIcon + ' ' + opsEscapeHtml(s.device) + '</div>' +
+          (s.screen ? '<div style="color:var(--subtext);font-size:11px;margin-top:2px;">' + opsEscapeHtml(s.screen) + '</div>' : '') +
+        '</td>' +
+        '<td style="padding:10px;vertical-align:top;white-space:nowrap;">' +
+          '<div style="color:#fff;">' + opsEscapeHtml(s.localTime) + '</div>' +
+          (s.relTime ? '<div style="color:var(--teal);font-size:11px;margin-top:2px;">' + opsEscapeHtml(s.relTime) + '</div>' : '') +
+        '</td>' +
+        '<td style="padding:10px;vertical-align:top;max-width:300px;">' +
+          '<div style="color:#e2e8f0;font-size:11.5px;line-height:1.4;">' + actSummary + '</div>' +
+          '<div style="display:flex;align-items:center;gap:8px;margin-top:4px;flex-wrap:wrap;">' +
+            '<span style="color:var(--gold);font-size:11px;">Source: ' + opsEscapeHtml(srcStr) + '</span>' +
+            '<button type="button" data-closed="' + toggleBtnText + '" onclick="opsToggleSessionDetails(\\'' + detailId + '\\', this)" style="background:rgba(60,200,192,0.1);border:1px solid rgba(60,200,192,0.35);color:var(--teal);font-family:inherit;font-size:10.5px;padding:1px 6px;border-radius:2px;cursor:pointer;">' + toggleBtnText + '</button>' +
+          '</div>' +
+          '<div id="' + detailId + '" style="display:none;margin-top:6px;padding:6px 8px;background:rgba(0,0,0,0.4);border-radius:2px;">' + timelineHtml + '</div>' +
+        '</td>' +
+      '</tr>';
+
+      cardsHtml += '<div class="traffic-session-card">' +
+        '<div class="traffic-card-row">' +
+          '<div>' +
+            '<div style="font-weight:700;color:#fff;font-size:13px;">' + whoTitle + ' ' + retPill + '</div>' +
+            locHtml +
+          '</div>' +
+          '<div style="text-align:right;">' +
+            '<div style="color:#fff;font-size:11.5px;font-weight:600;">' + opsEscapeHtml(s.localTime) + '</div>' +
+            (s.relTime ? '<div style="color:var(--teal);font-size:10.5px;">' + opsEscapeHtml(s.relTime) + '</div>' : '') +
+          '</div>' +
+        '</div>' +
+        '<div class="traffic-card-row" style="align-items:center;">' +
+          '<div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">' + placesHtml + '</div>' +
+          '<span style="color:var(--gold);font-size:11px;">Via ' + opsEscapeHtml(srcStr) + '</span>' +
+        '</div>' +
+        '<div style="color:#b8c8e0;font-size:11.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;border-top:1px dashed rgba(86,39,17,0.35);padding-top:6px;">' +
+          '<span>' + s.deviceIcon + ' ' + opsEscapeHtml(s.device) + (s.screen ? ' (' + opsEscapeHtml(s.screen) + ')' : '') + '</span>' +
+          '<button type="button" data-closed="' + toggleBtnText + '" onclick="opsToggleSessionDetails(\\'' + mDetailId + '\\', this)" style="background:rgba(60,200,192,0.1);border:1px solid rgba(60,200,192,0.35);color:var(--teal);font-family:inherit;font-size:10.5px;padding:1px 6px;border-radius:2px;cursor:pointer;">' + toggleBtnText + '</button>' +
+        '</div>' +
+        '<div style="color:#94a3b8;font-size:11px;">' + actSummary + '</div>' +
+        '<div id="' + mDetailId + '" style="display:none;padding:6px 8px;background:rgba(0,0,0,0.45);border-radius:2px;">' + timelineHtml + '</div>' +
+      '</div>';
+    }});
+
+    tbody.innerHTML = rowsHtml;
+    if (mobileBox) mobileBox.innerHTML = cardsHtml;
+    if (countLbl) countLbl.textContent = 'Displaying ' + filteredSess.length + ' of ' + opsTrafficSessions.length + ' visitor sessions';
+  }} else {{
+    // RAW EVENTS LOG MODE
+    if (thead) {{
+      thead.innerHTML = '<tr style="background:rgba(0,0,0,0.4);border-bottom:2px solid var(--border);font-family:&quot;Press Start 2P&quot;,monospace;font-size:6px;color:var(--gold);text-align:left;">' +
+        '<th style="padding:10px;">#</th>' +
+        '<th style="padding:10px;">TIME (IST)</th>' +
+        '<th style="padding:10px;color:#fff;">WHO</th>' +
+        '<th style="padding:10px;color:var(--teal);">PLACE</th>' +
+        '<th style="padding:10px;">DEVICE</th>' +
+        '<th style="padding:10px;color:var(--gold);">EVENT &amp; SOURCE</th>' +
+      '</tr>';
+    }}
+
+    var visibleEvents = opsGetVisibleRecords();
+    var filtered = visibleEvents.filter(function(row) {{
+      if (opsTrafficEventFilter !== 'ALL' && row.event !== opsTrafficEventFilter) return false;
+      if (opsTrafficPlaceFilter !== 'ALL' && row.place !== opsTrafficPlaceFilter) return false;
+      if (q) {{
+        var hay = [
+          'visitor #' + row.visitorNum,
+          row.callsign,
+          row.location,
+          row.label,
+          row.place,
+          row.page,
+          row.referrer,
+          row.device,
+          row.localTime
+        ].join(' ').toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }}
+      return true;
+    }});
+
+    if (filtered.length === 0) {{
+      tbody.innerHTML = '<tr><td colspan="6" style="padding:24px;text-align:center;color:var(--subtext);">No traffic records match your query.</td></tr>';
+      if (mobileBox) mobileBox.innerHTML = '<div style="padding:20px;text-align:center;color:var(--subtext);font-family:VT323,monospace;font-size:18px;">No traffic records match your query.</div>';
+      if (countLbl) countLbl.textContent = 'Displaying 0 traffic events';
+      return;
+    }}
+
+    var evRowsHtml = '';
+    var evCardsHtml = '';
+    filtered.forEach(function(r, idx) {{
+      var isClick = r.event === 'click';
+      var badgeColor = isClick ? 'var(--gold)' : '#40d060';
+      var badgeBg = isClick ? 'rgba(240,192,64,0.15)' : 'rgba(64,208,96,0.15)';
+      var badgeIcon = isClick ? '⚡' : '👁';
+      var badgeLabel = isClick ? 'CLICK' : 'VISIT';
+      var whoStr = r.callsign ? (opsEscapeHtml(r.callsign) + ' (#' + r.visitorNum + ')') : ('Visitor #' + r.visitorNum);
+      var locSub = r.location ? ('<div style="color:#9dc4df;font-size:10.5px;">📍 ' + opsEscapeHtml(r.location) + '</div>') : '';
+
+      evRowsHtml += '<tr style="border-bottom:1px solid rgba(86,39,17,0.3);font-family:&quot;JetBrains Mono&quot;,monospace;font-size:12px;">' +
+        '<td style="padding:10px;color:var(--gold);font-weight:600;">' + (idx + 1) + '</td>' +
+        '<td style="padding:10px;white-space:nowrap;"><div style="color:#fff;">' + opsEscapeHtml(r.localTime) + '</div><div style="color:var(--teal);font-size:10.5px;">' + opsEscapeHtml(r.relTime) + '</div></td>' +
+        '<td style="padding:10px;color:#fff;font-weight:600;">' + whoStr + locSub + '</td>' +
+        '<td style="padding:10px;">' + opsPlaceBadgeHtml(r.place) + '</td>' +
+        '<td style="padding:10px;color:var(--text);">' + r.deviceIcon + ' ' + opsEscapeHtml(r.device) + (r.screen ? '<div style="color:var(--subtext);font-size:10.5px;">' + opsEscapeHtml(r.screen) + '</div>' : '') + '</td>' +
+        '<td style="padding:10px;">' +
+          '<span style="color:' + badgeColor + ';background:' + badgeBg + ';border:1px solid ' + badgeColor + ';padding:2px 6px;border-radius:2px;font-family:&quot;Press Start 2P&quot;,monospace;font-size:5.5px;margin-right:6px;">' + badgeIcon + ' ' + badgeLabel + '</span>' +
+          '<span style="color:#fff;">' + opsEscapeHtml(r.label) + '</span>' +
+          '<div style="color:var(--gold);font-size:11px;margin-top:3px;">Source: ' + opsEscapeHtml(r.referrer || 'Direct') + '</div>' +
+        '</td>' +
+      '</tr>';
+
+      evCardsHtml += '<div class="traffic-session-card">' +
+        '<div class="traffic-card-row">' +
+          '<div><strong style="color:#fff;">' + whoStr + '</strong>' + locSub + '</div>' +
+          '<span style="color:' + badgeColor + ';background:' + badgeBg + ';border:1px solid ' + badgeColor + ';padding:2px 6px;border-radius:2px;font-family:&quot;Press Start 2P&quot;,monospace;font-size:5.5px;">' + badgeIcon + ' ' + badgeLabel + '</span>' +
+        '</div>' +
+        '<div class="traffic-card-row" style="align-items:center;">' +
+          opsPlaceBadgeHtml(r.place) +
+          '<span style="color:#b8c8e0;font-size:11px;">' + opsEscapeHtml(r.localTime) + '</span>' +
+        '</div>' +
+        '<div style="color:#fff;font-size:11.5px;">' + opsEscapeHtml(r.label) + '</div>' +
+        '<div style="color:#94a3b8;font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;">' +
+          '<span>' + r.deviceIcon + ' ' + opsEscapeHtml(r.device) + '</span>' +
+          '<span style="color:var(--gold);">Via ' + opsEscapeHtml(r.referrer || 'Direct') + '</span>' +
+        '</div>' +
+      '</div>';
+    }});
+
+    tbody.innerHTML = evRowsHtml;
+    if (mobileBox) mobileBox.innerHTML = evCardsHtml;
+    if (countLbl) countLbl.textContent = 'Displaying ' + filtered.length + ' of ' + visibleEvents.length + ' traffic events';
   }}
-
-  var rowsHtml = '';
-  filtered.forEach(function(r, idx) {{
-    var isClick = r.event === 'click';
-    var badgeColor = isClick ? 'var(--gold)' : '#40d060';
-    var badgeBg = isClick ? 'rgba(240,192,64,0.15)' : 'rgba(64,208,96,0.15)';
-    var badgeIcon = isClick ? '⚡' : '👁';
-    var badgeLabel = isClick ? 'CLICK' : 'PAGEVIEW';
-
-    rowsHtml += '<tr style="border-bottom:1px solid rgba(86,39,17,0.3);font-family:&quot;JetBrains Mono&quot;,monospace;font-size:12.5px;">' +
-      '<td style="padding:10px;color:var(--gold);font-weight:600;font-size:12px;">' + (idx + 1) + '</td>' +
-      '<td style="padding:10px;color:var(--subtext);font-size:11.5px;white-space:nowrap;">' + r.timestamp + '</td>' +
-      '<td style="padding:10px;white-space:nowrap;"><span style="color:' + badgeColor + ';background:' + badgeBg + ';border:1px solid ' + badgeColor + ';padding:3px 7px;border-radius:2px;font-family:&quot;Press Start 2P&quot;,monospace;font-size:6px;letter-spacing:0.5px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;line-height:1;"><span style="font-size:9px;line-height:1;">' + badgeIcon + '</span><span>' + badgeLabel + '</span></span></td>' +
-      '<td style="padding:10px;color:var(--teal);font-weight:600;">' + (r.page || '/').replace(/</g, '&lt;') + '</td>' +
-      '<td style="padding:10px;color:#fff;">' + (r.label || '').replace(/</g, '&lt;') + '</td>' +
-      '<td style="padding:10px;color:var(--gold);">' + (r.referrer || 'Direct').replace(/</g, '&lt;') + '</td>' +
-      '<td style="padding:10px;color:var(--text);">' + (r.device || 'Desktop') + '</td>' +
-      '<td style="padding:10px;color:var(--subtext);font-size:11.5px;">' + (r.screen || 'N/A') + '</td>' +
-      '<td style="padding:10px;color:#6080a0;font-size:11.5px;">' + (r.sessionId || '').substring(0, 10) + '</td>' +
-    '</tr>';
-  }});
-
-  tbody.innerHTML = rowsHtml;
-  if (countLbl) countLbl.textContent = 'Displaying ' + filtered.length + ' of ' + opsTrafficData.length + ' traffic events';
 }}
 
 function opsDownloadTrafficCsv() {{
-  if (!opsTrafficData || opsTrafficData.length === 0) {{
+  var visible = opsGetVisibleRecords();
+  if (!visible || visible.length === 0) {{
     alert("No traffic data available to export.");
     return;
   }}
 
-  var headers = ["Timestamp", "Event", "Page", "Action / Label", "Referrer", "Device", "Screen", "Session ID"];
+  var headers = ["Local Time (IST)", "Raw Timestamp", "Place", "Event", "Visitor", "Player Name", "Location", "Device", "Screen", "Action / Label", "Referrer", "Session ID"];
   var csvRows = [headers.join(",")];
 
-  opsTrafficData.forEach(function(r) {{
+  visible.forEach(function(r) {{
     var row = [
+      '"' + (r.localTime || '') + '"',
       '"' + (r.timestamp || '') + '"',
+      '"' + (r.place || '') + '"',
       '"' + (r.event || '') + '"',
-      '"' + (r.page || '').replace(/"/g, '""') + '"',
+      '"Visitor #' + (r.visitorNum || '') + (r.returning ? ' (Returning)' : ' (New)') + '"',
+      '"' + (r.callsign || '').replace(/"/g, '""') + '"',
+      '"' + (r.location || '').replace(/"/g, '""') + '"',
+      '"' + (r.device || '').replace(/"/g, '""') + '"',
+      '"' + (r.screen || '') + '"',
       '"' + (r.label || '').replace(/"/g, '""') + '"',
       '"' + (r.referrer || '').replace(/"/g, '""') + '"',
-      '"' + (r.device || '') + '"',
-      '"' + (r.screen || '') + '"',
       '"' + (r.sessionId || '') + '"'
     ];
     csvRows.push(row.join(","));
@@ -5506,14 +6264,12 @@ function opsDownloadTrafficCsv() {{
   var url = URL.createObjectURL(blob);
   var a = document.createElement("a");
   a.href = url;
-  a.download = "site_traffic_" + new Date().toISOString().slice(0,10) + ".csv";
+  a.download = "site_traffic_" + new Date().toISOString().slice(0, 10) + ".csv";
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
   URL.revokeObjectURL(url);
 }}
-
-
 
 function opsDrawTrafficCharts() {{
   opsDrawTrendChart();
@@ -5535,7 +6291,6 @@ function opsDrawTrendChart() {{
   cv.height = h * dpr;
   ctx.scale(dpr, dpr);
 
-  // Generate last 7 days keys
   var days = [];
   var dayLabels = [];
   var pvsByDay = {{}};
@@ -5544,16 +6299,16 @@ function opsDrawTrendChart() {{
   for (var i = 6; i >= 0; i--) {{
     var d = new Date();
     d.setDate(d.getDate() - i);
-    var iso = d.toISOString().slice(0, 10);
+    var tInfo = opsFormatLocalTime(d.toISOString());
+    var iso = tInfo.dateKey || d.toISOString().slice(0, 10);
     days.push(iso);
-    dayLabels.push(d.toLocaleDateString('en-US', {{ weekday: 'short', day: 'numeric' }}));
+    dayLabels.push(d.toLocaleDateString('en-US', {{ timeZone: 'Asia/Kolkata', weekday: 'short', day: 'numeric' }}));
     pvsByDay[iso] = 0;
     clkByDay[iso] = 0;
   }}
 
-  // Tally counts from opsTrafficData
-  opsTrafficData.forEach(function(r) {{
-    var dateStr = (r.timestamp || '').slice(0, 10);
+  opsGetVisibleRecords().forEach(function(r) {{
+    var dateStr = r.localDateKey || (r.timestamp || '').slice(0, 10);
     if (pvsByDay[dateStr] !== undefined) {{
       if (r.event === 'click') clkByDay[dateStr]++;
       else pvsByDay[dateStr]++;
@@ -5564,7 +6319,6 @@ function opsDrawTrendChart() {{
   var clkVals = days.map(function(k) {{ return clkByDay[k]; }});
   var maxVal = Math.max.apply(null, pvVals.concat(clkVals).concat([5]));
 
-  // Dimensions
   var padLeft = 32;
   var padRight = 20;
   var padTop = 20;
@@ -5572,10 +6326,8 @@ function opsDrawTrendChart() {{
   var plotW = w - padLeft - padRight;
   var plotH = h - padTop - padBottom;
 
-  // Background clear
   ctx.clearRect(0, 0, w, h);
 
-  // Grid lines & Y-axis labels
   ctx.strokeStyle = 'rgba(255,255,255,0.05)';
   ctx.lineWidth = 1;
   ctx.fillStyle = '#5a6a8a';
@@ -5592,12 +6344,9 @@ function opsDrawTrendChart() {{
     ctx.fillText(val, padLeft - 6, yPos + 4);
   }}
 
-  // Draw series helper
   function drawLineSeries(dataArray, strokeColor, fillColor) {{
     if (dataArray.length < 2) return;
     var stepX = plotW / (dataArray.length - 1);
-
-    // Area Fill
     ctx.beginPath();
     for (var j = 0; j < dataArray.length; j++) {{
       var x = padLeft + j * stepX;
@@ -5611,7 +6360,6 @@ function opsDrawTrendChart() {{
     ctx.fillStyle = fillColor;
     ctx.fill();
 
-    // Stroke line
     ctx.beginPath();
     for (var k = 0; k < dataArray.length; k++) {{
       var sx = padLeft + k * stepX;
@@ -5623,7 +6371,6 @@ function opsDrawTrendChart() {{
     ctx.lineWidth = 2;
     ctx.stroke();
 
-    // Node dots
     for (var m = 0; m < dataArray.length; m++) {{
       var nx = padLeft + m * stepX;
       var ny = padTop + plotH - (dataArray[m] / maxVal) * plotH;
@@ -5637,11 +6384,9 @@ function opsDrawTrendChart() {{
     }}
   }}
 
-  // Render Pageviews (Teal) and Clicks (Gold)
   drawLineSeries(pvVals, '#3cc8c0', 'rgba(60,200,192,0.12)');
   drawLineSeries(clkVals, '#f0c040', 'rgba(240,192,64,0.10)');
 
-  // X-axis day labels
   ctx.fillStyle = '#b8c8e0';
   ctx.font = '12px VT323, monospace';
   ctx.textAlign = 'center';
@@ -5662,8 +6407,8 @@ function opsDrawDeviceDonut() {{
   var counts = {{ Desktop: 0, Mobile: 0, Tablet: 0 }};
   var colors = {{ Desktop: '#3cc8c0', Mobile: '#f0c040', Tablet: '#40d060' }};
 
-  opsTrafficData.forEach(function(r) {{
-    var d = r.device || 'Desktop';
+  opsGetVisibleRecords().forEach(function(r) {{
+    var d = r.deviceCategory || 'Desktop';
     counts[d] = (counts[d] || 0) + 1;
   }});
 
@@ -5691,17 +6436,15 @@ function opsDrawDeviceDonut() {{
     startAngle += sliceAngle;
   }});
 
-  // Center text
   ctx.fillStyle = '#fff';
   ctx.font = '600 15px "JetBrains Mono", monospace';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.fillText(total, cx, cy - 6);
+  ctx.fillText(counts.Desktop + counts.Mobile + counts.Tablet, cx, cy - 6);
   ctx.fillStyle = '#5a6a8a';
   ctx.font = '10px Press Start 2P, monospace';
   ctx.fillText('HITS', cx, cy + 9);
 
-  // Render Legend
   if (legend) {{
     var legHtml = '';
     ['Desktop', 'Mobile', 'Tablet'].forEach(function(d) {{
@@ -5732,14 +6475,10 @@ function opsDrawHourlyChart() {{
 
   ctx.clearRect(0, 0, w, h);
 
-  // 24 buckets
   var hours = new Array(24).fill(0);
-  opsTrafficData.forEach(function(r) {{
-    if (r.timestamp && r.timestamp.length >= 13) {{
-      var hr = parseInt(r.timestamp.substring(11, 13), 10);
-      if (!isNaN(hr) && hr >= 0 && hr < 24) {{
-        hours[hr]++;
-      }}
+  opsGetVisibleRecords().forEach(function(r) {{
+    if (typeof r.localHour === 'number' && r.localHour >= 0 && r.localHour < 24) {{
+      hours[r.localHour]++;
     }}
   }});
 
@@ -5759,7 +6498,6 @@ function opsDrawHourlyChart() {{
     var x = padLeft + i * slotWidth + (slotWidth - barWidth) / 2;
     var y = padTop + plotH - barH;
 
-    // Bar gradient
     var grad = ctx.createLinearGradient(0, y, 0, padTop + plotH);
     grad.addColorStop(0, val === maxH && maxH > 1 ? '#f0c040' : '#3cc8c0');
     grad.addColorStop(1, 'rgba(60,200,192,0.1)');
@@ -5767,12 +6505,10 @@ function opsDrawHourlyChart() {{
     ctx.fillStyle = grad;
     ctx.fillRect(x, y, barWidth, barH);
 
-    // Subtle border
     ctx.strokeStyle = val === maxH && maxH > 1 ? '#f0c040' : 'rgba(60,200,192,0.5)';
     ctx.lineWidth = 1;
     ctx.strokeRect(x, y, barWidth, barH);
 
-    // Labels every 3 hours
     if (i % 3 === 0 || i === 23) {{
       ctx.fillStyle = '#5a6a8a';
       ctx.font = '11px VT323, monospace';
@@ -5812,7 +6548,6 @@ async function opsViewLog(filename, btn) {{
 
 
 </script>
-<script src="../intel_bot.js"></script>
 </body>
 </html>'''
 

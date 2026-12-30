@@ -241,7 +241,7 @@
       "The new drivers implement Fast IO mode so should be faster than before."
     ],
     "bugs": [
-      "Resolved minor stability and performance issues"
+      "Minor stability and performance issues"
     ]
   },
   {
@@ -437,7 +437,7 @@
       "Grashöfer (@J-Gras), Mohan Dhawan (@Mohan-Dhawan), and Oluwatobi Mustapha"
     ],
     "bugs": [
-      "Resolved minor stability and performance issues"
+      "Minor stability and performance issues"
     ]
   },
   {
@@ -592,7 +592,7 @@
       "Crafted `.viv` files could execute code when FLOSS analyzed a sample: either the sample itself named `*.viv`, or a `.viv` next to it. FLOSS now always parses samples as PE or ELF and only loads an existing `.viv` when `FLOSSLOADVIV_WORKSPACE=1` is set. Only enable this for `.viv` files you trust. The IDA Pro plugin follows the same rule."
     ],
     "bugs": [
-      "Resolved minor stability and performance issues"
+      "Minor stability and performance issues"
     ]
   },
   {
@@ -768,7 +768,7 @@
       "> Antivirus and EDR products may flag Hayabusa files when you download or extract them. For live response on Windows, use the `live-response` package for your machine’s architecture to reduce the chance of a false positive."
     ],
     "bugs": [
-      "Resolved minor stability and performance issues"
+      "Minor stability and performance issues"
     ]
   }
 ]

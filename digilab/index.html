@@ -1655,6 +1655,15 @@ footer a:hover { color: #ffffff; text-decoration: underline; }
       </div>
     </div>
 
+  <!-- CROSS-LINK BANNER TO DIGIPLAY -->
+  <div style="margin-top:24px;background:linear-gradient(135deg,rgba(14,20,38,0.96),rgba(10,14,28,0.98));border:1px solid var(--gold);border-radius:4px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+    <div style="flex:1;min-width:220px;">
+      <div style="font-family:'Press Start 2P',monospace;font-size:8.5px;color:var(--gold);margin-bottom:6px;line-height:1.4;">READY TO PUT YOUR DFIR SKILLS IN ACTION?</div>
+      <div style="font-family:'Inter',sans-serif;font-size:13px;color:#b8c8e0;line-height:1.45;">Investigate 10 interactive 3D cyber crime scenes (Ransomware, ATM Skimming, Drone Intercept, IoMT &amp; ATC Radar) and earn your evolving Digital Forensics badge in <strong style="color:#3cc8c0;">DIGIPLAY</strong>.</div>
+    </div>
+    <a href="/digiplay/" class="btn-action" style="white-space:nowrap;text-decoration:none;">LAUNCH DIGIPLAY (3D ARENA) ➔</a>
+  </div>
+
   </div>
 
 <!-- FULL SCREEN LIGHTBOX MODAL FOR IMAGE PREVIEW -->
@@ -3235,8 +3244,35 @@ async function runIpIntel() {
     let ipData = null;
     try {
       const res = await fetch(`https://ipapi.co/${encodeURIComponent(ipInput)}/json/`);
-      if (res.ok) ipData = await res.json();
+      if (res.ok) {
+        const j = await res.json();
+        if (j && !j.error) ipData = j;
+      }
     } catch(e) {}
+
+    if (!ipData || ipData.error) {
+      try {
+        const wRes = await fetch(`https://ipwho.is/${encodeURIComponent(ipInput)}`);
+        if (wRes.ok) {
+          const wData = await wRes.json();
+          if (wData && wData.success !== false) {
+            ipData = {
+              ip: wData.ip,
+              version: wData.type || ((wData.ip || '').includes(':') ? 'IPv6' : 'IPv4'),
+              city: wData.city,
+              region: wData.region,
+              country_name: wData.country,
+              postal: wData.postal,
+              latitude: wData.latitude,
+              longitude: wData.longitude,
+              timezone: (wData.timezone && wData.timezone.id) || '',
+              org: (wData.connection && (wData.connection.org || wData.connection.isp)) || '',
+              asn: (wData.connection && wData.connection.asn) ? ('AS' + wData.connection.asn) : ''
+            };
+          }
+        }
+      } catch(e) {}
+    }
 
     if (!ipData || ipData.error) {
       try {
@@ -3394,11 +3430,26 @@ async function runDomainIntel() {
       const geoRes = await fetch(`https://ipapi.co/${encodeURIComponent(serverIp)}/json/`);
       if (geoRes.ok) {
         const g = await geoRes.json();
-        ipGeo.country = g.country_name || g.country || 'Unknown';
-        ipGeo.city = g.city || 'Unknown';
-        ipGeo.org = g.org || g.isp || 'Unknown';
+        if (g && !g.error) {
+          ipGeo.country = g.country_name || g.country || 'Unknown';
+          ipGeo.city = g.city || 'Unknown';
+          ipGeo.org = g.org || g.isp || 'Unknown';
+        }
       }
     } catch(e) {}
+    if (ipGeo.country === 'Unknown') {
+      try {
+        const wGeoRes = await fetch(`https://ipwho.is/${encodeURIComponent(serverIp)}`);
+        if (wGeoRes.ok) {
+          const wg = await wGeoRes.json();
+          if (wg && wg.success !== false) {
+            ipGeo.country = wg.country || 'Unknown';
+            ipGeo.city = wg.city || 'Unknown';
+            ipGeo.org = (wg.connection && (wg.connection.org || wg.connection.isp)) || 'Unknown';
+          }
+        }
+      } catch(e) {}
+    }
   }
 
   // 5. ANALYZE SPF & DMARC SECURITY WARNINGS

@@ -3,8 +3,8 @@
  */
 
 (function() {
-    // DigiBot is intentionally excluded from DigiPlay to keep the 3D CTF arena unobstructed
-    if (window.location.pathname.includes('/digiplay/')) {
+    // DigiBot is intentionally excluded from DigiPlay (unobstructed 3D arena) and Ops Dashboard
+    if (window.location.pathname.includes('/digiplay/') || window.location.pathname.includes('/ops')) {
         return;
     }
 

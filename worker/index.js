@@ -596,8 +596,28 @@ export default {
       return new Response(null, {
         headers: {
           "Access-Control-Allow-Origin": "*",
-          "Access-Control-Allow-Methods": "POST, OPTIONS",
+          "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
           "Access-Control-Allow-Headers": "Content-Type, User-Agent, Accept",
+        },
+      });
+    }
+
+    // 1b. Route: Lightweight Visitor Geo Enrichment (/geo) — Zero PII (no raw IP returned or stored)
+    if (url.pathname === "/geo" && (request.method === "GET" || request.method === "POST")) {
+      const cf = request.cf || {};
+      const geoPayload = {
+        country: cf.country || "",
+        city: cf.city || "",
+        region: cf.region || "",
+        timezone: cf.timezone || "",
+        isp: cf.asOrganization || "",
+      };
+      return new Response(JSON.stringify(geoPayload), {
+        status: 200,
+        headers: {
+          "Access-Control-Allow-Origin": "*",
+          "Content-Type": "application/json",
+          "Cache-Control": "private, no-store, max-age=0",
         },
       });
     }

@@ -599,37 +599,36 @@ SOURCES = [
     {"name": "Hexordia", "url": "https://www.hexordia.com/blog/rss.xml", "category": "Mobile Forensics", "icon": "📱"},
     {"name": "Elcomsoft", "url": "https://blog.elcomsoft.com/feed/", "category": "Mobile Forensics", "icon": "🔑"},
     {"name": "Swift Forensics", "url": "http://www.swiftforensics.com/feeds/posts/default", "category": "Digital Forensics", "icon": "🔬"},
-    {"name": "Windows Incident Response", "url": "https://windowsir.blogspot.blogspot.com/feeds/posts/default" if False else "https://windowsir.blogspot.com/feeds/posts/default", "category": "Digital Forensics", "icon": "🕵"},
-    {"name": "Forensic Focus", "url": "https://news.google.com/rss/search?q=site:forensicfocus.com&hl=en-US&gl=US&ceid=US:en", "category": "Digital Forensics", "icon": "🔬"},
-    {"name": "DFIR.Training", "url": "https://news.google.com/rss/search?q=%22DFIR+Training%22+OR+%22dfir.training%22&hl=en-US&gl=US&ceid=US:en", "category": "Digital Forensics", "icon": "🎓"},
+    {"name": "Windows Incident Response", "url": "https://windowsir.blogspot.com/feeds/posts/default", "category": "Digital Forensics", "icon": "🕵"},
+    {"name": "Forensic Focus", "url": "https://www.forensicfocus.com/feed/", "category": "Digital Forensics", "icon": "🔬"},
+    {"name": "SleuthKit Releases", "url": "https://github.com/sleuthkit/sleuthkit/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "AboutDFIR", "url": "https://aboutdfir.com/feed/", "category": "Digital Forensics", "icon": "📋"},
-    {"name": "This Week in 4n6", "url": "https://news.google.com/rss/search?q=site:thisweekin4n6.com+OR+%22thisweekin4n6%22&hl=en-US&gl=US&ceid=US:en", "category": "Digital Forensics", "icon": "📆"},
+    {"name": "This Week in 4n6", "url": "https://thisweekin4n6.com/feed/", "category": "Digital Forensics", "icon": "📆"},
     {"name": "DFIR Madness", "url": "https://dfirmadness.com/feed/", "category": "Digital Forensics", "icon": "🧠"},
-    {"name": "Didier Stevens", "url": "https://news.google.com/rss/search?q=%22Didier+Stevens%22+malware&hl=en-US&gl=US&ceid=US:en", "category": "Research", "icon": "🧪"},
-    {"name": "DFRWS", "url": "https://news.google.com/rss/search?q=%22DFRWS%22+forensics&hl=en-US&gl=US&ceid=US:en", "category": "Research", "icon": "🏆"},
+    {"name": "Didier Stevens", "url": "https://blog.didierstevens.com/feed/", "category": "Research", "icon": "🧪"},
+    {"name": "Check Point Research", "url": "https://research.checkpoint.com/feed/", "category": "Research", "icon": "🏆"},
     {"name": "CISA Alerts", "url": "https://www.cisa.gov/news.xml", "category": "SOP & Policy", "icon": "🏛️"},
-    {"name": "NIST Cybersecurity", "url": "https://news.google.com/rss/search?q=site:nist.gov+cybersecurity&hl=en-US&gl=US&ceid=US:en", "category": "SOP & Policy", "icon": "🏢"},
+    {"name": "NIST Cybersecurity", "url": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml", "category": "SOP & Policy", "icon": "🏢"},
     {"name": "NCSC UK Threat Reports", "url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml", "category": "SOP & Policy", "icon": "🇬🇧"},
     {"name": "Europol News", "url": "https://www.europol.europa.eu/rss.xml", "category": "Specialized", "icon": "🇪🇺"},
-    {"name": "SANS Stormcast", "url": "https://news.google.com/rss/search?q=site:isc.sans.edu+OR+%22SANS+Internet+Storm+Center%22&hl=en-US&gl=US&ceid=US:en", "category": "Threat Intel", "icon": "📡"},
-    {"name": "Malwarebytes Labs", "url": "https://news.google.com/rss/search?q=site:malwarebytes.com/blog&hl=en-US&gl=US&ceid=US:en", "category": "Malware Analysis", "icon": "🦠"},
+    {"name": "SANS Stormcast", "url": "https://isc.sans.edu/rssfeed.xml", "category": "Threat Intel", "icon": "📡"},
+    {"name": "Malwarebytes Labs", "url": "https://www.malwarebytes.com/blog/feed/index.xml", "category": "Malware Analysis", "icon": "🦠"},
     {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "category": "Investigations", "icon": "🕵️"},
     {"name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "category": "Cyber Threats", "icon": "💻"},
     {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "category": "Incidents", "icon": "🚨"},
-    {"name": "Black Hills InfoSec", "url": "https://news.google.com/rss/search?q=site:blackhillsinfosec.com&hl=en-US&gl=US&ceid=US:en", "category": "Specialized", "icon": "⛰️"},
+    {"name": "Black Hills InfoSec", "url": "https://www.blackhillsinfosec.com/feed/", "category": "Specialized", "icon": "⛰️"},
     {"name": "MITRE ATT&CK", "url": "https://medium.com/feed/mitre-attack", "category": "MALWARE INTELLIGENCE", "icon": "🛡️"},
-    {"name": "MSAB Blog", "url": "https://news.google.com/rss/search?q=site:msab.com&hl=en-US&gl=US&ceid=US:en", "category": "DFIR ARTICLES", "icon": "📱"},
+    {"name": "MSAB Blog", "url": "https://www.msab.com/feed/", "category": "DFIR ARTICLES", "icon": "📱"},
     {"name": "The DFIR Report", "url": "https://thedfirreport.com/feed/", "category": "DFIR ARTICLES", "icon": "📝"},
     {"name": "Velociraptor Blog", "url": "https://docs.velociraptor.app/blog/index.xml", "category": "DFIR ARTICLES", "icon": "🦖"},
-    {"name": "Mandiant Blog", "url": "https://news.google.com/rss/search?q=%22Mandiant%22+cybersecurity&hl=en-US&gl=US&ceid=US:en", "category": "DFIR ARTICLES", "icon": "🔥"},
-    {"name": "CrowdStrike Blog", "url": "https://www.crowdstrike.com/blog/feed/", "category": "DFIR ARTICLES", "icon": "🦅"},
+    {"name": "Google Threat Intel", "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/", "category": "MALWARE INTELLIGENCE", "icon": "🌐"},
+    {"name": "CrowdStrike Blog", "url": "https://www.crowdstrike.com/en-us/blog/feed/", "category": "DFIR ARTICLES", "icon": "🦅"},
     {"name": "Securelist", "url": "https://securelist.com/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
     {"name": "Cisco Talos Blog", "url": "https://blog.talosintelligence.com/rss/", "category": "MALWARE INTELLIGENCE", "icon": "🛡️"},
-    {"name": "Google Threat Intel", "url": "https://news.google.com/rss/search?q=%22Google+Threat+Intelligence%22+OR+%22Mandiant%22&hl=en-US&gl=US&ceid=US:en", "category": "MALWARE INTELLIGENCE", "icon": "🌐"},
-    {"name": "ESET Research", "url": "https://news.google.com/rss/search?q=site:welivesecurity.com&hl=en-US&gl=US&ceid=US:en", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
+    {"name": "ESET Research", "url": "https://www.welivesecurity.com/en/rss/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
     {"name": "Unit 42", "url": "https://unit42.paloaltonetworks.com/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🔍"},
     {"name": "Eric Zimmerman's Blog", "url": "https://binaryforay.blogspot.com/feeds/posts/default", "category": "DFIR ARTICLES", "icon": "🪟"},
-    {"name": "Howard Oakley", "url": "https://news.google.com/rss/search?q=site:eclecticlight.co&hl=en-US&gl=US&ceid=US:en", "category": "DFIR ARTICLES", "icon": "🍏"},
+    {"name": "Howard Oakley", "url": "https://eclecticlight.co/feed/", "category": "DFIR ARTICLES", "icon": "🍏"},
     {"name": "Volatility Labs", "url": "https://volatility-labs.blogspot.com/feeds/posts/default", "category": "DFIR ARTICLES", "icon": "🧠"},
     {"name": "Autopsy Releases", "url": "https://github.com/sleuthkit/autopsy/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Volatility 3 Releases", "url": "https://github.com/volatilityfoundation/volatility3/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
@@ -639,7 +638,7 @@ SOURCES = [
     {"name": "Hayabusa Releases", "url": "https://github.com/Yamato-Security/hayabusa/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Chainsaw Releases", "url": "https://github.com/WithSecureLabs/chainsaw/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Darknet Diaries", "url": "https://feeds.megaphone.fm/darknetdiaries", "category": "DFIR ARTICLES", "icon": "🎙️"},
-    {"name": "Craig Ball", "url": "https://news.google.com/rss/search?q=site:craigball.net&hl=en-US&gl=US&ceid=US:en", "category": "DFIR ARTICLES", "icon": "👨‍⚖️"},
+    {"name": "Craig Ball", "url": "https://craigball.net/feed/", "category": "DFIR ARTICLES", "icon": "👨‍⚖️"},
     {"name": "Forensic Science International", "url": "https://rss.sciencedirect.com/publication/science/03790738", "category": "FORENSIC SCIENCE", "icon": "🔬"},
     {"name": "FSI: Genetics", "url": "https://rss.sciencedirect.com/publication/science/18724973", "category": "FORENSIC SCIENCE", "icon": "🧬"},
     {"name": "Science & Justice", "url": "https://rss.sciencedirect.com/publication/science/13550306", "category": "FORENSIC SCIENCE", "icon": "🔬"},
@@ -647,27 +646,8 @@ SOURCES = [
     {"name": "Journal of Forensic & Legal Medicine", "url": "https://rss.sciencedirect.com/publication/science/1752928X", "category": "FORENSIC SCIENCE", "icon": "⚖️"},
     {"name": "Forensic Imaging", "url": "https://rss.sciencedirect.com/publication/science/26662256", "category": "FORENSIC SCIENCE", "icon": "🩻"},
     {"name": "Forensic Chemistry", "url": "https://rss.sciencedirect.com/publication/science/24681709", "category": "FORENSIC SCIENCE", "icon": "🧪"},
-    {"name": "Journal of Forensic Sciences", "url": "https://news.google.com/rss/search?q=%22Journal+of+Forensic+Sciences%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
-    {"name": "WIREs Forensic Science", "url": "https://news.google.com/rss/search?q=%22WIREs+Forensic+Science%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
-    {"name": "Forensic Toxicology", "url": "https://news.google.com/rss/search?q=%22Forensic+Toxicology%22+journal&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🧪"},
-    {"name": "Intl Journal of Legal Medicine", "url": "https://news.google.com/rss/search?q=%22International+Journal+of+Legal+Medicine%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "⚖️"},
-    {"name": "FS, Medicine and Pathology", "url": "https://news.google.com/rss/search?q=%22Forensic+Science,+Medicine+and+Pathology%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
-    {"name": "Egyptian Journal of FS", "url": "https://news.google.com/rss/search?q=%22Egyptian+Journal+of+Forensic+Sciences%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
-    {"name": "NIST Forensic Science", "url": "https://news.google.com/rss/search?q=site:nist.gov+forensics&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🏛️"},
-    {"name": "ScienceDaily Forensics", "url": "https://news.google.com/rss/search?q=site:sciencedaily.com+forensics&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "📰"},
+    {"name": "ScienceDaily Forensics", "url": "https://www.sciencedaily.com/rss/computers_math/hacking.xml", "category": "FORENSIC SCIENCE", "icon": "📰"},
     {"name": "Phys.org Forensics", "url": "https://phys.org/rss-feed/science-news/forensics/", "category": "FORENSIC SCIENCE", "icon": "📰"},
-    {"name": "The Forensic Science Society", "url": "https://news.google.com/rss/search?q=%22Chartered+Society+of+Forensic+Sciences%22+OR+site:csofs.org&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🎓"},
-    {"name": "Google News: Forensic Biology", "url": "https://news.google.com/rss/search?q=%22forensic+biology%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🧬"},
-    {"name": "Google News: Forensic Toxicology", "url": "https://news.google.com/rss/search?q=%22forensic+toxicology%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🧪"},
-    {"name": "Google News: Forensic Chemistry", "url": "https://news.google.com/rss/search?q=%22forensic+chemistry%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🧪"},
-    {"name": "Google News: DNA Profiling", "url": "https://news.google.com/rss/search?q=%22dna+profiling%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🧬"},
-    {"name": "Google News: Latent Prints", "url": "https://news.google.com/rss/search?q=%22latent+prints%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🖐️"},
-    {"name": "Google News: Bloodstain Pattern", "url": "https://news.google.com/rss/search?q=%22bloodstain+pattern%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🩸"},
-    {"name": "Google News: Forensic Pathology", "url": "https://news.google.com/rss/search?q=%22forensic+pathology%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
-    {"name": "Google News: Trace Evidence", "url": "https://news.google.com/rss/search?q=%22trace+evidence%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔍"},
-    {"name": "Google News: Forensic Anthropology", "url": "https://news.google.com/rss/search?q=%22forensic+anthropology%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🦴"},
-    {"name": "Google News: Forensic Science", "url": "https://news.google.com/rss/search?q=%22forensic+science%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
-    {"name": "MDPI – Forensic Sciences", "url": "https://news.google.com/rss/search?q=site:mdpi.com/journal/forensicsci+OR+%22MDPI+Forensic+Sciences%22&hl=en-US&gl=US&ceid=US:en", "category": "FORENSIC SCIENCE", "icon": "🔬"},
     {"name": "Forensic Science and Technology", "url": "https://www.sciopen.com/journal/rss/1008-3650", "category": "FORENSIC SCIENCE", "icon": "🔬"},
 ]
 
@@ -924,7 +904,7 @@ def extract_dynamic_trending_topics(articles):
         "releases", "github", "threat", "threats", "intel", "intelligence", "analysis",
         "investigation", "today", "daily", "general", "systems", "system", "various", "tool",
         "cve", "ioc", "threatfox", "nvd", "urlhaus", "feed", "threat intel", "high severity",
-        "critical severity", "medium severity", "low severity"
+        "critical severity", "medium severity", "low severity", "unknownmalware", "unknown threat", "unknown"
     }
     topic_scores = Counter()
     CURATED_THEMES = [
@@ -1302,7 +1282,10 @@ def fetch_threat_fox():
                     indicator = item.get("ioc", "")
                     ioc_type = item.get("ioc_type", "")
                     threat_type = item.get("threat_type", "")
-                    malware = item.get("malware_printable", item.get("malware", "Unknown Threat"))
+                    raw_malware = (item.get("malware_printable") or item.get("malware") or "Unclassified Threat").strip()
+                    is_unknown_mal = raw_malware.lower() in ("unknown malware", "unknown threat", "unknown", "")
+                    malware = "Unclassified Malware" if is_unknown_mal else raw_malware
+                    malware_tag = "#malware-ioc" if is_unknown_mal else f"#{malware.lower().replace(' ', '')}"
                     confidence = item.get("confidence_level", 0)
                     first_seen = item.get("first_seen", "")
                     reporter = item.get("reporter", "")
@@ -1328,7 +1311,7 @@ def fetch_threat_fox():
                         "plain_summary": plain_summary,
                         "deep_lore":     "", # Deep lore removed
                         "category_tag":  "IOC Feed",
-                        "tags":          ["#ioc", "#threat-intel", "#threatfox", f"#{malware.lower().replace(' ', '')}"],
+                        "tags":          ["#ioc", "#threat-intel", "#threatfox", malware_tag],
                         "read_time":     "2 min read",
                         "forensic_score": 80
                     })
@@ -1820,6 +1803,12 @@ def fetch_all():
                 "Upgrade-Insecure-Requests": "1"
             }
             res = requests.get(source["url"], headers=headers, timeout=15)
+            if not res or res.status_code in (403, 429):
+                bot_res = requests.get(source["url"], headers=HEADERS, timeout=15)
+                if bot_res and bot_res.status_code == 200:
+                    res = bot_res
+            if not res:
+                raise Exception("Connection failed / timeout")
             if res.status_code == 403:
                 raise Exception("403 Forbidden - WAF Block")
             res.raise_for_status()
