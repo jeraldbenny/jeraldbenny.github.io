@@ -1,17 +1,137 @@
 {
-  "last_updated": "28 December 2026, 12:41 IST",
-  "total": 24,
+  "last_updated": "30 December 2026, 12:27 IST",
+  "total": 49,
   "articles": [
     {
-      "id": "f9ba21a1198056f375a68763d6d296bc",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "id": "f9ec291b18ab8757142d8b74b9c5e136",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
-      "published": "2026-12-28T03:49:24Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
+      "published": "2026-12-29T16:11:45Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "b8e3d6810e9e11125fb4202446b2d364",
+          "title": "Hidden Claude Code data collector used on less than 10% of users"
+        },
+        {
+          "id": "1df20b15352bacc9255d2779a0b459f4",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        }
+      ]
+    },
+    {
+      "id": "f3c4910609ca8bc4630472ed1e492649",
+      "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-7-microsoft-365-audit-events/",
+      "source": "AboutDFIR",
+      "source_icon": "📋",
+      "image": "images/dfir_5.png",
+      "published": "2026-12-29T14:50:00Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "How the State Department detected unusual Exchange Online activity in 2023, and how to use MailItemsAccessed to scope a mailbox compromise with AboutDFIR.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "4cd16e58211ffa1bce6a8097c763a0a1",
+          "title": "Microsoft Defender fails to block malicious sites on iPhones"
+        },
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        }
+      ]
+    },
+    {
+      "id": "b8e3d6810e9e11125fb4202446b2d364",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_5.png",
+      "published": "2026-12-29T14:43:10Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        },
+        {
+          "id": "1df20b15352bacc9255d2779a0b459f4",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        }
+      ]
+    },
+    {
+      "id": "74a331dc9e98fbaec098ed6da1beb954",
+      "title": "Elcomsoft Quick Triage gets AI Image Classifier",
+      "link": "https://blog.elcomsoft.com/2026/12/elcomsoft-quick-triage-gets-ai-image-classifier/",
+      "source": "Elcomsoft",
+      "source_icon": "🔑",
+      "image": "https://blog.elcomsoft.com/wp-content/uploads/2026/12/EQT-2.04-1200x630-1.png",
+      "published": "2026-12-29T08:59:31Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "A single seized computer can easily hold thousands of pictures. Or tens of thousands. Or more. Viewing each one for just a second would take… you do the math. Nobody should have to go through thousands of pictures by hand.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "1df20b15352bacc9255d2779a0b459f4",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        },
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        }
+      ]
+    },
+    {
+      "id": "e71254ce6b4376825d8a48f36104a8dc",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+      "published": "2026-12-30T02:38:42Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -20,28 +140,58 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "41c92a4d6119cbf7e824b6438c8b1ba8",
-          "title": "Vodafone data breach exposes banking details of some UK customers"
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
         },
         {
-          "id": "7ebb91e14fbc3af3f2d799ed1c47c870",
-          "title": "Rogers warns of data breach impacting internet and TV customers"
+          "id": "f3c4910609ca8bc4630472ed1e492649",
+          "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise"
         }
       ]
     },
     {
-      "id": "41c92a4d6119cbf7e824b6438c8b1ba8",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "id": "0f204de7a40623da6c0e4d79ad4203c3",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "source_icon": "🕵️",
+      "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+      "published": "2026-12-29T23:17:21Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        },
+        {
+          "id": "f3c4910609ca8bc4630472ed1e492649",
+          "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise"
+        }
+      ]
+    },
+    {
+      "id": "10e855d52a2bebda529f4bb1ec5a292e",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
       "image": "images/dfir_2.png",
-      "published": "2026-12-27T16:40:59Z",
-      "published_fmt": "27 Dec 2026",
-      "plain_summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "published": "2026-12-29T16:32:43Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -50,28 +200,58 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ebb91e14fbc3af3f2d799ed1c47c870",
-          "title": "Rogers warns of data breach impacting internet and TV customers"
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
         },
         {
-          "id": "f9ba21a1198056f375a68763d6d296bc",
-          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
+          "id": "f3c4910609ca8bc4630472ed1e492649",
+          "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise"
         }
       ]
     },
     {
-      "id": "7ebb91e14fbc3af3f2d799ed1c47c870",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "id": "067cc4b0c85ca979010ea66a84717aaa",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg",
+      "published": "2026-12-29T16:07:53Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        },
+        {
+          "id": "f3c4910609ca8bc4630472ed1e492649",
+          "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise"
+        }
+      ]
+    },
+    {
+      "id": "1df20b15352bacc9255d2779a0b459f4",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "source": "BleepingComputer",
       "source_icon": "🚨",
-      "image": "images/dfir_2.png",
-      "published": "2026-12-27T15:37:46Z",
-      "published_fmt": "27 Dec 2026",
-      "plain_summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "image": "images/dfir_4.png",
+      "published": "2026-12-29T15:00:16Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
       "deep_lore": "",
       "category_tag": "DFIR Articles",
       "tags": [
@@ -80,123 +260,590 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "41c92a4d6119cbf7e824b6438c8b1ba8",
-          "title": "Vodafone data breach exposes banking details of some UK customers"
+          "id": "fa49db782798b5021d4641e5f847356b",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
         },
         {
-          "id": "f9ba21a1198056f375a68763d6d296bc",
-          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
         }
       ]
     },
     {
-      "id": "335e86c9f3545d1d2514e599b3335175",
-      "title": "[Threat IOC] Mirai ip:port: 123.5.141.147:46747",
-      "link": "https://threatfox.abuse.ch/ioc/2128271/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80",
-      "published": "2026-12-28T07:09:03Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mirai. Type: ip:port. Threat Category: payload_delivery. Reporter: spydisec.",
+      "id": "9b3e16707d05e2528d5185e293b8a240",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_4.png",
+      "published": "2026-12-29T12:28:42Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
       "deep_lore": "",
-      "category_tag": "IOC Feed",
+      "category_tag": "DFIR Articles",
       "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#mirai"
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "1df20b15352bacc9255d2779a0b459f4",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        },
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        }
+      ]
+    },
+    {
+      "id": "0c5a0935d6fefd81154853782712bad2",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg",
+      "published": "2026-12-29T12:15:11Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "f1a7c267447370969f0865c7d824a1fc",
+          "title": "CISA confirms SonicWall auth bypass now exploited in attacks"
+        },
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        }
+      ]
+    },
+    {
+      "id": "5d4245e06d5837f1c7724251c6b03704",
+      "title": "InfoSec News Nuggets – 12/29/2026",
+      "link": "https://aboutdfir.com/infosec-news-nuggets-12-29-2026/",
+      "source": "AboutDFIR",
+      "source_icon": "📋",
+      "image": "images/dfir_3.png",
+      "published": "2026-12-29T10:58:45Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation An attacker broke into Citrix Endpoint Management, a cloud service for managing employee devices, and copied customer data around December 24, and Citrix disclosed it on December 28, advising all cloud customers to rotate their credentials even if it has not […]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        },
+        {
+          "id": "f3c4910609ca8bc4630472ed1e492649",
+          "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise"
+        }
+      ]
+    },
+    {
+      "id": "4cd16e58211ffa1bce6a8097c763a0a1",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_3.png",
+      "published": "2026-12-29T10:56:50Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "f3c4910609ca8bc4630472ed1e492649",
+          "title": "Which Emails Did the Threat Actor Access? Investigating a Microsoft 365 Mailbox Compromise"
+        },
+        {
+          "id": "f9ec291b18ab8757142d8b74b9c5e136",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+        }
+      ]
+    },
+    {
+      "id": "f1a7c267447370969f0865c7d824a1fc",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/dfir_1.png",
+      "published": "2026-12-29T09:16:32Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.",
+      "deep_lore": "",
+      "category_tag": "DFIR Articles",
+      "tags": [
+        "#dfir",
+        "#analysis"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "1df20b15352bacc9255d2779a0b459f4",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        },
+        {
+          "id": "0c5a0935d6fefd81154853782712bad2",
+          "title": "A Defensive Framework to Mitigate Agentic Attacks"
+        }
+      ]
+    },
+    {
+      "id": "72bbd5996e59e45bf014a9e7a1d4d09c",
+      "title": "Mary Ellen O’Toole, director of the forensic science program at the George Mason University poses for a portrait in a classroom at the school’s Science and Technology Campus in Manassas, Virginia, on Wednesday, Dec. 16, 2026. - The Daily News | Texas' Oldest Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVV8wSzdKOFptTktVeEpZaHNULTVKNWtXYmxhTFM5RVhTelNsNGkxX3pLWU1UczBCUmE3NUI5UTdDc0lGUmhJVFVhMk9FbmpmV2lSTkpSeEtkUU5WNWNuNWlZMHd3el9uaURHVlRWQWYxZnVQUl92bEljbmptZDN5UVY2MUhyTkRJSnJxbkJzNUxRS3laUWJpYWJNQ1dhVjdldHlPVVVuX2V3WUd5dmpQd1dzTGxtZlpLZ0plQXNucGNUNUZod1YyZERySG04VVVjcXoxeUw0QXM1bDR2SzdoUFkxYWljc0ZHNlNqbnVDT1U2RkFMRUgxYkZlUjdldW9kRUpBenZpc1pJM2JHU0hxUw?oc=5",
+      "source": "Google News: Forensic Science",
+      "source_icon": "🔬",
+      "image": "images/forensics_3.png",
+      "published": "2026-12-27T15:48:09Z",
+      "published_fmt": "27 Dec 2026",
+      "plain_summary": "Mary Ellen O’Toole, director of the forensic science program at the George Mason University poses for a portrait in a classroom at the school’s Science and Technology Campus in Manassas, Virginia, on Wednesday, Dec. 16, 2026.",
+      "deep_lore": "",
+      "category_tag": "Forensics",
+      "tags": [
+        "#forensics",
+        "#science"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "5d4245e06d5837f1c7724251c6b03704",
+          "title": "InfoSec News Nuggets – 12/29/2026"
+        },
+        {
+          "id": "4c38a6e70b3eeed147a469f6694df6cd",
+          "title": "Research Paper: ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection"
+        }
+      ]
+    },
+    {
+      "id": "17a71fce2e37691b736555796a801e63",
+      "title": "Research Paper: Trojan Workers in Decentralized LLM Inference",
+      "link": "https://arxiv.org/abs/2612.47153v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_4.png",
+      "published": "2026-12-29T18:47:22Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai"
       ],
       "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
+      "forensic_score": 85,
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "67ad0620d9dc124ba454e71e662a399d",
-          "title": "[Threat IOC] Vidar domain: n1.bropa4d.org"
+          "id": "4c38a6e70b3eeed147a469f6694df6cd",
+          "title": "Research Paper: ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection"
         },
         {
-          "id": "09ec6b0a820747ee50013059e8bc07de",
-          "title": "[Threat IOC] Vidar domain: y.rkk55.org"
+          "id": "52904ab81ed651bfad51bafe4ae0be1c",
+          "title": "Research Paper: When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates"
         }
       ]
     },
     {
-      "id": "67ad0620d9dc124ba454e71e662a399d",
-      "title": "[Threat IOC] Vidar domain: n1.bropa4d.org",
-      "link": "https://threatfox.abuse.ch/ioc/2128270/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-12-28T07:05:34Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Vidar. Type: domain. Threat Category: botnet_cc. Reporter: crep1x.",
+      "id": "6ec16058487e6cb9dfa38ab522413974",
+      "title": "[KEV Active Exploit] CVE-2026-161211 in Validator Nu.Validator",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
+      "published": "2026-12-29T00:00:00Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
       "deep_lore": "",
-      "category_tag": "IOC Feed",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#vidar"
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#validator"
       ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "09ec6b0a820747ee50013059e8bc07de",
-          "title": "[Threat IOC] Vidar domain: y.rkk55.org"
+          "id": "2ad06ca4ed7ff43b0620d179992d0882",
+          "title": "[KEV Active Exploit] CVE-2026-52728 in pluginsGLPI GenericObject"
         },
         {
-          "id": "531156e34aec7177b6d3e56a74e75b49",
-          "title": "[Threat IOC] ClearFake domain: xaza.org"
+          "id": "b3f5a5d51aa6ce99729b2532e493b38c",
+          "title": "[KEV Active Exploit] CVE-2020-15175 in GLPI Project / Teclib GLPI"
         }
       ]
     },
     {
-      "id": "09ec6b0a820747ee50013059e8bc07de",
-      "title": "[Threat IOC] Vidar domain: y.rkk55.org",
-      "link": "https://threatfox.abuse.ch/ioc/2128269/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_5.png",
-      "published": "2026-12-28T07:05:34Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Vidar. Type: domain. Threat Category: botnet_cc. Reporter: crep1x.",
+      "id": "2ad06ca4ed7ff43b0620d179992d0882",
+      "title": "[KEV Active Exploit] CVE-2026-52728 in pluginsGLPI GenericObject",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+      "published": "2026-12-29T00:00:00Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling.",
       "deep_lore": "",
-      "category_tag": "IOC Feed",
+      "category_tag": "CVE & Vulnerabilities",
       "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#vidar"
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#pluginsglpi"
       ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "67ad0620d9dc124ba454e71e662a399d",
-          "title": "[Threat IOC] Vidar domain: n1.bropa4d.org"
+          "id": "6ec16058487e6cb9dfa38ab522413974",
+          "title": "[KEV Active Exploit] CVE-2026-161211 in Validator Nu.Validator"
         },
         {
-          "id": "531156e34aec7177b6d3e56a74e75b49",
-          "title": "[Threat IOC] ClearFake domain: xaza.org"
+          "id": "b3f5a5d51aa6ce99729b2532e493b38c",
+          "title": "[KEV Active Exploit] CVE-2020-15175 in GLPI Project / Teclib GLPI"
         }
       ]
     },
     {
-      "id": "531156e34aec7177b6d3e56a74e75b49",
-      "title": "[Threat IOC] ClearFake domain: xaza.org",
-      "link": "https://threatfox.abuse.ch/ioc/2128268/",
+      "id": "b3f5a5d51aa6ce99729b2532e493b38c",
+      "title": "[KEV Active Exploit] CVE-2020-15175 in GLPI Project / Teclib GLPI",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "images/cve_3.png",
+      "published": "2026-12-29T00:00:00Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#glpiproject/teclib"
+      ],
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "6ec16058487e6cb9dfa38ab522413974",
+          "title": "[KEV Active Exploit] CVE-2026-161211 in Validator Nu.Validator"
+        },
+        {
+          "id": "2ad06ca4ed7ff43b0620d179992d0882",
+          "title": "[KEV Active Exploit] CVE-2026-52728 in pluginsGLPI GenericObject"
+        }
+      ]
+    },
+    {
+      "id": "a95c6ce83a89c956139328a9b5b82f29",
+      "title": "[KEV Active Exploit] CVE-2026-149358 in CAREL boss Supervisors",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "source": "CISA KEV",
+      "source_icon": "🚨",
+      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
+      "published": "2026-12-29T00:00:00Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cisa-kev",
+        "#active-exploit",
+        "#cve",
+        "#carel"
+      ],
+      "read_time": "3 min read",
+      "forensic_score": 85,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "6ec16058487e6cb9dfa38ab522413974",
+          "title": "[KEV Active Exploit] CVE-2026-161211 in Validator Nu.Validator"
+        },
+        {
+          "id": "2ad06ca4ed7ff43b0620d179992d0882",
+          "title": "[KEV Active Exploit] CVE-2026-52728 in pluginsGLPI GenericObject"
+        }
+      ]
+    },
+    {
+      "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+      "title": "[Threat IOC] Unknown Loader domain: wiciauth.com",
+      "link": "https://threatfox.abuse.ch/ioc/2132233/",
       "source": "ThreatFox",
       "source_icon": "📡",
       "image": "images/malware_3.png",
-      "published": "2026-12-28T06:59:14Z",
-      "published_fmt": "28 Dec 2026",
+      "published": "2026-12-30T06:56:23Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: domain. Threat Category: payload_delivery. Reporter: Serge_stu.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownloader"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "7fa9488e11a3c130f21b613ce3374ecb",
+          "title": "[Threat IOC] Unknown Loader domain: storm-valley-dd19.w881f967f155f.workers.dev"
+        },
+        {
+          "id": "78da25c8d5e70cc0afbf714ed20a43e1",
+          "title": "[Threat IOC] Unknown Loader domain: violet-raven-3f00.w5e93d859225a.workers.dev"
+        }
+      ]
+    },
+    {
+      "id": "14dd133d2ebfca5af0917951ba1efff0",
+      "title": "[Threat IOC] magecart ip:port: 103.141.13.26:3479",
+      "link": "https://threatfox.abuse.ch/ioc/2132232/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_3.png",
+      "published": "2026-12-30T06:53:14Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for magecart. Type: ip:port. Threat Category: botnet_cc. Reporter: Serge_stu.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#magecart"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
+        },
+        {
+          "id": "51fc4007d67fe388a0c4d84f748e57d1",
+          "title": "[Threat IOC] Mozi url: http://222.127.178.203:36836/Mozi.m"
+        }
+      ]
+    },
+    {
+      "id": "51fc4007d67fe388a0c4d84f748e57d1",
+      "title": "[Threat IOC] Mozi url: http://222.127.178.203:36836/Mozi.m",
+      "link": "https://threatfox.abuse.ch/ioc/2132231/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
+      "published": "2026-12-30T06:43:15Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Mozi. Type: url. Threat Category: payload_delivery. Reporter: kistensteinabuse.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#mozi"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
+        },
+        {
+          "id": "14dd133d2ebfca5af0917951ba1efff0",
+          "title": "[Threat IOC] magecart ip:port: 103.141.13.26:3479"
+        }
+      ]
+    },
+    {
+      "id": "4d44ee6b8068a5032529a29dc27fe4e2",
+      "title": "[Threat IOC] Unknown malware sha256_hash: f8aaac5f0fa970e9e215de3d1ce27bba3ecd9444bfe9d019247d85ca7e247416",
+      "link": "https://threatfox.abuse.ch/ioc/2132230/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_2.png",
+      "published": "2026-12-30T06:42:24Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "08ed5752528830e24ee793161d6fb18b",
+          "title": "[Threat IOC] Unknown malware sha256_hash: 9774e71561bdebc565aff0b8c85a2fec6c01bbb7633f4e1e836987441523904e"
+        },
+        {
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
+        }
+      ]
+    },
+    {
+      "id": "08ed5752528830e24ee793161d6fb18b",
+      "title": "[Threat IOC] Unknown malware sha256_hash: 9774e71561bdebc565aff0b8c85a2fec6c01bbb7633f4e1e836987441523904e",
+      "link": "https://threatfox.abuse.ch/ioc/2132229/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
+      "published": "2026-12-30T06:42:22Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownmalware"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "4d44ee6b8068a5032529a29dc27fe4e2",
+          "title": "[Threat IOC] Unknown malware sha256_hash: f8aaac5f0fa970e9e215de3d1ce27bba3ecd9444bfe9d019247d85ca7e247416"
+        },
+        {
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
+        }
+      ]
+    },
+    {
+      "id": "7fa9488e11a3c130f21b613ce3374ecb",
+      "title": "[Threat IOC] Unknown Loader domain: storm-valley-dd19.w881f967f155f.workers.dev",
+      "link": "https://threatfox.abuse.ch/ioc/2132228/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_5.png",
+      "published": "2026-12-30T06:41:16Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: domain. Threat Category: payload_delivery. Reporter: Serge_stu.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownloader"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
+        },
+        {
+          "id": "78da25c8d5e70cc0afbf714ed20a43e1",
+          "title": "[Threat IOC] Unknown Loader domain: violet-raven-3f00.w5e93d859225a.workers.dev"
+        }
+      ]
+    },
+    {
+      "id": "78da25c8d5e70cc0afbf714ed20a43e1",
+      "title": "[Threat IOC] Unknown Loader domain: violet-raven-3f00.w5e93d859225a.workers.dev",
+      "link": "https://threatfox.abuse.ch/ioc/2132227/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_1.png",
+      "published": "2026-12-30T06:41:12Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: domain. Threat Category: payload_delivery. Reporter: Serge_stu.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#unknownloader"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
+        },
+        {
+          "id": "7fa9488e11a3c130f21b613ce3374ecb",
+          "title": "[Threat IOC] Unknown Loader domain: storm-valley-dd19.w881f967f155f.workers.dev"
+        }
+      ]
+    },
+    {
+      "id": "bb89c15ba63ccc804e041cd6307f8916",
+      "title": "[Threat IOC] ClearFake domain: prevent-poverty.ch",
+      "link": "https://threatfox.abuse.ch/ioc/2132226/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-30T06:38:22Z",
+      "published_fmt": "30 Dec 2026",
       "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
       "deep_lore": "",
       "category_tag": "IOC Feed",
@@ -208,156 +855,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "67ad0620d9dc124ba454e71e662a399d",
-          "title": "[Threat IOC] Vidar domain: n1.bropa4d.org"
+          "id": "d3dcfeb12e21a974d9c5b41c7369b3b8",
+          "title": "[Threat IOC] Unknown Loader domain: wiciauth.com"
         },
         {
-          "id": "09ec6b0a820747ee50013059e8bc07de",
-          "title": "[Threat IOC] Vidar domain: y.rkk55.org"
+          "id": "7fa9488e11a3c130f21b613ce3374ecb",
+          "title": "[Threat IOC] Unknown Loader domain: storm-valley-dd19.w881f967f155f.workers.dev"
         }
       ]
     },
     {
-      "id": "f5d8459fe525185ab2c891e7b89af8f5",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 303917d991f0a63d59a5ea8593a8bf222f4a88df95ec688ee39e5aa384bd7baa",
-      "link": "https://threatfox.abuse.ch/ioc/2128267/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_2.png",
-      "published": "2026-12-28T06:53:02Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "2229053da218535e894e64b1047512ab",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 180e2f09939e09070d407f12f455ca97db002b003af72828cd9d7faa5a36f749"
-        },
-        {
-          "id": "cc3d508a055dac92a474a3e0067edb17",
-          "title": "[Threat IOC] Unknown malware sha256_hash: eb29be4acbfb8de98fcafc7a27bdc4a25c12be1a946126b27c4b7fefba1959ed"
-        }
-      ]
-    },
-    {
-      "id": "2229053da218535e894e64b1047512ab",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 180e2f09939e09070d407f12f455ca97db002b003af72828cd9d7faa5a36f749",
-      "link": "https://threatfox.abuse.ch/ioc/2128266/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80",
-      "published": "2026-12-28T06:52:59Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "f5d8459fe525185ab2c891e7b89af8f5",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 303917d991f0a63d59a5ea8593a8bf222f4a88df95ec688ee39e5aa384bd7baa"
-        },
-        {
-          "id": "cc3d508a055dac92a474a3e0067edb17",
-          "title": "[Threat IOC] Unknown malware sha256_hash: eb29be4acbfb8de98fcafc7a27bdc4a25c12be1a946126b27c4b7fefba1959ed"
-        }
-      ]
-    },
-    {
-      "id": "cc3d508a055dac92a474a3e0067edb17",
-      "title": "[Threat IOC] Unknown malware sha256_hash: eb29be4acbfb8de98fcafc7a27bdc4a25c12be1a946126b27c4b7fefba1959ed",
-      "link": "https://threatfox.abuse.ch/ioc/2128265/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
-      "published": "2026-12-28T06:52:57Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "f5d8459fe525185ab2c891e7b89af8f5",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 303917d991f0a63d59a5ea8593a8bf222f4a88df95ec688ee39e5aa384bd7baa"
-        },
-        {
-          "id": "2229053da218535e894e64b1047512ab",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 180e2f09939e09070d407f12f455ca97db002b003af72828cd9d7faa5a36f749"
-        }
-      ]
-    },
-    {
-      "id": "f693bf139a7860a2af64a969eca87b55",
-      "title": "[Threat IOC] Unknown malware sha256_hash: 66ad763cee172705f3525ab5d95b10d7ac33f761b772a60ddaa52051ebd0caa4",
-      "link": "https://threatfox.abuse.ch/ioc/2128264/",
-      "source": "ThreatFox",
-      "source_icon": "📡",
-      "image": "images/malware_2.png",
-      "published": "2026-12-28T06:52:55Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
-      "deep_lore": "",
-      "category_tag": "IOC Feed",
-      "tags": [
-        "#ioc",
-        "#threat-intel",
-        "#threatfox",
-        "#unknownmalware"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 80,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "f5d8459fe525185ab2c891e7b89af8f5",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 303917d991f0a63d59a5ea8593a8bf222f4a88df95ec688ee39e5aa384bd7baa"
-        },
-        {
-          "id": "2229053da218535e894e64b1047512ab",
-          "title": "[Threat IOC] Unknown malware sha256_hash: 180e2f09939e09070d407f12f455ca97db002b003af72828cd9d7faa5a36f749"
-        }
-      ]
-    },
-    {
-      "id": "53beecd7162f595b89f44c9d600abea6",
-      "title": "[Tool Release] Hayabusa v4.6.1 published on GitHub",
+      "id": "1eeeebadfb736f8550f521ed191aae00",
+      "title": "[Tool Release] Hayabusa v4.7.0 published on GitHub",
       "link": "https://github.com/Yamato-Security/hayabusa/releases/latest",
       "source": "GitHub API",
       "source_icon": "⌨",
-      "image": "images/github_1.png",
-      "published": "2026-12-27T00:00:00Z",
-      "published_fmt": "27 Dec 2026",
-      "plain_summary": "New GitHub release of Hayabusa (v4.6.1). Highlights: Released 2026/12/27., > [!WARNING], > Antivirus and EDR products may flag Hayabusa files when you download or extract them. For live response on Windows, use the `live-response` package for your machine’s architecture to reduce the chance of a false positive..",
+      "image": "images/github_2.png",
+      "published": "2026-12-29T00:00:00Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "New GitHub release of Hayabusa (v4.7.0). Highlights: Released 2026/12/29., > [!WARNING], > Antivirus and EDR products may flag Hayabusa files when you download or extract them. For live response on Windows, use the `live-response` package for your machine’s architecture to reduce the chance of a false positive..",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
@@ -367,28 +886,28 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "d0d70e0f4e27bbb504dd369b45b27dcf",
-          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
+          "id": "2942a2f4ef17a94243aaddeb248a5995",
+          "title": "Hayabusa v4.7.0 - Kampa Release"
         },
         {
-          "id": "7ff05b64d2f3351c11ea8879fcdb9953",
-          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+          "id": "4d11eca258908be857998aed3c5555d0",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks"
         }
       ]
     },
     {
-      "id": "f01b32d0b1bc9f61606d43b1bf2509a2",
-      "title": "[LOW CVE] CVE-2026-152757 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152757",
+      "id": "059781f5a0d9543bc1961951167aa886",
+      "title": "[LOW CVE] CVE-2026-158154 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158154",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "images/cve_2.png",
-      "published": "2026-12-21T09:47:57Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "In Eclipse Ditto versions 0.8.0 to 3.8.16 and 3.9.0 to 3.9.11, the things and policies services compute the entity tag (ETag) of a Thing or Policy sub-resource from the hash code of its complete value and evaluate the precondition headers If-Match, If-None-Match and if-equal against that value, also when the requester may not read the sub-resource completely.",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "published": "2026-12-23T07:18:07Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "A weakness has been identified in infosave2007 Amnezia VPN Web Panel 2.0.0/2.0.1. Affected by this vulnerability is the function applyBackupData of the file inc/VpnServer.php of the component Backup Import Endpoint.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -398,152 +917,152 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
+          "id": "73ab5c2f7d46bd140f527e6673cfcc40",
+          "title": "[LOW CVE] CVE-2026-158155 in Various Systems"
         },
         {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
+          "id": "bf682b7e39c601467e5318698f2e13ec",
+          "title": "[LOW CVE] CVE-2026-158156 in Various Systems"
         }
       ]
     },
     {
-      "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-      "title": "[HIGH CVE] CVE-2026-152212 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152212",
+      "id": "73ab5c2f7d46bd140f527e6673cfcc40",
+      "title": "[LOW CVE] CVE-2026-158155 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158155",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-12-21T09:47:33Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "In Eclipse Ditto versions 0.9.0 to 3.8.16 and 3.9.0 to 3.9.11, the things-search service does not apply the requester's field-level READ permissions to the sort option of a Thing search.",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
+      "published": "2026-12-23T07:18:07Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "A security vulnerability has been detected in infosave2007 AmneziaVPN 2.0.0/2.0.1.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#low-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
         },
         {
-          "id": "741c752d4ee56d9e4c75a17ca7671e1e",
-          "title": "[HIGH CVE] CVE-2026-151683 in Various Systems"
+          "id": "bf682b7e39c601467e5318698f2e13ec",
+          "title": "[LOW CVE] CVE-2026-158156 in Various Systems"
         }
       ]
     },
     {
-      "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-      "title": "[HIGH CVE] CVE-2026-151779 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151779",
+      "id": "bf682b7e39c601467e5318698f2e13ec",
+      "title": "[LOW CVE] CVE-2026-158156 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158156",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80",
-      "published": "2026-12-21T09:47:17Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory. Cache::FileCache implements the Cache::Cache interface with entries stored as files.",
+      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
+      "published": "2026-12-23T07:18:07Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "A vulnerability was detected in infosave2007 Amnezia VPN up to 2.0.1.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#low-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
         },
         {
-          "id": "741c752d4ee56d9e4c75a17ca7671e1e",
-          "title": "[HIGH CVE] CVE-2026-151683 in Various Systems"
+          "id": "73ab5c2f7d46bd140f527e6673cfcc40",
+          "title": "[LOW CVE] CVE-2026-158155 in Various Systems"
         }
       ]
     },
     {
-      "id": "741c752d4ee56d9e4c75a17ca7671e1e",
-      "title": "[HIGH CVE] CVE-2026-151683 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151683",
+      "id": "d94daefc558c0c47dc49788ac6cbc3ce",
+      "title": "[CRITICAL CVE] CVE-2026-144413 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413",
       "source": "NVD API",
       "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=600&q=80",
-      "published": "2026-12-21T09:47:12Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can authorize commands on a Thing against the wrong policy.",
+      "published": "2026-12-23T07:18:06Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#critical-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
         },
         {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
+          "id": "73ab5c2f7d46bd140f527e6673cfcc40",
+          "title": "[LOW CVE] CVE-2026-158155 in Various Systems"
         }
       ]
     },
     {
-      "id": "77cbdbdbd6347af913c8304c430c4249",
-      "title": "[HIGH CVE] CVE-2026-151685 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151685",
+      "id": "476c95612b1dd23e013fe93b0a070593",
+      "title": "[MEDIUM CVE] CVE-2026-157884 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157884",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
-      "published": "2026-12-21T09:47:12Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of the selected Thing in a filter dropdown; in versions 3.1.0 and later, the fields of an error response in an error notification, which for a message sent from the UI is the response of the device.",
+      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80",
+      "published": "2026-12-23T07:18:06Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "The Site Reviews plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'site-reviews[title]' parameter in all versions up to, and including, 8.3.8 due to insufficient input sanitization and output escaping.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
         "#cve",
         "#nvd",
-        "#high-severity"
+        "#medium-severity"
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
+          "id": "8949cc112de124d19505a97ee8859a6f",
+          "title": "[MEDIUM CVE] CVE-2026-138764 in Various Systems"
         },
         {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
         }
       ]
     },
     {
-      "id": "1262b3f35e66156d44c652a71cf878b6",
-      "title": "[HIGH CVE] CVE-2026-149145 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149145",
+      "id": "0c4b45bc2cad292c5636e96a6695bc37",
+      "title": "[HIGH CVE] CVE-2026-138763 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138763",
       "source": "NVD API",
       "source_icon": "🛡️",
-      "image": "images/cve_2.png",
-      "published": "2026-12-21T09:42:34Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "Velociraptor allows a child org's administrator to impersonate any user in their own org.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+      "published": "2026-12-23T07:18:05Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in the iDRAC Service Module.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -553,59 +1072,59 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
+          "id": "85b5f9ea91e759426bc74c2db8133ac8",
+          "title": "[HIGH CVE] CVE-2026-138762 in Various Systems"
         },
         {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
         }
       ]
     },
     {
-      "id": "e949681ba6ae392cba512fe301cee096",
-      "title": "[HIGH CVE] CVE-2026-144471 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144471",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
-      "published": "2026-12-21T09:37:40Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Instance UID from a C-STORE request as the file name under the storage directory without validating it.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
-        },
-        {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "91e103cfa61662481ddecf3df658d5cf",
-      "title": "[HIGH CVE] CVE-2026-142001 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142001",
+      "id": "8949cc112de124d19505a97ee8859a6f",
+      "title": "[MEDIUM CVE] CVE-2026-138764 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138764",
       "source": "NVD API",
       "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
-      "published": "2026-12-21T09:34:24Z",
-      "published_fmt": "21 Dec 2026",
-      "plain_summary": "The legacy TEI import format (dkpro-core-tei, \"TEI P5 XML (legacy)\") parsed uploaded XML without disabling DTDs and external entities. This format is enabled by default.",
+      "published": "2026-12-23T07:18:05Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in the iDRAC Service Module.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#medium-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "476c95612b1dd23e013fe93b0a070593",
+          "title": "[MEDIUM CVE] CVE-2026-157884 in Various Systems"
+        },
+        {
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
+        }
+      ]
+    },
+    {
+      "id": "85b5f9ea91e759426bc74c2db8133ac8",
+      "title": "[HIGH CVE] CVE-2026-138762 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138762",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
+      "published": "2026-12-23T07:18:03Z",
+      "published_fmt": "23 Dec 2026",
+      "plain_summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in the iDRAC Service Module.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -615,28 +1134,185 @@
       ],
       "read_time": "2 min read",
       "forensic_score": 75,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "7ea470b398b4b2075ffacd0f7a42bb12",
-          "title": "[HIGH CVE] CVE-2026-152212 in Various Systems"
+          "id": "0c4b45bc2cad292c5636e96a6695bc37",
+          "title": "[HIGH CVE] CVE-2026-138763 in Various Systems"
         },
         {
-          "id": "ef5a2fa0cc97a8bbf7bda2063d5c6851",
-          "title": "[HIGH CVE] CVE-2026-151779 in Various Systems"
+          "id": "059781f5a0d9543bc1961951167aa886",
+          "title": "[LOW CVE] CVE-2026-158154 in Various Systems"
         }
       ]
     },
     {
-      "id": "d0d70e0f4e27bbb504dd369b45b27dcf",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "id": "4c38a6e70b3eeed147a469f6694df6cd",
+      "title": "Research Paper: ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "link": "https://arxiv.org/abs/2612.47029v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-29T17:45:53Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#digital-forensics"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 40,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "52904ab81ed651bfad51bafe4ae0be1c",
+          "title": "Research Paper: When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates"
+        },
+        {
+          "id": "d604478b56ca640f6d04fd294c9d7b8b",
+          "title": "Research Paper: Residual-Guided DoRA for Blur-Robust Image Manipulation Localization"
+        }
+      ]
+    },
+    {
+      "id": "52904ab81ed651bfad51bafe4ae0be1c",
+      "title": "Research Paper: When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
+      "link": "https://arxiv.org/abs/2612.46938v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-29T16:55:36Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#media-forensics"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 20,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "4c38a6e70b3eeed147a469f6694df6cd",
+          "title": "Research Paper: ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection"
+        },
+        {
+          "id": "17a71fce2e37691b736555796a801e63",
+          "title": "Research Paper: Trojan Workers in Decentralized LLM Inference"
+        }
+      ]
+    },
+    {
+      "id": "1bf721edab2f39c4794d886eda57b1f7",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
-      "published": "2026-12-28T05:46:55Z",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+      "published": "2026-12-30T05:18:45Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "The U.S.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "fa49db782798b5021d4641e5f847356b",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+        },
+        {
+          "id": "704c7b86443b15b4d73cc4def8283208",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+        }
+      ]
+    },
+    {
+      "id": "7a19cf1c062aa78315354e9d5ee7646f",
+      "title": "Research Paper: A Framework for Assessing Agentic Software Development Environments",
+      "link": "https://arxiv.org/abs/2612.44951v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_2.png",
+      "published": "2026-12-28T14:47:59Z",
       "published_fmt": "28 Dec 2026",
-      "plain_summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found.",
+      "plain_summary": "Organizations that adopt coding agents face a stream of methods, playbooks, and tools, with no stable way to compare them or decide what to adopt and how.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "17a71fce2e37691b736555796a801e63",
+          "title": "Research Paper: Trojan Workers in Decentralized LLM Inference"
+        },
+        {
+          "id": "4c38a6e70b3eeed147a469f6694df6cd",
+          "title": "Research Paper: ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection"
+        }
+      ]
+    },
+    {
+      "id": "d604478b56ca640f6d04fd294c9d7b8b",
+      "title": "Research Paper: Residual-Guided DoRA for Blur-Robust Image Manipulation Localization",
+      "link": "https://arxiv.org/abs/2612.44850v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_4.png",
+      "published": "2026-12-28T13:41:22Z",
+      "published_fmt": "28 Dec 2026",
+      "plain_summary": "Gaussian blur suppresses the forensic traces used to localize manipulated regions. We train DINOv3-IML across six blur levels, adapt the fused QKV projections with DoRA, and inject gated residual features at four depths.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#machine-learning"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 10,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "4c38a6e70b3eeed147a469f6694df6cd",
+          "title": "Research Paper: ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection"
+        },
+        {
+          "id": "17a71fce2e37691b736555796a801e63",
+          "title": "Research Paper: Trojan Workers in Decentralized LLM Inference"
+        }
+      ]
+    },
+    {
+      "id": "4d11eca258908be857998aed3c5555d0",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/github_2.png",
+      "published": "2026-12-29T20:36:45Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
@@ -645,105 +1321,195 @@
       ],
       "read_time": "1 min read",
       "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "53beecd7162f595b89f44c9d600abea6",
-          "title": "[Tool Release] Hayabusa v4.6.1 published on GitHub"
+          "id": "1eeeebadfb736f8550f521ed191aae00",
+          "title": "[Tool Release] Hayabusa v4.7.0 published on GitHub"
         },
         {
-          "id": "7ff05b64d2f3351c11ea8879fcdb9953",
-          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+          "id": "2942a2f4ef17a94243aaddeb248a5995",
+          "title": "Hayabusa v4.7.0 - Kampa Release"
         }
       ]
     },
     {
-      "id": "7ff05b64d2f3351c11ea8879fcdb9953",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "id": "704c7b86443b15b4d73cc4def8283208",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "source_icon": "🚨",
+      "image": "images/cve_4.png",
+      "published": "2026-12-29T19:17:32Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "fa49db782798b5021d4641e5f847356b",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+        },
+        {
+          "id": "3e6d05a2f506228408121dccd9beb122",
+          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
+        }
+      ]
+    },
+    {
+      "id": "fa49db782798b5021d4641e5f847356b",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "source": "The Hacker News",
       "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
-      "published": "2026-12-28T04:34:56Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg",
+      "published": "2026-12-29T16:11:48Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "1df20b15352bacc9255d2779a0b459f4",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        },
+        {
+          "id": "704c7b86443b15b4d73cc4def8283208",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+        }
+      ]
+    },
+    {
+      "id": "2eff037582f2eca17260846edfccee19",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+      "published": "2026-12-29T12:46:39Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "3e6d05a2f506228408121dccd9beb122",
+          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
+        },
+        {
+          "id": "704c7b86443b15b4d73cc4def8283208",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+        }
+      ]
+    },
+    {
+      "id": "3e6d05a2f506228408121dccd9beb122",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "source_icon": "💻",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
+      "published": "2026-12-29T12:31:15Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#vulnerability"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "704c7b86443b15b4d73cc4def8283208",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+        },
+        {
+          "id": "2eff037582f2eca17260846edfccee19",
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules"
+        }
+      ]
+    },
+    {
+      "id": "29a7d6110da93099124ca4d403ac6f78",
+      "title": "If your phone is lost or stolen, do these 5 things first - Malwarebytes",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVM5YWgyNU5FNkx2V1EySkotbFJydmh3UVdxMWZTYlNmTTZRLVkyNERYcENLZnJIamRWamlxaUNZemw2NldacHo3bzJ0QXhWdEVabXE5SnIxd0lZYWRINXppYzhNajd1N3FXeDR2ZjFHcjRDejdSaUdzalNTV3pNVjAwV003U3RrdWZrMktxeHdONGFOdGUtUnBpQkZfWmFBQ2NWUjFCdw?oc=5",
+      "source": "Malwarebytes Labs",
+      "source_icon": "🦠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-29T12:00:07Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "If your phone is lost or stolen, do these 5 things first Malwarebytes",
+      "deep_lore": "",
+      "category_tag": "Malware Intelligence",
+      "tags": [
+        "#malware",
+        "#malware-bazaar"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 0,
+      "collected_date": "30 Dec 2026",
+      "related": [
+        {
+          "id": "72bbd5996e59e45bf014a9e7a1d4d09c",
+          "title": "Mary Ellen O’Toole, director of the forensic science program at the George Mason University poses for a portrait in a classroom at the school’s Science and Technology Campus in Manassas, Virginia, on Wednesday, Dec. 16, 2026. - The Daily News | Texas' Oldest Newspaper"
+        },
+        {
+          "id": "2942a2f4ef17a94243aaddeb248a5995",
+          "title": "Hayabusa v4.7.0 - Kampa Release"
+        }
+      ]
+    },
+    {
+      "id": "2942a2f4ef17a94243aaddeb248a5995",
+      "title": "Hayabusa v4.7.0 - Kampa Release",
+      "link": "https://github.com/Yamato-Security/hayabusa/releases/tag/v4.7.0",
+      "source": "Hayabusa Releases",
+      "source_icon": "📦",
+      "image": "https://avatars.githubusercontent.com/u/43838376?s=60&v=4",
+      "published": "2026-12-29T11:05:49Z",
+      "published_fmt": "29 Dec 2026",
+      "plain_summary": "Released 2026/12/29. Warning Antivirus and EDR products may flag Hayabusa files when you download or extract them.",
       "deep_lore": "",
       "category_tag": "GitHub Releases",
       "tags": [
         "#github",
         "#release"
       ],
-      "read_time": "1 min read",
+      "read_time": "4 min read",
       "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
+      "collected_date": "30 Dec 2026",
       "related": [
         {
-          "id": "53beecd7162f595b89f44c9d600abea6",
-          "title": "[Tool Release] Hayabusa v4.6.1 published on GitHub"
+          "id": "1eeeebadfb736f8550f521ed191aae00",
+          "title": "[Tool Release] Hayabusa v4.7.0 published on GitHub"
         },
         {
-          "id": "d0d70e0f4e27bbb504dd369b45b27dcf",
-          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
-        }
-      ]
-    },
-    {
-      "id": "b132ee598b11179be7f85e7975e8ecae",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
-      "published": "2026-12-28T04:16:20Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "b7039e684f7c6ef0713903857f95aa8f",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
-        },
-        {
-          "id": "f01b32d0b1bc9f61606d43b1bf2509a2",
-          "title": "[LOW CVE] CVE-2026-152757 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "b7039e684f7c6ef0713903857f95aa8f",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "source": "The Hacker News",
-      "source_icon": "💻",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
-      "published": "2026-12-28T03:04:29Z",
-      "published_fmt": "28 Dec 2026",
-      "plain_summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#vulnerability"
-      ],
-      "read_time": "1 min read",
-      "forensic_score": 0,
-      "collected_date": "28 Dec 2026",
-      "related": [
-        {
-          "id": "b132ee598b11179be7f85e7975e8ecae",
-          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
-        },
-        {
-          "id": "f01b32d0b1bc9f61606d43b1bf2509a2",
-          "title": "[LOW CVE] CVE-2026-152757 in Various Systems"
+          "id": "4d11eca258908be857998aed3c5555d0",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks"
         }
       ]
     }
