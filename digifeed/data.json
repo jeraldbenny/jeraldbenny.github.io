@@ -1,6 +1,6 @@
 {
-  "last_updated": "31 December 2026, 11:17 IST",
-  "total": 85,
+  "last_updated": "31 December 2026, 12:29 IST",
+  "total": 92,
   "articles": [
     {
       "id": "c44a9f860f3412232a8aa861b346a33d",
@@ -698,7 +698,7 @@
       "link": "https://craigball.net/2026/12/29/go-do-something-else/",
       "source": "Craig Ball",
       "source_icon": "👨‍⚖️",
-      "image": "https://0.gravatar.com/avatar/3c7669f9f92d9176810d8fc17663738b588cb08ab8dd5220108037c04d1cf324?s=96&d=https%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D96&r=X",
+      "image": "images/dfir_1.png",
       "published": "2026-12-30T00:40:41Z",
       "published_fmt": "30 Dec 2026",
       "plain_summary": "The day after Christmas, I was on the phone with my assistant, Miss Clawdy, talking about a paper I needed … Continue reading →",
@@ -878,7 +878,7 @@
       "link": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
       "source": "ESET Research",
       "source_icon": "🦠",
-      "image": "https://web-assets.esetstatic.com/blog/2026/12-26/data-breach.jpg",
+      "image": "images/dfir_5.png",
       "published": "2026-12-29T10:08:44Z",
       "published_fmt": "29 Dec 2026",
       "plain_summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust.",
@@ -998,7 +998,7 @@
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
       "source": "ESET Research",
       "source_icon": "🦠",
-      "image": "https://web-assets.esetstatic.com/blog/2026/12-26/ai-ai-1920x1080.png",
+      "image": "images/dfir_3.png",
       "published": "2026-12-28T09:38:15Z",
       "published_fmt": "28 Dec 2026",
       "plain_summary": "Having AI in the security solution does not automatically secure all the AI tools operating inside the business.",
@@ -1416,6 +1416,134 @@
       ]
     },
     {
+      "id": "9602e22a73a15ceb7d8f4d63725b807e",
+      "title": "Research Paper: An Optimal Memory Lower Bound for Learning Parity with Noise",
+      "link": "https://arxiv.org/abs/2612.49123v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_5.png",
+      "published": "2026-12-30T18:52:30Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "In the parity learning problem, an unknown vector x\\in\\mathbb{F}_2^n is to be recovered from a stream of random linear equations in x.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#malware-analysis"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 85,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "ee2e4e68e44d1785b6a2ae5ca2a8223d",
+          "title": "Research Paper: UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling"
+        },
+        {
+          "id": "0471a91f24fed06e4d415653d543b3be",
+          "title": "Research Paper: Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication"
+        }
+      ]
+    },
+    {
+      "id": "ee2e4e68e44d1785b6a2ae5ca2a8223d",
+      "title": "Research Paper: UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
+      "link": "https://arxiv.org/abs/2612.48677v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_1.png",
+      "published": "2026-12-30T15:38:37Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "Multi-bit watermarking for large language models (LLMs) aims to embed decodable source identifiers into generated text, but exact and robust recovery remains difficult while preserving text quality in normal and adversarial settings.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#media-forensics"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 85,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "263668ab791b4a3e3cefd19cc60a1168",
+          "title": "Research Paper: How Robust are Diffusion Classifiers to Data Poisoning Attacks?"
+        },
+        {
+          "id": "9602e22a73a15ceb7d8f4d63725b807e",
+          "title": "Research Paper: An Optimal Memory Lower Bound for Learning Parity with Noise"
+        }
+      ]
+    },
+    {
+      "id": "0471a91f24fed06e4d415653d543b3be",
+      "title": "Research Paper: Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+      "link": "https://arxiv.org/abs/2612.48473v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-30T13:52:39Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#deep-learning"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 85,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "9602e22a73a15ceb7d8f4d63725b807e",
+          "title": "Research Paper: An Optimal Memory Lower Bound for Learning Parity with Noise"
+        },
+        {
+          "id": "ee2e4e68e44d1785b6a2ae5ca2a8223d",
+          "title": "Research Paper: UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling"
+        }
+      ]
+    },
+    {
+      "id": "a0d49eb971e795b4f8671f60d610280c",
+      "title": "Research Paper: Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+      "link": "https://arxiv.org/abs/2612.48416v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_3.png",
+      "published": "2026-12-30T13:13:58Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#machine-learning"
+      ],
+      "read_time": "1 min read",
+      "forensic_score": 85,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "9602e22a73a15ceb7d8f4d63725b807e",
+          "title": "Research Paper: An Optimal Memory Lower Bound for Learning Parity with Noise"
+        },
+        {
+          "id": "ee2e4e68e44d1785b6a2ae5ca2a8223d",
+          "title": "Research Paper: UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling"
+        }
+      ]
+    },
+    {
       "id": "ff6d1ced668d330a9570348e8790737f",
       "title": "Research Paper: Decoding-Enforced Verification in Code-Based Digital Signatures",
       "link": "https://eprint.iacr.org/2026/3677",
@@ -1703,6 +1831,262 @@
       ]
     },
     {
+      "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+      "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9",
+      "link": "https://threatfox.abuse.ch/ioc/2134911/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
+      "published": "2026-12-31T06:56:10Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
+        },
+        {
+          "id": "1b611ab4e59adaa9000316b84183f426",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 4b49e2bc49e77d7ba621d251aa2fc1a4ba39157e928f4efaf35fc8d4c2816abe"
+        }
+      ]
+    },
+    {
+      "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+      "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6",
+      "link": "https://threatfox.abuse.ch/ioc/2134910/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80",
+      "published": "2026-12-31T06:56:08Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
+        },
+        {
+          "id": "1b611ab4e59adaa9000316b84183f426",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 4b49e2bc49e77d7ba621d251aa2fc1a4ba39157e928f4efaf35fc8d4c2816abe"
+        }
+      ]
+    },
+    {
+      "id": "1b611ab4e59adaa9000316b84183f426",
+      "title": "[Threat IOC] Unclassified Malware sha256_hash: 4b49e2bc49e77d7ba621d251aa2fc1a4ba39157e928f4efaf35fc8d4c2816abe",
+      "link": "https://threatfox.abuse.ch/ioc/2134909/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-31T06:56:05Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: sha256_hash. Threat Category: payload. Reporter: tajapps.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
+        },
+        {
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
+        }
+      ]
+    },
+    {
+      "id": "28149fb1db57e8b5c82f6a00e79c9b1a",
+      "title": "[Threat IOC] Unclassified Malware ip:port: 134.122.200.155:8443",
+      "link": "https://threatfox.abuse.ch/ioc/2134908/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&q=80",
+      "published": "2026-12-31T06:49:37Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: ip:port. Threat Category: botnet_cc. Reporter: Kumo.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "631c2d3c4f902e6128ed3164cea7498d",
+          "title": "[Threat IOC] Unclassified Malware ip:port: 192.253.227.178:8444"
+        },
+        {
+          "id": "8e3b4770f3f5414b298cd0132e06a670",
+          "title": "[Threat IOC] Unclassified Malware ip:port: 82.27.100.199:443"
+        }
+      ]
+    },
+    {
+      "id": "1c340e445dd908a355a50375e6fb35f0",
+      "title": "[Threat IOC] Unclassified Malware domain: hjshdaihsajhaj.bond",
+      "link": "https://threatfox.abuse.ch/ioc/2134907/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_4.png",
+      "published": "2026-12-31T06:49:05Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: domain. Threat Category: botnet_cc. Reporter: Kumo.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "ccd3211d28ac9abed07fed3785e9e60f",
+          "title": "[Threat IOC] Unclassified Malware domain: lagaskpvz.com"
+        },
+        {
+          "id": "6975de55127aab38eab8db3fa3c0ffcc",
+          "title": "[Threat IOC] Unclassified Malware domain: gate-98f7681c.cf-j7ntnh2l.workers.dev"
+        }
+      ]
+    },
+    {
+      "id": "ccd3211d28ac9abed07fed3785e9e60f",
+      "title": "[Threat IOC] Unclassified Malware domain: lagaskpvz.com",
+      "link": "https://threatfox.abuse.ch/ioc/2134906/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_2.png",
+      "published": "2026-12-31T06:45:04Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: domain. Threat Category: payload_delivery. Reporter: Serge_stu.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "1c340e445dd908a355a50375e6fb35f0",
+          "title": "[Threat IOC] Unclassified Malware domain: hjshdaihsajhaj.bond"
+        },
+        {
+          "id": "6975de55127aab38eab8db3fa3c0ffcc",
+          "title": "[Threat IOC] Unclassified Malware domain: gate-98f7681c.cf-j7ntnh2l.workers.dev"
+        }
+      ]
+    },
+    {
+      "id": "6975de55127aab38eab8db3fa3c0ffcc",
+      "title": "[Threat IOC] Unclassified Malware domain: gate-98f7681c.cf-j7ntnh2l.workers.dev",
+      "link": "https://threatfox.abuse.ch/ioc/2134905/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
+      "published": "2026-12-31T06:41:18Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unclassified Malware. Type: domain. Threat Category: payload_delivery. Reporter: Serge_stu.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#malware-ioc"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "1c340e445dd908a355a50375e6fb35f0",
+          "title": "[Threat IOC] Unclassified Malware domain: hjshdaihsajhaj.bond"
+        },
+        {
+          "id": "ccd3211d28ac9abed07fed3785e9e60f",
+          "title": "[Threat IOC] Unclassified Malware domain: lagaskpvz.com"
+        }
+      ]
+    },
+    {
+      "id": "34ba7ab321315f5addb12ea4f596422c",
+      "title": "[Threat IOC] ClearFake domain: 1h4cjqck.notredamehall.com",
+      "link": "https://threatfox.abuse.ch/ioc/2134904/",
+      "source": "ThreatFox",
+      "source_icon": "📡",
+      "image": "images/malware_3.png",
+      "published": "2026-12-31T06:41:01Z",
+      "published_fmt": "31 Dec 2026",
+      "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for ClearFake. Type: domain. Threat Category: payload_delivery. Reporter: anonymous.",
+      "deep_lore": "",
+      "category_tag": "IOC Feed",
+      "tags": [
+        "#ioc",
+        "#threat-intel",
+        "#threatfox",
+        "#clearfake"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 80,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "1c340e445dd908a355a50375e6fb35f0",
+          "title": "[Threat IOC] Unclassified Malware domain: hjshdaihsajhaj.bond"
+        },
+        {
+          "id": "ccd3211d28ac9abed07fed3785e9e60f",
+          "title": "[Threat IOC] Unclassified Malware domain: lagaskpvz.com"
+        }
+      ]
+    },
+    {
       "id": "2d444ea663b35919ee54fc1270fdeede",
       "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c",
       "link": "https://threatfox.abuse.ch/ioc/2134768/",
@@ -1725,12 +2109,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "b8b492d4c26438542c1899dbb7558f0f",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: cfa51a4c504173e4e2e38c7d207ea2c688b8d6c76e0c63dc18705c8d472e9db5"
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
         },
         {
-          "id": "c3245045b4e1dd74f8d95965098a2d25",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: ca4a8a2069b998000dfbff97639cb5560a2da29235ea047e0e835473a6364e64"
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
         }
       ]
     },
@@ -1757,12 +2141,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
         },
         {
-          "id": "c3245045b4e1dd74f8d95965098a2d25",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: ca4a8a2069b998000dfbff97639cb5560a2da29235ea047e0e835473a6364e64"
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
         }
       ]
     },
@@ -1789,12 +2173,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
         },
         {
-          "id": "b8b492d4c26438542c1899dbb7558f0f",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: cfa51a4c504173e4e2e38c7d207ea2c688b8d6c76e0c63dc18705c8d472e9db5"
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
         }
       ]
     },
@@ -1821,12 +2205,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
         },
         {
-          "id": "b8b492d4c26438542c1899dbb7558f0f",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: cfa51a4c504173e4e2e38c7d207ea2c688b8d6c76e0c63dc18705c8d472e9db5"
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
         }
       ]
     },
@@ -1853,12 +2237,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "8e3b4770f3f5414b298cd0132e06a670",
-          "title": "[Threat IOC] Unclassified Malware ip:port: 82.27.100.199:443"
+          "id": "28149fb1db57e8b5c82f6a00e79c9b1a",
+          "title": "[Threat IOC] Unclassified Malware ip:port: 134.122.200.155:8443"
         },
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "8e3b4770f3f5414b298cd0132e06a670",
+          "title": "[Threat IOC] Unclassified Malware ip:port: 82.27.100.199:443"
         }
       ]
     },
@@ -1868,7 +2252,7 @@
       "link": "https://threatfox.abuse.ch/ioc/2134763/",
       "source": "ThreatFox",
       "source_icon": "📡",
-      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "image": "images/malware_3.png",
       "published": "2026-12-31T05:40:04Z",
       "published_fmt": "31 Dec 2026",
       "plain_summary": "ThreatFox reported a new active indicator of compromise (IOC) for Unknown Loader. Type: domain. Threat Category: botnet_cc. Reporter: Serge_stu.",
@@ -1885,12 +2269,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "1c340e445dd908a355a50375e6fb35f0",
+          "title": "[Threat IOC] Unclassified Malware domain: hjshdaihsajhaj.bond"
         },
         {
-          "id": "b8b492d4c26438542c1899dbb7558f0f",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: cfa51a4c504173e4e2e38c7d207ea2c688b8d6c76e0c63dc18705c8d472e9db5"
+          "id": "ccd3211d28ac9abed07fed3785e9e60f",
+          "title": "[Threat IOC] Unclassified Malware domain: lagaskpvz.com"
         }
       ]
     },
@@ -1917,12 +2301,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "38da63a38c11d8edaa9f6bddd7f2c410",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: b6ff7475a2f786fe7328b1cd8a01a04b6a9cfbcd0a70eda5d21b994dd718cda9"
         },
         {
-          "id": "b8b492d4c26438542c1899dbb7558f0f",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: cfa51a4c504173e4e2e38c7d207ea2c688b8d6c76e0c63dc18705c8d472e9db5"
+          "id": "e07be82c89d8e0cb66ad3f5d394edf44",
+          "title": "[Threat IOC] Unclassified Malware sha256_hash: 6ad4f977fc7d810aecf9f89df2a48abf0c1ceb399f7dd265d2ea85377fdefae6"
         }
       ]
     },
@@ -1949,12 +2333,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "631c2d3c4f902e6128ed3164cea7498d",
-          "title": "[Threat IOC] Unclassified Malware ip:port: 192.253.227.178:8444"
+          "id": "28149fb1db57e8b5c82f6a00e79c9b1a",
+          "title": "[Threat IOC] Unclassified Malware ip:port: 134.122.200.155:8443"
         },
         {
-          "id": "2d444ea663b35919ee54fc1270fdeede",
-          "title": "[Threat IOC] Unclassified Malware sha256_hash: f445e6e1c328f6825ce0341c15a184d71cc2f1f627fe23b6bf99ae777fc1d55c"
+          "id": "631c2d3c4f902e6128ed3164cea7498d",
+          "title": "[Threat IOC] Unclassified Malware ip:port: 192.253.227.178:8444"
         }
       ]
     },
@@ -1990,77 +2374,46 @@
       ]
     },
     {
-      "id": "4539871496e6a45e4a67b76560f5901d",
-      "title": "[HIGH CVE] CVE-2026-107872 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107872",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "images/cve_2.png",
-      "published": "2026-12-24T08:19:29Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 does not neutralize line breaks in the SSL protocols setting of a saved connection before passing it to the script that starts the Administrator.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "a1b03ced44556a5e8be57c9ff7150009",
-          "title": "[HIGH CVE] CVE-2026-146423 in Various Systems"
-        },
-        {
-          "id": "1e5d367e3fc240a15fb9f88fecfe7aef",
-          "title": "[HIGH CVE] CVE-2026-154842 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "a1b03ced44556a5e8be57c9ff7150009",
-      "title": "[HIGH CVE] CVE-2026-146423 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146423",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1562813733-b31f71025d54?w=600&q=80",
-      "published": "2026-12-24T07:17:29Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration interface (/etc/privateKey.key), which is the same on every device that runs the same firmware image.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
-        },
-        {
-          "id": "1e5d367e3fc240a15fb9f88fecfe7aef",
-          "title": "[HIGH CVE] CVE-2026-154842 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "1e5d367e3fc240a15fb9f88fecfe7aef",
-      "title": "[HIGH CVE] CVE-2026-154842 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154842",
+      "id": "aaa693541e67d5d2054bb541043b4a7f",
+      "title": "[LOW CVE] CVE-2026-107873 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107873",
       "source": "NVD API",
       "source_icon": "🛡️",
       "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
-      "published": "2026-12-24T07:17:29Z",
+      "published": "2026-12-24T08:19:31Z",
       "published_fmt": "24 Dec 2026",
-      "plain_summary": "A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacker to write arbitrary data to folders for which the executing user has permissions.",
+      "plain_summary": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.0 performs a JNDI LDAP lookup, with referral following enabled, to the address given in the CRL distribution point of a code-signing certificate.",
+      "deep_lore": "",
+      "category_tag": "CVE & Vulnerabilities",
+      "tags": [
+        "#cve",
+        "#nvd",
+        "#low-severity"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 75,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "b3090e586d85d4f17b7f82835a8c05d6",
+          "title": "[HIGH CVE] CVE-2026-107874 in Various Systems"
+        },
+        {
+          "id": "82e39c6a3d328004c51c3d1b3e9f78a0",
+          "title": "[KEV Active Exploit] CVE-2026-107105 in Trellix Trellix HX Console"
+        }
+      ]
+    },
+    {
+      "id": "b3090e586d85d4f17b7f82835a8c05d6",
+      "title": "[HIGH CVE] CVE-2026-107874 in Various Systems",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107874",
+      "source": "NVD API",
+      "source_icon": "🛡️",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80",
+      "published": "2026-12-24T08:19:31Z",
+      "published_fmt": "24 Dec 2026",
+      "plain_summary": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 parses JNLP files with external entity processing enabled.",
       "deep_lore": "",
       "category_tag": "CVE & Vulnerabilities",
       "tags": [
@@ -2073,167 +2426,12 @@
       "collected_date": "31 Dec 2026",
       "related": [
         {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
+          "id": "aaa693541e67d5d2054bb541043b4a7f",
+          "title": "[LOW CVE] CVE-2026-107873 in Various Systems"
         },
         {
-          "id": "a1b03ced44556a5e8be57c9ff7150009",
-          "title": "[HIGH CVE] CVE-2026-146423 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "655e5930dab6dd122981f934a8e39732",
-      "title": "[MEDIUM CVE] CVE-2026-159107 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159107",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
-      "published": "2026-12-24T07:17:29Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator AI translate-words allows Code Injection.This issue affects Linguator AI: from n/a before 2.3.1.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "006af5dff86960ae5e166ee793f8bbdd",
-          "title": "[MEDIUM CVE] CVE-2026-149253 in Various Systems"
-        },
-        {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "57d4cbffe234029f44039fffa381bc77",
-      "title": "[HIGH CVE] CVE-2026-146422 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146422",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
-      "published": "2026-12-24T07:17:28Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formTracerouteDiagnosticRun.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
-        },
-        {
-          "id": "a1b03ced44556a5e8be57c9ff7150009",
-          "title": "[HIGH CVE] CVE-2026-146423 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "3a1390ce968838c22468ef82477bc4ac",
-      "title": "[HIGH CVE] CVE-2026-146421 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146421",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600&q=80",
-      "published": "2026-12-24T07:17:26Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formPingDiagnosticRun.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
-        },
-        {
-          "id": "a1b03ced44556a5e8be57c9ff7150009",
-          "title": "[HIGH CVE] CVE-2026-146423 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "07e20727ef2c1fdfd84853779ba30588",
-      "title": "[HIGH CVE] CVE-2026-159231 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159231",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
-      "published": "2026-12-24T06:18:07Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9 was a separate discovery of this issue.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#high-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
-        },
-        {
-          "id": "a1b03ced44556a5e8be57c9ff7150009",
-          "title": "[HIGH CVE] CVE-2026-146423 in Various Systems"
-        }
-      ]
-    },
-    {
-      "id": "006af5dff86960ae5e166ee793f8bbdd",
-      "title": "[MEDIUM CVE] CVE-2026-149253 in Various Systems",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149253",
-      "source": "NVD API",
-      "source_icon": "🛡️",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80",
-      "published": "2026-12-24T06:18:06Z",
-      "published_fmt": "24 Dec 2026",
-      "plain_summary": "A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications for Android and iOS based on it, where credentials are insufficiently protected, and an attacker may be able to obtain credentials stored within the application.",
-      "deep_lore": "",
-      "category_tag": "CVE & Vulnerabilities",
-      "tags": [
-        "#cve",
-        "#nvd",
-        "#medium-severity"
-      ],
-      "read_time": "2 min read",
-      "forensic_score": 75,
-      "collected_date": "31 Dec 2026",
-      "related": [
-        {
-          "id": "655e5930dab6dd122981f934a8e39732",
-          "title": "[MEDIUM CVE] CVE-2026-159107 in Various Systems"
-        },
-        {
-          "id": "4539871496e6a45e4a67b76560f5901d",
-          "title": "[HIGH CVE] CVE-2026-107872 in Various Systems"
+          "id": "82e39c6a3d328004c51c3d1b3e9f78a0",
+          "title": "[KEV Active Exploit] CVE-2026-107105 in Trellix Trellix HX Console"
         }
       ]
     },
@@ -2324,6 +2522,38 @@
         {
           "id": "d763761004b3d59ad0b4072ccac63614",
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog"
+        }
+      ]
+    },
+    {
+      "id": "263668ab791b4a3e3cefd19cc60a1168",
+      "title": "Research Paper: How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
+      "link": "https://arxiv.org/abs/2612.48958v1",
+      "source": "arXiv",
+      "source_icon": "🏆",
+      "image": "images/research_5.png",
+      "published": "2026-12-30T17:44:21Z",
+      "published_fmt": "30 Dec 2026",
+      "plain_summary": "Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to test-time adversarial attacks.",
+      "deep_lore": "",
+      "category_tag": "Research Papers",
+      "tags": [
+        "#research",
+        "#arxiv",
+        "#ai",
+        "#digital-forensics"
+      ],
+      "read_time": "2 min read",
+      "forensic_score": 10,
+      "collected_date": "31 Dec 2026",
+      "related": [
+        {
+          "id": "ee2e4e68e44d1785b6a2ae5ca2a8223d",
+          "title": "Research Paper: UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling"
+        },
+        {
+          "id": "9602e22a73a15ceb7d8f4d63725b807e",
+          "title": "Research Paper: An Optimal Memory Lower Bound for Learning Parity with Noise"
         }
       ]
     },
@@ -2573,7 +2803,7 @@
       "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
       "source": "Malwarebytes Labs",
       "source_icon": "🦠",
-      "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2023/11/Week_in_Security.jpg",
+      "image": "images/malware_4.png",
       "published": "2026-12-28T08:01:00Z",
       "published_fmt": "28 Dec 2026",
       "plain_summary": "Last week on Malwarebytes Labs: Stay safe!",
