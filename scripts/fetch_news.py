@@ -607,7 +607,7 @@ SOURCES = [
     {"name": "DFIR Madness", "url": "https://dfirmadness.com/feed/", "category": "Digital Forensics", "icon": "🧠"},
     {"name": "Didier Stevens", "url": "https://blog.didierstevens.com/feed/", "category": "Research", "icon": "🧪"},
     {"name": "Check Point Research", "url": "https://research.checkpoint.com/feed/", "category": "Research", "icon": "🏆"},
-    {"name": "CISA Alerts", "url": "https://www.cisa.gov/news.xml", "category": "SOP & Policy", "icon": "🏛️"},
+    {"name": "CISA Alerts", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "fallback_url": "https://news.google.com/rss/search?q=site:cisa.gov+vulnerability+OR+advisory+when:30d&hl=en-US&gl=US&ceid=US:en", "category": "SOP & Policy", "icon": "🏛️"},
     {"name": "NIST Cybersecurity", "url": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml", "category": "SOP & Policy", "icon": "🏢"},
     {"name": "NCSC UK Threat Reports", "url": "https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml", "category": "SOP & Policy", "icon": "🇬🇧"},
     {"name": "Europol News", "url": "https://www.europol.europa.eu/rss.xml", "category": "Specialized", "icon": "🇪🇺"},
@@ -623,13 +623,26 @@ SOURCES = [
     {"name": "Velociraptor Blog", "url": "https://docs.velociraptor.app/blog/index.xml", "category": "DFIR ARTICLES", "icon": "🦖"},
     {"name": "Google Threat Intel", "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/", "category": "MALWARE INTELLIGENCE", "icon": "🌐"},
     {"name": "CrowdStrike Blog", "url": "https://www.crowdstrike.com/en-us/blog/feed/", "category": "DFIR ARTICLES", "icon": "🦅"},
-    {"name": "Securelist", "url": "https://securelist.com/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
+    {"name": "Securelist", "url": "https://securelist.com/feed/", "fallback_url": "https://news.google.com/rss/search?q=site:securelist.com+when:30d&hl=en-US&gl=US&ceid=US:en", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
     {"name": "Cisco Talos Blog", "url": "https://blog.talosintelligence.com/rss/", "category": "MALWARE INTELLIGENCE", "icon": "🛡️"},
     {"name": "ESET Research", "url": "https://www.welivesecurity.com/en/rss/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
     {"name": "Unit 42", "url": "https://unit42.paloaltonetworks.com/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🔍"},
     {"name": "Eric Zimmerman's Blog", "url": "https://binaryforay.blogspot.com/feeds/posts/default", "category": "DFIR ARTICLES", "icon": "🪟"},
     {"name": "Howard Oakley", "url": "https://eclecticlight.co/feed/", "category": "DFIR ARTICLES", "icon": "🍏"},
     {"name": "Volatility Labs", "url": "https://volatility-labs.blogspot.com/feeds/posts/default", "category": "DFIR ARTICLES", "icon": "🧠"},
+    {"name": "Cyber Triage", "url": "https://www.cybertriage.com/feed/", "category": "DFIR ARTICLES", "icon": "🔍"},
+    {"name": "Alexis Brignoni (4n6)", "url": "https://abrignoni.blogspot.com/feeds/posts/default", "category": "Mobile Forensics", "icon": "📱"},
+    {"name": "DFIR Diva", "url": "https://dfirdiva.com/feed", "category": "DFIR ARTICLES", "icon": "🎓"},
+    {"name": "Microsoft Security Blog", "url": "https://www.microsoft.com/en-us/security/blog/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🪟"},
+    {"name": "The Record (Recorded Future)", "url": "https://therecord.media/feed", "category": "Threat Intel", "icon": "📰"},
+    {"name": "Google Project Zero", "url": "https://googleprojectzero.blogspot.com/feeds/posts/default", "category": "Research", "icon": "🔬"},
+    {"name": "SentinelOne Labs", "url": "https://www.sentinelone.com/labs/feed/", "category": "MALWARE INTELLIGENCE", "icon": "🦠"},
+    {"name": "Red Canary Blog", "url": "https://redcanary.com/blog/feed/", "category": "Threat Intel", "icon": "🦅"},
+    {"name": "Rapid7 Blog", "url": "https://www.rapid7.com/blog/rss/", "category": "Research", "icon": "🛡️"},
+    {"name": "Trail of Bits", "url": "https://blog.trailofbits.com/feed/", "category": "Research", "icon": "🧪"},
+    {"name": "GreyNoise Labs", "url": "https://www.greynoise.io/blog/rss.xml", "category": "Threat Intel", "icon": "📡"},
+    {"name": "Schneier on Security", "url": "https://www.schneier.com/feed/atom/", "category": "SOP & Policy", "icon": "🔐"},
+    {"name": "CERT-EU Advisories", "url": "https://cert.europa.eu/publications/security-advisories-rss", "category": "SOP & Policy", "icon": "🇪🇺"},
     {"name": "Autopsy Releases", "url": "https://github.com/sleuthkit/autopsy/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Volatility 3 Releases", "url": "https://github.com/volatilityfoundation/volatility3/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Velociraptor Releases", "url": "https://github.com/Velocidex/velociraptor/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
@@ -637,6 +650,17 @@ SOURCES = [
     {"name": "Plaso Releases", "url": "https://github.com/log2timeline/plaso/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Hayabusa Releases", "url": "https://github.com/Yamato-Security/hayabusa/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Chainsaw Releases", "url": "https://github.com/WithSecureLabs/chainsaw/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "Ghidra Releases", "url": "https://github.com/NationalSecurityAgency/ghidra/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "CyberChef Releases", "url": "https://github.com/gchq/CyberChef/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "YARA-X Releases", "url": "https://github.com/VirusTotal/yara-x/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "CAPA Releases", "url": "https://github.com/mandiant/capa/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "FLOSS Releases", "url": "https://github.com/mandiant/flare-floss/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "ALEAPP Releases", "url": "https://github.com/abrignoni/ALEAPP/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "iLEAPP Releases", "url": "https://github.com/abrignoni/iLEAPP/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "Sigma Releases", "url": "https://github.com/SigmaHQ/sigma/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "Zeek Releases", "url": "https://github.com/zeek/zeek/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "Suricata Releases", "url": "https://github.com/OISF/suricata/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
+    {"name": "Cutter Releases", "url": "https://github.com/rizinorg/cutter/releases.atom", "category": "GITHUB RELEASES", "icon": "📦"},
     {"name": "Darknet Diaries", "url": "https://feeds.megaphone.fm/darknetdiaries", "category": "DFIR ARTICLES", "icon": "🎙️"},
     {"name": "Craig Ball", "url": "https://craigball.net/feed/", "category": "DFIR ARTICLES", "icon": "👨‍⚖️"},
     {"name": "Forensic Science International", "url": "https://rss.sciencedirect.com/publication/science/03790738", "category": "FORENSIC SCIENCE", "icon": "🔬"},
@@ -1001,11 +1025,11 @@ def smart_offline_classify(title, summary, source_name, original_cat, cvss_score
     # Forensics is now strictly handled at the top of the function via original_cat
 
     # 4. GitHub Releases
-    if source_name == "GitHub API" or "release" in combined or "github" in combined or "version" in combined:
+    if source_name == "GitHub API" or source_name.endswith(" Releases") or "release" in combined or "github" in combined or "version" in combined:
         return "GitHub Releases", ["#github", "#release"]
 
     # 5. Research Papers
-    if source_name in ["DFRWS", "Didier Stevens"] or "research paper" in combined or "academic" in combined or "journal" in combined:
+    if source_name in ["DFRWS", "Didier Stevens", "Google Project Zero", "Trail of Bits"] or "research paper" in combined or "academic" in combined or "journal" in combined:
         return "Research Papers", ["#research", "#dfir-paper"]
 
     # 6. DFIR Articles (default)
@@ -1793,35 +1817,57 @@ def fetch_all():
     for source in SOURCES:
         print(f"\n[Fetching] {source['name']} — {source['url']}")
         try:
-            # Fetch with custom headers to prevent 403 blocks from WAFs
             headers = {
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
                 "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
                 "Accept-Language": "en-US,en;q=0.9",
                 "Accept-Encoding": "gzip, deflate, br",
                 "Connection": "keep-alive",
                 "Upgrade-Insecure-Requests": "1"
             }
-            res = requests.get(source["url"], headers=headers, timeout=15)
-            if not res or res.status_code in (403, 429):
-                bot_res = requests.get(source["url"], headers=HEADERS, timeout=15)
-                if bot_res and bot_res.status_code == 200:
-                    res = bot_res
-            if not res:
-                raise Exception("Connection failed / timeout")
-            if res.status_code == 403:
-                raise Exception("403 Forbidden - WAF Block")
-            res.raise_for_status()
-            
-            # Decode to string and sanitize XML text
-            xml_text = res.text
-            xml_text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', xml_text)
-            xml_text = re.sub(r'&(?!amp;|lt;|gt;|quot;|apos;|#)', '&amp;', xml_text)
-            feed = feedparser.parse(xml_text)
-            if not feed.entries and feed.get("bozo", 0) == 1 and isinstance(feed.get("bozo_exception"), Exception):
-                raise feed["bozo_exception"]
-            if not feed.entries and res.status_code != 200:
-                raise Exception(f"HTTP {res.status_code}")
+            candidate_urls = [source["url"]]
+            if source.get("fallback_url"):
+                candidate_urls.append(source["fallback_url"])
+
+            feed = None
+            last_err = None
+            for u_idx, target_url in enumerate(candidate_urls):
+                if u_idx > 0 and "news.google.com" in target_url:
+                    time.sleep(0.4)
+                for attempt in range(2):
+                    try:
+                        req_headers = headers if attempt == 0 else HEADERS
+                        res = requests.get(target_url, headers=req_headers, timeout=20)
+                        if not res or res.status_code in (403, 429):
+                            bot_res = requests.get(target_url, headers=HEADERS, timeout=20)
+                            if bot_res and bot_res.status_code == 200:
+                                res = bot_res
+                        if not res:
+                            raise Exception("Connection failed / timeout")
+                        if res.status_code == 403:
+                            raise Exception("403 Forbidden - WAF Block")
+                        res.raise_for_status()
+
+                        xml_text = res.text
+                        xml_text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', xml_text)
+                        xml_text = re.sub(r'&(?!amp;|lt;|gt;|quot;|apos;|#)', '&amp;', xml_text)
+                        parsed = feedparser.parse(xml_text)
+                        if not parsed.entries and parsed.get("bozo", 0) == 1 and isinstance(parsed.get("bozo_exception"), Exception):
+                            raise parsed["bozo_exception"]
+                        if not parsed.entries and res.status_code != 200:
+                            raise Exception(f"HTTP {res.status_code}")
+                        feed = parsed
+                        last_err = None
+                        break
+                    except Exception as inner_e:
+                        last_err = inner_e
+                        time.sleep(0.5)
+                if feed is not None:
+                    if u_idx > 0:
+                        print(f"  [Fallback OK] Loaded via {target_url}")
+                    break
+            if feed is None:
+                raise last_err or Exception("Feed fetch failed")
             source_health["healthy_count"] += 1
         except Exception as e:
             print(f"  [Error] Could not parse feed: {e}")

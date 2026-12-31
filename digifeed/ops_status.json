@@ -1,7 +1,7 @@
 {
-  "last_update": "30 Dec 2026, 19:45 IST",
-  "sources_healthy": 52,
-  "sources_failed": 2,
+  "last_update": "31 Dec 2026, 11:13 IST",
+  "sources_healthy": 78,
+  "sources_failed": 0,
   "articles_today": 24,
   "duplicates_discarded": 2,
   "articles_total": 16862,
@@ -14,14 +14,5 @@
     "arXiv": "\u2714",
     "MalwareBazaar": "\u2714"
   },
-  "errors_list": [
-    {
-      "name": "AboutDFIR",
-      "error": "Connection timed out for url: https://aboutdfir.com/feed/"
-    },
-    {
-      "name": "CISA Alerts",
-      "error": "HTTP 403 for url: https://www.cisa.gov/news.xml"
-    }
-  ]
+  "errors_list": []
 }
