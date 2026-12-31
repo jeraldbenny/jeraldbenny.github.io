@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-09-19T04:49:29.733958+00:00",
-    "sources_checked": 62,
-    "sources_healthy": 74,
-    "sources_failed": 0,
-    "new_articles_count": 56,
-    "total_articles": 12550,
-    "runtime": "1 min 3 sec",
-    "api_status": {
-      "NVD": "✔",
-      "CISA": "✔",
-      "GitHub": "✔",
-      "ThreatFox": "✔",
-      "arXiv": "✔",
-      "MalwareBazaar": "✔"
-    },
-    "errors": []
-  },
-  {
     "timestamp": "2026-09-22T05:13:18.709060+00:00",
     "sources_checked": 62,
     "sources_healthy": 73,
@@ -2705,5 +2687,23 @@
         "error": "<unknown>:2:2: not well-formed (invalid token)"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-31T05:47:07.337898+00:00",
+    "sources_checked": 62,
+    "sources_healthy": 78,
+    "sources_failed": 0,
+    "new_articles_count": 86,
+    "total_articles": 16947,
+    "runtime": "2 min 26 sec",
+    "api_status": {
+      "NVD": "✔",
+      "CISA": "✔",
+      "GitHub": "✔",
+      "ThreatFox": "✔",
+      "arXiv": "✔",
+      "MalwareBazaar": "✔"
+    },
+    "errors": []
   }
 ]
